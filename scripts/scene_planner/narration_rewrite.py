@@ -15,6 +15,11 @@ DUPLICATE_CONNECTOR_RE = re.compile(
 TRAILING_GARBAGE_RE = re.compile(r'(?:,\s*)?(đồng thời và đây|thậm|tạm dịch)\s*[.?!]*$', re.IGNORECASE)
 SLUG_RE = re.compile(r'^[,:;\-\s]+')
 SENTENCE_END_RE = re.compile(r'[.?!]+$')
+BROKEN_PHRASE_RE = re.compile(r'(?:tạm dịch|đồng thời và đây|thứ mà giới công nghệ gọi là\s*["“].+?["”]\s*[–-]?\s*tạm dịch)', re.IGNORECASE)
+NATURAL_LEAD_RE = re.compile(
+    r'^(?:tuần tới|lúc này|điều đó|điều này|vì vậy|vì thế|nhưng|quan trọng hơn|đáng chú ý hơn là|cụ thể hơn|thực tế là)\b',
+    re.IGNORECASE,
+)
 
 REPLACEMENT_PREFIXES = {
     'setup': '',
@@ -63,17 +68,44 @@ def _clean_fragment(text: str) -> str:
     cleaned = DUPLICATE_CONNECTOR_RE.sub(lambda match: match.group(1), cleaned)
     cleaned = TRAILING_FRAGMENT_RE.sub('', cleaned)
     cleaned = TRAILING_GARBAGE_RE.sub('', cleaned)
+    cleaned = BROKEN_PHRASE_RE.sub('', cleaned)
     cleaned = SLUG_RE.sub('', cleaned)
     cleaned = MULTISPACE_RE.sub(' ', cleaned).strip(' ,;:-')
     return cleaned
 
 
-def _preferred_base_text(scene: dict[str, Any]) -> str:
-    spoken = _clean_fragment(str(scene.get('spokenText', '')))
+def _word_count(text: str) -> int:
+    return len(_normalize_text(text).split())
+
+
+def _looks_fragmented(original_text: str, cleaned_text: str) -> bool:
+    original = _normalize_text(original_text)
+    cleaned = _normalize_text(cleaned_text)
+    if not cleaned:
+        return True
+    if len(cleaned) <= max(16, len(original) // 2):
+        return True
+    if TRAILING_FRAGMENT_RE.search(original):
+        return True
+    if TRAILING_GARBAGE_RE.search(original):
+        return True
+    if BROKEN_PHRASE_RE.search(original):
+        return True
+    if _word_count(cleaned) < 6:
+        return True
+    return False
+
+
+def _preferred_base_text(scene: dict[str, Any]) -> tuple[str, str]:
+    original_spoken = str(scene.get('spokenText', ''))
+    spoken = _clean_fragment(original_spoken)
     summary = _clean_fragment(str(scene.get('contentSummary', '')))
-    if len(summary.split()) >= max(6, len(spoken.split())):
-        return summary
-    return spoken or summary
+
+    if spoken and not _looks_fragmented(original_spoken, spoken):
+        return spoken, 'spoken'
+    if summary:
+        return summary, 'summary'
+    return spoken or summary, 'spoken'
 
 
 def _remove_leading_connector(text: str) -> str:
@@ -87,8 +119,24 @@ def _choose_transition(scene: dict[str, Any], previous_scene: dict[str, Any] | N
     return REPLACEMENT_PREFIXES.get(scene_type, '')
 
 
+def _needs_transition(text: str, previous_scene: dict[str, Any] | None) -> bool:
+    normalized = _normalize_text(text)
+    if previous_scene is None or not normalized:
+        return False
+    if NATURAL_LEAD_RE.match(normalized):
+        return False
+    return True
+
+
+def _preserve_casing(text: str) -> str:
+    normalized = _normalize_text(text)
+    if not normalized:
+        return ''
+    return normalized[0].upper() + normalized[1:]
+
+
 def _rewrite_scene_spoken_text(scene: dict[str, Any], previous_scene: dict[str, Any] | None) -> str:
-    base_text = _preferred_base_text(scene)
+    base_text, source = _preferred_base_text(scene)
     if not base_text:
         return _normalize_text(str(scene.get('spokenText', '')))
 
@@ -96,11 +144,13 @@ def _rewrite_scene_spoken_text(scene: dict[str, Any], previous_scene: dict[str, 
     transition = _choose_transition(scene, previous_scene)
     question_like = str(scene.get('sceneType') or '').lower() == 'hook' or beat_type == 'hook'
 
-    if transition:
-        base_text = _remove_leading_connector(base_text)
-        rewritten = f'{transition} {base_text.lower()}' if base_text else transition
-    else:
-        rewritten = base_text
+    rewritten = _preserve_casing(base_text)
+    if transition and source != 'spoken' and _needs_transition(rewritten, previous_scene):
+        rewritten = f'{transition} {_remove_leading_connector(rewritten).lower()}'
+    elif transition and source == 'spoken' and _needs_transition(rewritten, previous_scene):
+        cleaned_base = _remove_leading_connector(rewritten)
+        if cleaned_base and cleaned_base != rewritten:
+            rewritten = _preserve_casing(cleaned_base)
 
     rewritten = _clean_fragment(rewritten)
     if question_like and '?' in str(scene.get('spokenText', '')):
@@ -140,4 +190,4 @@ def rewrite_scene_plan_v2(scene_plan_v2: dict[str, Any]) -> tuple[dict[str, Any]
         'after': after_validation,
         'changedScenes': changed_scenes,
     }
-    return rewritten, report
+    return rewritten, report

@@ -22,18 +22,11 @@ Implemented in this version:
 - Placeholder n8n workflows/templates/docs
 
 Quick start:
-1. Review `content/scripts/daily-ai-news/2026-04-29/segments.json`
-2. Generate TTS:
-   `python3 scripts/generate_tts.py --date 2026-04-29`
-3. Build timeline:
-   `python3 scripts/build_timeline.py --date 2026-04-29`
-4. Install local Remotion app deps:
-   `cd tools/remotion && npm install`
-5. Render video:
-   `python3 scripts/render_video.py --date 2026-04-29`
-6. Browse upstream source repos when needed:
-   - `video-repos/remotion/`
-   - `video-repos/hyperframes/`
+1. Phase 1 (news intake): `python -m content.scripts.daily_ai_news`
+2. Full Phase 2 (or specific date): `python run_full_workflow.py [--date YYYY-MM-DD]`
+3. Install Remotion deps (first time): `cd tools/remotion && npm install`
+4. Review outputs: `content/scripts/daily-ai-news/YYYY-MM-DD/`, `output/videos/daily-ai-news/`
+5. Browse upstream: `video-repos/remotion/`, `video-repos/hyperframes/`
 
 Important notes:
 - `mmx` is available through Windows Volta, so WSL-native execution fails. This project uses `powershell.exe` to call `mmx`.

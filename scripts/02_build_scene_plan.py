@@ -3,6 +3,7 @@ import argparse
 import json
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from typing import Any
 
@@ -21,12 +22,14 @@ from scene_planner.constants import (
     VISUAL_PLAN_REQUIRED_FIELDS,
 )
 from scene_planner.editorial_scene_plan import build_scene_plan_v2, compile_scene_plan_v2_to_legacy
-from scene_planner.mmx_prompt import build_mmx_editorial_prompt
+from scene_planner.mmx_prompt import build_mmx_editorial_prompt, build_mmx_narration_prompt, build_mmx_page_plan_prompt
 from scene_planner.narration_rewrite import rewrite_scene_plan_v2
+from scene_planner.page_plan import apply_mmx_page_updates, build_fallback_page_plan
+from scene_planner.page_plan_validate import validate_or_fallback_page_plan
 from scene_planner.story_beats import build_story_beats
 from scene_planner.validate_scene_plan import validate_scene_plan, validate_scene_plan_v2
 
-EDITORIAL_INTERMEDIATE_ARTIFACTS = ['claim_units.json', 'story_beats.json', 'scene_plan_v2.json']
+EDITORIAL_INTERMEDIATE_ARTIFACTS = ['claim_units.json', 'story_beats.json', 'scene_plan_v2.json', 'page_plan.json']
 
 
 def heuristic_scene_type(index: int, total: int) -> str:
@@ -184,23 +187,40 @@ def build_mmx_prompt(video_input: dict[str, Any]) -> str:
     )
 
 
-def run_mmx_json_prompt(prompt: str, model: str) -> dict[str, Any]:
+def run_mmx_json_prompt(prompt: str, model: str, timeout_sec: int = 180, max_retries: int = 2) -> dict[str, Any]:
+    """Call mmx text chat with timeout and retry. Raises on final failure."""
     messages = [{'role': 'user', 'content': prompt}]
-    with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tf:
-        json.dump(messages, tf, ensure_ascii=False)
-        temp_path = Path(tf.name)
-
-    try:
-        win_messages_path = to_windows_path(temp_path)
-        ps_command = (
-            f"mmx text chat --model '{model}' --messages-file '{win_messages_path}' --output json --non-interactive"
-        )
-        result = subprocess.run(['powershell.exe', '-NoProfile', '-Command', ps_command], capture_output=True, text=True)
-        if result.returncode != 0:
-            raise RuntimeError(result.stdout + '\n' + result.stderr)
-        return parse_mmx_json_output(result.stdout)
-    finally:
-        temp_path.unlink(missing_ok=True)
+    last_err = None
+    for attempt in range(1, max_retries + 1):
+        with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tf:
+            json.dump(messages, tf, ensure_ascii=False)
+            temp_path = Path(tf.name)
+        try:
+            win_messages_path = to_windows_path(temp_path)
+            ps_command = (
+                "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; "
+                f"mmx text chat --model '{model}' --messages-file '{win_messages_path}' --output json --non-interactive"
+            )
+            result = subprocess.run(
+                ['powershell.exe', '-NoProfile', '-Command', ps_command],
+                capture_output=True,
+                text=False,
+                timeout=timeout_sec,
+            )
+            stdout_text = result.stdout.decode('utf-8', errors='replace')
+            stderr_text = result.stderr.decode('utf-8', errors='replace')
+            if result.returncode != 0:
+                raise RuntimeError(stdout_text + '\n' + stderr_text)
+            return parse_mmx_json_output(stdout_text)
+        except subprocess.TimeoutExpired as e:
+            last_err = f"timeout after {timeout_sec}s (attempt {attempt})"
+        except Exception as e:
+            last_err = f"{type(e).__name__}: {e} (attempt {attempt})"
+        finally:
+            temp_path.unlink(missing_ok=True)
+        if attempt < max_retries:
+            time.sleep(1.5 * attempt)
+    raise RuntimeError(f"mmx call failed after {max_retries} attempts: {last_err}")
 
 
 def build_scene_plan_with_mmx(video_input: dict[str, Any], model: str) -> dict[str, Any]:
@@ -215,6 +235,75 @@ def build_scene_plan_with_mmx(video_input: dict[str, Any], model: str) -> dict[s
     return parsed
 
 
+def _clean_alt_headlines(value: Any, fallback: str) -> list[str]:
+    if isinstance(value, list):
+        items = [str(item).strip() for item in value if str(item).strip()]
+        if items:
+            return items
+    fallback_text = str(fallback).strip()
+    return [fallback_text] if fallback_text else []
+
+
+def apply_mmx_narration_updates(scene_plan_v2: dict[str, Any], mmx_payload: dict[str, Any]) -> dict[str, Any]:
+    scene_updates = {
+        str(scene.get('sceneId')): scene
+        for scene in mmx_payload.get('scenes', [])
+        if isinstance(scene, dict) and str(scene.get('sceneId', '')).strip()
+    }
+    updated_plan = dict(scene_plan_v2)
+    updated_scenes = []
+    for scene in scene_plan_v2.get('scenes', []):
+        merged_scene = dict(scene)
+        candidate = scene_updates.get(scene.get('sceneId'))
+        if candidate:
+            for field in ('contentSummary', 'spokenText', 'screenText'):
+                value = str(candidate.get(field, '')).strip()
+                if value:
+                    merged_scene[field] = value
+            alt = _clean_alt_headlines(candidate.get('altHeadlineOptions'), merged_scene.get('screenText', ''))
+            if alt:
+                merged_scene['altHeadlineOptions'] = alt
+        updated_scenes.append(merged_scene)
+    updated_plan['scenes'] = updated_scenes
+    return updated_plan
+
+
+def enrich_scene_plan_v2_with_mmx_narration(
+    video_input: dict[str, Any],
+    scene_plan_v2: dict[str, Any],
+    model: str,
+    *,
+    runner: Any | None = None,
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    mmx_runner = runner or run_mmx_json_prompt
+    payload = mmx_runner(build_mmx_narration_prompt(video_input=video_input, scene_plan_v2=scene_plan_v2), model)
+    enriched = apply_mmx_narration_updates(scene_plan_v2, payload)
+    return enriched, payload
+
+
+def build_page_plan_with_mmx(
+    video_input: dict[str, Any],
+    scene_plan_v2: dict[str, Any],
+    scene_plan: dict[str, Any],
+    model: str,
+    *,
+    runner: Any | None = None,
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    mmx_runner = runner or run_mmx_json_prompt
+    fallback_page_plan = build_fallback_page_plan(scene_plan)
+    payload = mmx_runner(
+        build_mmx_page_plan_prompt(
+            video_input=video_input,
+            scene_plan_v2=scene_plan_v2,
+            scene_plan=scene_plan,
+            fallback_page_plan=fallback_page_plan,
+        ),
+        model,
+    )
+    enriched = apply_mmx_page_updates(fallback_page_plan, payload)
+    return enriched, payload
+
+
 def save_editorial_artifacts(
     pipeline_dir: Path,
     *,
@@ -223,10 +312,16 @@ def save_editorial_artifacts(
     scene_plan_v2: dict[str, Any],
     narration_review: dict[str, Any] | None = None,
     narration_rewrite: dict[str, Any] | None = None,
+    scene_plan_v2_mmx: dict[str, Any] | None = None,
+    page_plan: dict[str, Any] | None = None,
 ) -> None:
     save_json(pipeline_dir / 'claim_units.json', claim_units)
     save_json(pipeline_dir / 'story_beats.json', story_beats)
     save_json(pipeline_dir / 'scene_plan_v2.json', scene_plan_v2)
+    if scene_plan_v2_mmx is not None:
+        save_json(pipeline_dir / 'scene_plan_v2_mmx.json', scene_plan_v2_mmx)
+    if page_plan is not None:
+        save_json(pipeline_dir / 'page_plan.json', page_plan)
     if narration_review is not None:
         save_json(pipeline_dir / 'narration_review.json', narration_review)
     if narration_rewrite is not None:
@@ -259,14 +354,44 @@ def attach_planner_metadata(
     return plan
 
 
-def build_generic_editorial_bundle(pipeline_dir: Path, video_input: dict[str, Any]) -> dict[str, Any]:
+def build_generic_editorial_bundle(
+    pipeline_dir: Path,
+    video_input: dict[str, Any],
+    *,
+    mmx_model: str | None = None,
+    mmx_runner: Any | None = None,
+) -> dict[str, Any]:
     claim_units = extract_claim_units(video_input)
     story_beats = build_story_beats(video_input, claim_units)
     scene_plan_v2_raw = build_scene_plan_v2(video_input, claim_units, story_beats)
-    scene_plan_v2, narration_rewrite = rewrite_scene_plan_v2(scene_plan_v2_raw)
+    scene_plan_v2_source = scene_plan_v2_raw
+    mmx_narration_payload = None
+
+    if mmx_model:
+        scene_plan_v2_source, mmx_narration_payload = enrich_scene_plan_v2_with_mmx_narration(
+            video_input,
+            scene_plan_v2_source,
+            mmx_model,
+            runner=mmx_runner,
+        )
+
+    scene_plan_v2, narration_rewrite = rewrite_scene_plan_v2(scene_plan_v2_source)
     v2_validation = validate_scene_plan_v2(scene_plan_v2)
     scene_plan = compile_scene_plan_v2_to_legacy(scene_plan_v2)
     scene_validation = validate_scene_plan(scene_plan)
+    page_plan = build_fallback_page_plan(scene_plan)
+    if mmx_model:
+        try:
+            page_plan, _ = build_page_plan_with_mmx(
+                video_input,
+                scene_plan_v2,
+                scene_plan,
+                mmx_model,
+                runner=mmx_runner,
+            )
+        except Exception:
+            page_plan = build_fallback_page_plan(scene_plan)
+    page_plan, page_validation = validate_or_fallback_page_plan(page_plan, scene_plan)
     save_editorial_artifacts(
         pipeline_dir,
         claim_units=claim_units,
@@ -274,6 +399,8 @@ def build_generic_editorial_bundle(pipeline_dir: Path, video_input: dict[str, An
         scene_plan_v2=scene_plan_v2,
         narration_review=scene_validation.get('narrativeValidation'),
         narration_rewrite=narration_rewrite,
+        scene_plan_v2_mmx=mmx_narration_payload,
+        page_plan=page_plan,
     )
     return {
         'claim_units': claim_units,
@@ -281,8 +408,11 @@ def build_generic_editorial_bundle(pipeline_dir: Path, video_input: dict[str, An
         'scene_plan_v2': scene_plan_v2,
         'narration_rewrite': narration_rewrite,
         'scene_plan': scene_plan,
+        'page_plan': page_plan,
+        'page_validation': page_validation,
         'v2_validation': v2_validation,
         'scene_validation': scene_validation,
+        'mmx_narration': mmx_narration_payload,
     }
 
 
@@ -329,7 +459,11 @@ def main() -> int:
             )
     elif args.planner == 'heuristic_editorial':
         try:
-            bundle = build_generic_editorial_bundle(pipeline_dir, video_input)
+            bundle = build_generic_editorial_bundle(
+                pipeline_dir,
+                video_input,
+                mmx_model=args.mmx_model,
+            )
             if bundle['v2_validation']['errors']:
                 raise RuntimeError('scene_plan_v2 invalid: ' + '; '.join(bundle['v2_validation']['errors']))
             if bundle['scene_validation']['errors']:
@@ -337,7 +471,7 @@ def main() -> int:
             plan = attach_planner_metadata(
                 bundle['scene_plan'],
                 planner_type='heuristic_editorial',
-                model=None,
+                model=args.mmx_model if bundle.get('mmx_narration') is not None else None,
                 stage='editorial_fallback',
                 implementation_status='implemented',
                 warnings=bundle['v2_validation']['warnings'] + bundle['scene_validation']['warnings'],
@@ -355,7 +489,11 @@ def main() -> int:
     elif args.planner == 'mmx_editorial':
         fallback_reason = None
         try:
-            bundle = build_generic_editorial_bundle(pipeline_dir, video_input)
+            bundle = build_generic_editorial_bundle(
+                pipeline_dir,
+                video_input,
+                mmx_model=args.mmx_model,
+            )
             if bundle['v2_validation']['errors']:
                 raise RuntimeError('generic fallback scene_plan_v2 invalid: ' + '; '.join(bundle['v2_validation']['errors']))
             mmx_scene_plan_v2 = build_scene_plan_v2_with_mmx_editorial(
@@ -387,7 +525,11 @@ def main() -> int:
         except Exception as exc:
             fallback_reason = str(exc)
             try:
-                bundle = build_generic_editorial_bundle(pipeline_dir, video_input)
+                bundle = build_generic_editorial_bundle(
+                    pipeline_dir,
+                    video_input,
+                    mmx_model=args.mmx_model,
+                )
                 if bundle['v2_validation']['errors']:
                     raise RuntimeError('generic fallback scene_plan_v2 invalid: ' + '; '.join(bundle['v2_validation']['errors']))
                 if bundle['scene_validation']['errors']:
@@ -395,7 +537,7 @@ def main() -> int:
                 plan = attach_planner_metadata(
                     bundle['scene_plan'],
                     planner_type='heuristic_editorial_fallback',
-                    model=None,
+                    model=args.mmx_model if bundle.get('mmx_narration') is not None else None,
                     stage='fallback',
                     implementation_status='implemented',
                     fallback_reason=fallback_reason,

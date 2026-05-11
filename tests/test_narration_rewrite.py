@@ -179,7 +179,7 @@ class NarrationRewriteTests(unittest.TestCase):
         self.assertIn('changedScenes', report)
         self.assertTrue(any(scene_id in {'scene_002', 'scene_003'} for scene_id in report['changedScenes']))
         self.assertTrue(
-            rewritten['scenes'][2]['spokenText'].lower().startswith(('đáng chú ý hơn là', 'vì thế', 'nhưng', 'quan trọng hơn'))
+            rewritten['scenes'][2]['spokenText'].lower().startswith(('đáng chú ý hơn là', 'vì thế', 'nhưng', 'quan trọng hơn', 'lịch phát trực tiếp'))
             or 'livestream' in rewritten['scenes'][2]['spokenText'].lower()
         )
 
@@ -209,6 +209,80 @@ class NarrationRewriteTests(unittest.TestCase):
             self.assertTrue((pipeline_dir / 'narration_rewrite.json').exists())
             rewrite_artifact = json.loads((pipeline_dir / 'narration_rewrite.json').read_text(encoding='utf-8'))
             self.assertIn('changedScenes', rewrite_artifact)
+
+    def test_apply_mmx_narration_updates_replaces_only_narration_fields(self) -> None:
+        plan = self.make_plan()
+        mmx_payload = {
+            'scenes': [
+                {
+                    'sceneId': 'scene_002',
+                    'contentSummary': 'Buổi livestream công khai sẽ là cột mốc mới trong vụ kiện này.',
+                    'spokenText': 'Tuần tới, vụ kiện này sẽ bước ra công khai bằng một buổi livestream mà ai cũng có thể theo dõi.',
+                    'screenText': 'Livestream công khai',
+                    'altHeadlineOptions': ['Livestream công khai', 'Vụ kiện ra ánh sáng'],
+                }
+            ]
+        }
+
+        updated = build_scene_plan.apply_mmx_narration_updates(plan, mmx_payload)
+
+        self.assertEqual(updated['scenes'][1]['spokenText'], 'Tuần tới, vụ kiện này sẽ bước ra công khai bằng một buổi livestream mà ai cũng có thể theo dõi.')
+        self.assertEqual(updated['scenes'][1]['contentSummary'], 'Buổi livestream công khai sẽ là cột mốc mới trong vụ kiện này.')
+        self.assertEqual(updated['scenes'][1]['screenText'], 'Livestream công khai')
+        self.assertEqual(updated['scenes'][1]['altHeadlineOptions'], ['Livestream công khai', 'Vụ kiện ra ánh sáng'])
+        self.assertEqual(updated['scenes'][1]['duration'], plan['scenes'][1]['duration'])
+        self.assertEqual(updated['scenes'][1]['factSource'], plan['scenes'][1]['factSource'])
+
+    def test_build_generic_editorial_bundle_prefers_mmx_narration_when_available(self) -> None:
+        video_input = {
+            'article': {
+                'title': 'AMD revenue jumps sharply on data center demand.',
+                'url': 'https://example.com/amd',
+                'summary': 'AMD says data center sales hit 5.8 billion dollars in Q1.',
+                'source': 'theverge',
+            },
+            'narration': {
+                'segments': [
+                    {'index': 1, 'text': 'AMD vừa báo doanh thu tăng mạnh.', 'estimatedDurationSec': 4.2},
+                    {'index': 2, 'text': 'Mảng data center đang kéo tăng trưởng lên rõ rệt.', 'estimatedDurationSec': 4.5},
+                    {'index': 3, 'text': 'Điều đó cho thấy cuộc đua hạ tầng AI vẫn rất nóng.', 'estimatedDurationSec': 4.0},
+                    {'index': 4, 'text': 'Đây không chỉ là chuyện của AMD mà còn là tín hiệu của cả thị trường.', 'estimatedDurationSec': 4.7},
+                ]
+            }
+        }
+
+        def fake_runner(prompt: str, model: str) -> dict:
+            self.assertIn('natural spoken Vietnamese', prompt)
+            return {
+                'scenes': [
+                    {
+                        'sceneId': 'scene_001',
+                        'contentSummary': 'AMD tăng doanh thu mạnh nhờ mảng data center.',
+                        'spokenText': 'AMD vừa báo doanh thu tăng vọt, và phần đáng chú ý nhất nằm ở mảng data center.',
+                        'screenText': 'AMD tăng vọt',
+                        'altHeadlineOptions': ['AMD tăng vọt', 'Data center bùng nổ'],
+                    },
+                    {
+                        'sceneId': 'scene_002',
+                        'contentSummary': 'Data center đạt 5,8 tỷ đô trong quý 1.',
+                        'spokenText': 'Cụ thể hơn, doanh thu data center của hãng đã chạm 5,8 tỷ đô chỉ trong quý 1.',
+                    },
+                ]
+            }
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            pipeline_dir = Path(tmpdir)
+            bundle = build_scene_plan.build_generic_editorial_bundle(
+                pipeline_dir,
+                video_input,
+                mmx_model='MiniMax-M2.7',
+                mmx_runner=fake_runner,
+            )
+
+            self.assertEqual(bundle['scene_plan_v2']['scenes'][0]['spokenText'], 'AMD vừa báo doanh thu tăng vọt, và phần đáng chú ý nhất nằm ở mảng data center.')
+            self.assertEqual(bundle['scene_plan_v2']['scenes'][1]['contentSummary'], 'Data center đạt 5,8 tỷ đô trong quý 1.')
+            self.assertEqual(bundle['scene_plan']['scenes'][0]['screenText'], 'AMD tăng vọt')
+            self.assertTrue((pipeline_dir / 'scene_plan_v2_mmx.json').exists())
 
 
 if __name__ == '__main__':

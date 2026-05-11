@@ -15,6 +15,18 @@ import type {AudioSegment, CaptionPhrase, TimelineProps} from '../types';
 const dbToLinear = (db: number) => Math.pow(10, db / 20);
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 
+const getSegmentDurationMs = (segment: AudioSegment) => {
+  return (
+    segment.voice?.durationMs ??
+    segment.durationMs ??
+    (segment.endMs !== undefined ? Math.max(0, segment.endMs - segment.startMs - segment.pauseAfterMs) : 0)
+  );
+};
+
+const isCaptionArray = (captions: AudioSegment['captions']): captions is CaptionPhrase[] => {
+  return Array.isArray(captions);
+};
+
 type Palette = {
   bg1: string;
   bg2: string;
@@ -121,15 +133,15 @@ const inferVariant = (segment: AudioSegment): Variant => {
 };
 
 const splitHeadline = (segment: AudioSegment) => {
-  const text = segment.visual?.headlineText || segment.headlineText || segment.text;
+  const text = segment.visual?.headlineText || segment.headlineText || segment.text || '';
   return text.split('\n').filter(Boolean).slice(0, 3);
 };
 
 const bodyText = (segment: AudioSegment) => segment.visual?.bodyText || segment.bodyText || segment.text;
 
 const getActivePhrase = (segment: AudioSegment, localMs: number): CaptionPhrase | undefined => {
-  const phrases = segment.captions ?? [];
-  return phrases.find((phrase) => localMs >= phrase.startMs && localMs < phrase.endMs) ?? phrases[phrases.length - 1];
+  const phrases = isCaptionArray(segment.captions) ? segment.captions : [];
+  return phrases.find((phrase: CaptionPhrase) => localMs >= phrase.startMs && localMs < phrase.endMs) ?? phrases[phrases.length - 1];
 };
 
 const sceneOpacity = (frame: number, durationInFrames: number) => {
@@ -622,8 +634,9 @@ const CaptionOverlay: React.FC<{ctx: SceneContext}> = ({ctx}) => {
 const SceneVisual: React.FC<{segment: AudioSegment; totalDurationMs: number}> = ({segment, totalDurationMs}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const durationInFrames = Math.max(1, Math.round((segment.durationMs / 1000) * fps));
-  const localMs = Math.min(segment.durationMs, (frame / fps) * 1000);
+  const segmentDurationMs = getSegmentDurationMs(segment);
+  const durationInFrames = Math.max(1, Math.round((segmentDurationMs / 1000) * fps));
+  const localMs = Math.min(segmentDurationMs, (frame / fps) * 1000);
   const variant = inferVariant(segment);
   const palette = palettes[variant];
   const phrase = getActivePhrase(segment, localMs);
@@ -670,29 +683,36 @@ export const DailyAiNewsV2: React.FC<TimelineProps> = (props) => {
   const bgmSpeakingVolume = dbToLinear(props.audio.backgroundMusic.volumeWhenVoiceDb);
   const bgmPauseVolume = dbToLinear(props.audio.backgroundMusic.volumeWhenNoVoiceDb);
   const totalFrames = Math.ceil((props.totalDurationMs / 1000) * fps);
+  const bgmSrc = props.audio.backgroundMusic.webSrc ?? props.audio.backgroundMusic.file;
 
   return (
     <AbsoluteFill style={{backgroundColor: '#020617', color: 'white', fontFamily: 'Inter, Arial, sans-serif'}}>
-      <Audio
-        src={staticFile(props.audio.backgroundMusic.webSrc.replace(/^\//, ''))}
-        volume={(f) => {
-          const ms = (f / fps) * 1000;
-          const inVoice = props.audio.segments.some((segment) => ms >= segment.startMs && ms < segment.startMs + segment.durationMs);
-          return inVoice ? bgmSpeakingVolume : bgmPauseVolume;
-        }}
-      />
+      {bgmSrc ? (
+        <Audio
+          src={staticFile(bgmSrc.replace(/^\//, ''))}
+          volume={(f) => {
+            const ms = (f / fps) * 1000;
+            const inVoice = props.audio.segments.some((segment) => ms >= segment.startMs && ms < segment.startMs + getSegmentDurationMs(segment));
+            return inVoice ? bgmSpeakingVolume : bgmPauseVolume;
+          }}
+        />
+      ) : null}
 
       {props.audio.segments.map((segment) => {
         const startFrame = Math.round((segment.startMs / 1000) * fps);
+        const voiceSrc = segment.webSrc ?? segment.voice?.file ?? segment.ttsPath;
+        if (!voiceSrc) {
+          return null;
+        }
         return (
           <Sequence key={`${segment.id}-audio`} from={startFrame}>
-            <Audio src={staticFile(segment.webSrc.replace(/^\//, ''))} />
+            <Audio src={staticFile(voiceSrc.replace(/^\//, ''))} />
           </Sequence>
         );
       })}
 
       {props.audio.segments.flatMap((segment) =>
-        segment.sfx.map((sfx, index) => {
+        (segment.sfx ?? []).map((sfx, index) => {
           const startFrame = Math.round((sfx.atMs / 1000) * fps);
           return (
             <Sequence key={`${segment.id}-sfx-${index}`} from={startFrame}>
@@ -704,7 +724,7 @@ export const DailyAiNewsV2: React.FC<TimelineProps> = (props) => {
 
       {props.audio.segments.map((segment) => {
         const startFrame = Math.round((segment.startMs / 1000) * fps);
-        const durationFrames = Math.max(1, Math.round((segment.durationMs / 1000) * fps));
+        const durationFrames = Math.max(1, Math.round((getSegmentDurationMs(segment) / 1000) * fps));
         return (
           <Sequence key={`${segment.id}-visual`} from={startFrame} durationInFrames={durationFrames}>
             <SceneVisual segment={segment} totalDurationMs={props.totalDurationMs} />

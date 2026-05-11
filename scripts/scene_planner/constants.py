@@ -9,7 +9,7 @@ ALLOWED_PLANNER_MODES = (
     'mmx_editorial',
 )
 
-DEFAULT_PLANNER_MODE = 'mmx_editorial'
+DEFAULT_PLANNER_MODE = 'heuristic'
 
 SCENE_COUNT_RULES = {
     'minScenes': 8,

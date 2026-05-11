@@ -1,21 +1,37 @@
 #!/usr/bin/env python3
 import argparse
+import concurrent.futures
 import shutil
 import subprocess
 import tempfile
+import threading
 from pathlib import Path
 
 from pipeline_common import ffprobe_duration_ms, get_pipeline_dir, load_json, now_iso, to_windows_path, save_json
 
+DEFAULT_MMX_VOICE = 'Vietnamese_polished_Announcer_v3'
+DEFAULT_MMX_SPEED = 1.20
+
 
 def run_powershell(command: str) -> subprocess.CompletedProcess:
-    return subprocess.run(['powershell.exe', '-NoProfile', '-Command', command], capture_output=True, text=True)
+    wrapped_command = f"[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; {command}"
+    result = subprocess.run(
+        ['powershell.exe', '-NoProfile', '-Command', wrapped_command],
+        capture_output=True,
+        text=False,
+    )
+    return subprocess.CompletedProcess(
+        result.args,
+        result.returncode,
+        stdout=result.stdout.decode('utf-8', errors='replace'),
+        stderr=result.stderr.decode('utf-8', errors='replace'),
+    )
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description='Generate one TTS file per scene using Windows mmx from WSL.')
     parser.add_argument('--date', required=True)
-    parser.add_argument('--voice', default='Vietnamese_kindhearted_girl')
+    parser.add_argument('--voice', default=DEFAULT_MMX_VOICE)
     parser.add_argument('--project-root', default=str(Path(__file__).resolve().parents[1]))
     parser.add_argument('--force', action='store_true')
     args = parser.parse_args()
@@ -34,11 +50,13 @@ def main() -> int:
         'version': 1,
         'generatedAt': now_iso(),
         'voice': args.voice,
+        'speed': DEFAULT_MMX_SPEED,
         'provider': 'mmx',
         'scenes': [],
     }
+    manifest_lock = threading.Lock()
 
-    for scene in scene_plan['scenes']:
+    def process_scene(scene):
         scene_id = scene['sceneId']
         text = scene['spokenText']
         out_path = tts_dir / f'{scene_id}.mp3'
@@ -47,15 +65,18 @@ def main() -> int:
 
         if out_path.exists() and srt_path.exists() and not args.force:
             duration_ms = ffprobe_duration_ms(out_path)
-            manifest['scenes'].append({
-                'sceneId': scene_id,
-                'voiceFile': str(out_path.relative_to(project_root)),
-                'subtitleFile': str(srt_path.relative_to(project_root)),
-                'durationMs': duration_ms,
-                'status': 'skipped-existing',
-                'text': text,
-            })
-            continue
+            with manifest_lock:
+                manifest['scenes'].append({
+                    'sceneId': scene_id,
+                    'voiceFile': str(out_path.relative_to(project_root)),
+                    'subtitleFile': str(srt_path.relative_to(project_root)),
+                    'durationMs': duration_ms,
+                    'status': 'skipped-existing',
+                    'voice': args.voice,
+                    'speed': DEFAULT_MMX_SPEED,
+                    'text': text,
+                })
+            return
 
         with tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf-8') as tf:
             tf.write(text)
@@ -65,7 +86,7 @@ def main() -> int:
             win_text_path = to_windows_path(tmp_path)
             win_out_path = to_windows_path(out_path)
             ps_command = (
-                f"mmx speech synthesize --text-file '{win_text_path}' --voice '{args.voice}' --speed {scene['tts']['speed']} --subtitles --out '{win_out_path}' --output json --non-interactive"
+                f"mmx speech synthesize --text-file '{win_text_path}' --voice '{args.voice}' --speed {DEFAULT_MMX_SPEED:.2f} --subtitles --out '{win_out_path}' --output json --non-interactive"
             )
             result = run_powershell(ps_command)
             log_path.write_text('\n'.join([
@@ -90,18 +111,27 @@ def main() -> int:
                 raise RuntimeError(f'mmx did not produce subtitle file for {scene_id}: {temp_srt}')
 
             duration_ms = ffprobe_duration_ms(out_path)
-            manifest['scenes'].append({
-                'sceneId': scene_id,
-                'voiceFile': str(out_path.relative_to(project_root)),
-                'subtitleFile': str(srt_path.relative_to(project_root)),
-                'durationMs': duration_ms,
-                'sampleRate': 32000,
-                'status': 'generated',
-                'text': text,
-            })
+            with manifest_lock:
+                manifest['scenes'].append({
+                    'sceneId': scene_id,
+                    'voiceFile': str(out_path.relative_to(project_root)),
+                    'subtitleFile': str(srt_path.relative_to(project_root)),
+                    'durationMs': duration_ms,
+                    'sampleRate': 32000,
+                    'status': 'generated',
+                    'voice': args.voice,
+                    'speed': DEFAULT_MMX_SPEED,
+                    'text': text,
+                })
         finally:
             tmp_path.unlink(missing_ok=True)
 
+    max_workers = min(4, len(scene_plan['scenes']))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
+        executor.map(process_scene, scene_plan['scenes'])
+
+    # Sort scenes by sceneId to keep deterministic order
+    manifest['scenes'].sort(key=lambda s: s['sceneId'])
     save_json(pipeline_dir / 'tts_manifest.json', manifest)
     print(pipeline_dir / 'tts_manifest.json')
     return 0

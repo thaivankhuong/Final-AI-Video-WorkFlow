@@ -38,12 +38,19 @@ def resolve_latest_run(project_root: Path, date: str) -> dict[str, Any]:
     }
 
 
+def get_run_output_dir(project_root: Path, date: str, run_stem: str) -> Path:
+    """Unified output directory for a single run: output/daily-ai-news/{date}/{runStem}/"""
+    return project_root / 'output' / 'daily-ai-news' / date / run_stem
+
+
 def get_pipeline_dir(project_root: Path, date: str, run_stem: str) -> Path:
-    return project_root / 'output' / 'pipeline' / 'daily-ai-news' / date / run_stem
+    """Legacy alias: returns unified run dir (all artifacts now live together)."""
+    return get_run_output_dir(project_root, date, run_stem)
 
 
 def get_video_output_dir(project_root: Path, date: str, run_stem: str) -> Path:
-    return project_root / 'output' / 'videos' / 'daily-ai-news' / date / run_stem
+    """Legacy alias: returns unified run dir (final.mp4 also lives here)."""
+    return get_run_output_dir(project_root, date, run_stem)
 
 
 def ffprobe_duration_ms(audio_path: Path) -> int:
@@ -55,7 +62,21 @@ def ffprobe_duration_ms(audio_path: Path) -> int:
 
 
 def to_windows_path(path: Path) -> str:
-    result = subprocess.run(['wslpath', '-w', str(path)], capture_output=True, text=True, check=True)
+    path_str = str(path)
+
+    # Already a native Windows path such as C:\foo or G:\bar.
+    if re.match(r'^[A-Za-z]:[\\/]', path_str):
+        return str(Path(path_str))
+
+    # Common WSL mount path such as /mnt/c/foo/bar -> C:\foo\bar
+    match = re.match(r'^/mnt/([A-Za-z])/(.*)$', path_str)
+    if match:
+        drive = match.group(1).upper()
+        remainder = match.group(2).replace('/', '\\')
+        return f'{drive}:\\{remainder}'
+
+    # Fallback for true WSL paths when wslpath is available.
+    result = subprocess.run(['wslpath', '-w', path_str], capture_output=True, text=True, check=True)
     return result.stdout.strip()
 
 
@@ -83,3 +104,60 @@ def parse_mmx_json_output(raw: str) -> Any:
     if not combined:
         raise ValueError('MMX response did not contain text content')
     return json.loads(strip_code_fences(combined))
+
+
+def run_codex_text_prompt(prompt: str) -> str:
+    import os
+    import tempfile
+
+    with tempfile.NamedTemporaryFile(mode='w+', delete=False, encoding='utf-8') as prompt_file:
+        prompt_file.write(prompt)
+        prompt_file_path = prompt_file.name
+
+    with tempfile.NamedTemporaryFile(mode='w+', delete=False, encoding='utf-8') as out_file:
+        output_file_path = out_file.name
+
+    command = [
+        "codex.cmd", "exec",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "-o", output_file_path
+    ]
+
+    env = os.environ.copy()
+    env["PYTHONIOENCODING"] = "utf-8"
+    env["PYTHONUTF8"] = "1"
+
+    try:
+        with open(prompt_file_path, "r", encoding="utf-8") as stdin_f:
+            result = subprocess.run(
+                command,
+                stdin=stdin_f,
+                capture_output=True,
+                text=True,
+                encoding='utf-8',
+                errors='replace',
+                timeout=600,
+                env=env,
+            )
+
+        if result.returncode != 0:
+            raise RuntimeError(f"Codex failed with code {result.returncode}:\n{result.stderr}")
+
+        with open(output_file_path, 'r', encoding='utf-8', errors='replace') as f:
+            response = f.read()
+
+        code_lines = []
+        in_code = False
+        for line in response.splitlines():
+            if line.startswith("```tsx") or line.startswith("```typescript") or line.startswith("```react"):
+                in_code = True
+                continue
+            elif line.startswith("```") and in_code:
+                break
+            if in_code:
+                code_lines.append(line)
+
+        return "\n".join(code_lines) if code_lines else strip_code_fences(response)
+    finally:
+        Path(prompt_file_path).unlink(missing_ok=True)
+        Path(output_file_path).unlink(missing_ok=True)

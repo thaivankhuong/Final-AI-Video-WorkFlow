@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NewWorkFlow-ATom | Source Picker</title>
+    <meta name="description" content="Select multiple crawl sources and trigger crawling from a premium Source Picker interface.">
+    <link rel="stylesheet" href="/ui-assets/newworkflow-atom.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">ATom Workflow Lab</p>
+          <h1 id="page-title">NewWorkFlow-ATom • Source Picker</h1>
+        </div>
+        <nav class="topbar-actions" aria-label="Primary navigation">
+          <a id="nav-dashboard" class="ghost-btn" href="/">Dashboard</a>
+          <a id="nav-workflow-studio" class="ghost-btn" href="/ui/workflow-studio">Workflow Studio</a>
+        </nav>
+      </header>
+
+      <section class="hero-card" aria-labelledby="page-title">
+        <h2>Choose data sources to crawl</h2>
+        <p>
+          Tick one or more sources below, then click Crawl Selected. This phase focuses on source selection UX only.
+        </p>
+      </section>
+
+      <section class="panel source-picker-panel" aria-label="Source picker">
+        <div class="source-picker-header">
+          <div>
+            <h3>Khối A — Source Picker</h3>
+            <p id="source-picker-status" class="panel-subtitle">Loading sources...</p>
+          </div>
+          <div class="source-picker-actions">
+            <button id="btn-select-all" class="secondary-btn" type="button">Select all</button>
+            <button id="btn-clear-all" class="secondary-btn" type="button">Clear</button>
+            <button id="btn-crawl-selected" class="primary-btn" type="button">Crawl Selected</button>
+          </div>
+        </div>
+
+        <div id="source-list" class="source-list" role="group" aria-label="Crawl source list"></div>
+      </section>
+
+      <section class="panel">
+        <h3>Inspector</h3>
+        <pre id="inspector" class="json-box">{ "status": "waiting_for_source_selection" }</pre>
+      </section>
+    </main>
+
+    <script src="/ui-assets/newworkflow-atom.js"></script>
+  </body>
+</html>

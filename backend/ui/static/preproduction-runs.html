@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Preproduction Runs</title>
+    <link rel="stylesheet" href="/ui-assets/preproduction-runs.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">AI Video Platform</p>
+          <h1>Preproduction Runs</h1>
+          <p class="lede">Operator view for verified pipeline runs, planner metadata, and artifact checkpoints.</p>
+        </div>
+        <button id="refresh-button" class="refresh-button" type="button">Refresh</button>
+      </header>
+
+      <main class="layout">
+        <section class="panel run-list-panel">
+          <div class="panel-header">
+            <h2>Runs</h2>
+            <p id="run-count" class="panel-meta">Loading...</p>
+          </div>
+          <div id="run-list" class="run-list"></div>
+        </section>
+
+        <section class="panel detail-panel">
+          <div class="panel-header">
+            <h2>Run Detail</h2>
+            <p id="detail-status" class="panel-meta">Select a run</p>
+          </div>
+          <div id="run-detail" class="run-detail empty-state">
+            Pick a preproduction run from the left to inspect planner status, artifact paths, and final render presence.
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/ui-assets/preproduction-runs.js"></script>
+  </body>
+  </html>

@@ -1,70 +1,52 @@
 # Next Steps
 
 Last updated
-- 2026-05-01 00:09 +07
+- 2026-05-12 11:08 +07
 
 ## Current active step
-1. Ổn định MMX output reliability cho `scripts/02_build_scene_plan.py`
-   - mục tiêu: để `mmx_editorial` trả JSON hợp lệ và pass validator ổn định
-   - đây là bước đang làm dở và là ưu tiên số 1
+1. Stabilize the new workflow run orchestration and step-board UI as the primary workflow surface.
+   - Goal: operator can create a run, choose step 0 mode, edit step config/input, and execute step-by-step from UI.
+2. Keep the verified `mmx_editorial` sample path intact while the new workflow orchestration replaces the old runner surface.
 
 ## Why this is the next step
-- Kiến trúc B đã chốt xong.
-- Fallback chain đã hoạt động.
-- Điểm nghẽn hiện tại không còn là schema hay compatibility.
-- Điểm nghẽn là MMX output malformed JSON trong sample run `2026-04-30`.
+- The backend now exposes `/api/v1/workflow-runs`, `/api/v1/workflow-presets`, and `/api/v1/workflow-sources`.
+- Workflow Studio now renders visible pipeline steps with editable step config and input data.
+- The old full-workflow button is no longer sufficient for the desired operator experience.
+- `mmx_editorial` sample quality remains a protected checkpoint and should not be regressed while the orchestration UI is being refined.
 
 ## Exact resume flow for next session
-1. Đọc `.planning/PROGRESS.md`
-2. Mở sample run này:
-   - `output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/`
-3. Kiểm tra planner metadata trong:
-   - `scene_plan.json`
-   - `scene_plan_v2.json`
-4. Làm tiếp reliability hardening cho MMX theo thứ tự ưu tiên dưới đây.
+1. Read `.planning/CURRENT.md`
+2. Start the local API/UI on `development`
+3. Open `/ui/workflow-studio`
+4. Create a workflow run and verify step 0 -> step 2 execution through the new step board
+5. Continue replacing remaining legacy direct controls with workflow-run-native interactions
 
 ## Priority order
 
-### Priority 1 - Harden MMX JSON output
-1. Siết response contract của prompt
-   - nhấn mạnh JSON only
-   - không markdown
-   - không prose ngoài object
-   - tránh field dư
-2. Giảm payload gửi vào MMX
-   - chỉ gửi fields thật sự cần cho editorial planning
-   - hạn chế text dài không cần thiết
-3. Thêm lớp parse/repair mỏng trước khi reject hoàn toàn
-   - chỉ repair JSON cấu trúc nhẹ nếu an toàn
-   - nếu repair fail thì mới fallback
-4. Log rõ raw MMX output và parse failure reason để debug nhanh hơn
+### Priority 1 - Review actual quality
+1. Review `final12-05-2026-10-28-44.mp4`
+2. Compare rendered pacing and headlines against `scene_plan.json`
+3. Note whether MMX primary path improved editorial quality enough to keep
 
-### Priority 2 - Re-run planner verification
-5. Chạy lại:
-   - `python3 scripts/02_build_scene_plan.py --date 2026-04-30 --planner mmx_editorial`
-6. Xác nhận trong `scene_plan.json`:
-   - `planner.type = mmx_editorial`
-   - không còn `planner.stage = fallback`
-7. Xác nhận artifacts vẫn hợp lệ:
-   - `claim_units.json`
-   - `story_beats.json`
-   - `scene_plan_v2.json`
-   - `scene_plan.json`
+### Priority 2 - Decide the next product slice
+4. If deterministic page fallback is acceptable:
+   - shift to artifact/log preview or review actions instead of more parser work
+5. If `logs/mmx_planner/page-plan__parse-error.txt` still matters:
+   - harden MMX page-plan output the same way
 
-### Priority 3 - Re-run downstream after planner passes
-8. Chạy lại các bước downstream cho cùng date:
-   - `scripts/03_generate_tts.py`
-   - `scripts/04_build_caption_timeline.py`
-   - `scripts/05_build_visual_manifest.py`
-   - `scripts/06_select_audio_assets.py`
-   - `scripts/07_build_master_timeline.py`
-9. Nếu mọi thứ ổn, mới cân nhắc render lại video cho `2026-04-30`
+### Priority 3 - Preserve the current checkpoint
+6. Keep sample `2026-05-11` as the verified MMX-primary checkpoint
+7. Do not regress `planner.type = mmx_editorial` on this sample without rerunning downstream verification
+8. Build future operator views on top of `/api/v1/preproduction-runs` and `/api/v1/preproduction-runs/{date}/{run_stem}`
+9. Preserve `/ui/preproduction-runs` as the current operator entry point
 
-## Definition of done for current milestone
-- `mmx_editorial` tạo được `scene_plan_v2.json` hợp lệ
-- compile ra `scene_plan.json` hợp lệ
-- `planner.type` trong output là `mmx_editorial`, không phải fallback
-- downstream vẫn chạy không vỡ contract
+## Definition of done for the current milestone
+- `scene_plan.json` for sample `2026-05-11` has `planner.type = mmx_editorial`
+- downstream artifacts rebuild cleanly
+- fresh render completes for the same sample
+- backend preproduction visibility exists for UI consumption
+- first operator web UI exists for this backend slice and shows richer read-only detail
+- residual risks are captured in `PROGRESS.md`
 
 ## If there is only time for one thing tomorrow
-- Chỉ làm bước này: sửa để MMX output JSON sạch hơn và re-run `02_build_scene_plan.py`.
+- Review the new render and then decide whether the next slice is artifact/log preview in the UI or more MMX page-plan hardening.

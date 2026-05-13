@@ -69,3 +69,13 @@ assets/
 tools/hyperframes
 tools/whisperx-venv
 video-repos
+
+# Local OMX / IDE state (do not commit)
+.omx/
+.worktrees/
+
+# Local skill copies / nested skills path (do not commit)
+Skills/skills/
+
+# Debug scratch files
+debug_02_log.txt

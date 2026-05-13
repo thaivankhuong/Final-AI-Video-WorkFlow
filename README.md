@@ -28,7 +28,26 @@ Quick start:
 4. Review outputs: `content/scripts/daily-ai-news/YYYY-MM-DD/`, `output/videos/daily-ai-news/`
 5. Browse upstream: `video-repos/remotion/`, `video-repos/hyperframes/`
 
+UI/dev runtime:
+1. Start the active development runtime: `powershell -ExecutionPolicy Bypass -File .\scripts\run_ui.ps1`
+2. Open:
+   - `http://127.0.0.1:3012/`
+   - `http://127.0.0.1:3012/ui/preproduction-runs`
+   - `http://127.0.0.1:3012/ui/workflow-studio`
+
 Important notes:
 - `mmx` is available through Windows Volta, so WSL-native execution fails. This project uses `powershell.exe` to call `mmx`.
 - Output audio/video paths follow the date-based naming convention from the plan.
 - The first version intentionally keeps audio design simple: one BGM track + one intro highlight SFX.
+
+Runtime split:
+- Legacy one-click runner:
+  - `run_full_workflow.py`
+  - `backend/full_workflow/*`
+- New primary workflow orchestration:
+  - `backend/workflow_runs/*`
+  - `backend/ui/static/workflow-studio.*`
+- The original step engines `scripts/01..09` are still the actual executors. The new orchestration layer wraps them; it does not replace them.
+
+See also:
+- `docs/workflow-runtime.md`

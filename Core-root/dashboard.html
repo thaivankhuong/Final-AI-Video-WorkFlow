@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Operator Dashboard</title>
+    <link rel="stylesheet" href="/ui-assets/dashboard.css">
+  </head>
+  <body>
+    <div class="dashboard-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Video Platform</p>
+          <h1>Operator Dashboard</h1>
+          <p class="lede">Checkpoint-driven control room for verified preproduction runs, planner health, and final render readiness.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="action-link primary" href="/ui/preproduction-runs">Open Run Browser</a>
+          <a class="action-link primary" href="/ui/workflow-studio">Open Workflow Studio</a>
+          <a class="action-link primary" href="/ui/newworkflow-atom">NewWorkFlow-ATom</a>
+          <button id="refresh-button" class="action-link secondary" type="button">Refresh Overview</button>
+        </div>
+      </header>
+
+      <main class="dashboard-grid">
+        <section class="panel overview-panel">
+          <div class="panel-header">
+            <h2>Overview</h2>
+            <p id="dashboard-status" class="panel-meta">Loading live data...</p>
+          </div>
+          <div id="overview-cards" class="overview-cards"></div>
+        </section>
+
+        <section class="panel latest-panel">
+          <div class="panel-header">
+            <h2>Latest Run</h2>
+            <p id="latest-status" class="panel-meta">Waiting for data...</p>
+          </div>
+          <div id="latest-run" class="latest-run empty-state">
+            Dashboard is fetching the most recent preproduction run.
+          </div>
+        </section>
+
+        <section class="panel checkpoints-panel">
+          <div class="panel-header">
+            <h2>Checkpoint Rules</h2>
+            <p class="panel-meta">What counts as ready</p>
+          </div>
+          <div class="rule-list">
+            <div class="rule-card">
+              <h3>Planner Primary</h3>
+              <p>The preferred checkpoint is `planner.type = mmx_editorial` on a verified sample.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Downstream Clean</h3>
+              <p>TTS, captions, visual manifest, selected audio, and `master_timeline.json` should all rebuild cleanly.</p>
+            </div>
+            <div class="rule-card">
+              <h3>Render Present</h3>
+              <p>A final video artifact should exist before the run is treated as operator-ready.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/ui-assets/dashboard.js"></script>
+  </body>
+  </html>

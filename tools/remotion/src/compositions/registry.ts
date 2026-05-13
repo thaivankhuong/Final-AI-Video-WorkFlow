@@ -6,7 +6,7 @@ import {DailyAiNewsDynamicV2} from './DailyAiNewsDynamicV2';
 import {DailyAiNewsDynamicV3} from './DailyAiNewsDynamicV3';
 import {DailyAiNewsDynamicV4} from './DailyAiNewsDynamicV4';
 // [BEGIN_GENERATED_IMPORTS]
-import {DailyAiNewsDynamicV15} from './generated/DailyAiNewsDynamicV15';
+import {DailyAiNewsDynamicV16} from './generated/DailyAiNewsDynamicV16';
 // [END_GENERATED_IMPORTS]
 import type {TimelineProps} from '../types';
 
@@ -56,10 +56,10 @@ export const DAILY_AI_NEWS_TEMPLATES: DailyAiNewsTemplateDefinition[] = [
   },
   // [BEGIN_GENERATED_TEMPLATES]
   {
-    id: 'DailyAiNewsDynamicV15',
-    label: 'Daily AI News Dynamic V15',
+    id: 'DailyAiNewsDynamicV16',
+    label: 'Daily AI News Dynamic V16',
     styleFamily: 'content_driven_compiler',
-    component: DailyAiNewsDynamicV15,
+    component: DailyAiNewsDynamicV16,
   },
   // [END_GENERATED_TEMPLATES]
 ];

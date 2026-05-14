@@ -1,0 +1,195 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn, thay vì bạn phải tự mò lại thông tin rời rạc. Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Ví dụ, nếu bạn",
+      "lines": [
+        "Ví dụ, nếu bạn"
+      ],
+      "startMs": 0,
+      "endMs": 729,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đang muốn email về",
+      "lines": [
+        "đang muốn email về"
+      ],
+      "startMs": 729,
+      "endMs": 1723,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "một dự án cụ thể,",
+      "lines": [
+        "một dự án cụ thể,"
+      ],
+      "startMs": 1723,
+      "endMs": 2584,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 4,
+      "text": "AI sẽ tự động kéo",
+      "lines": [
+        "AI sẽ tự động kéo"
+      ],
+      "startMs": 2584,
+      "endMs": 3445,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "dữ liệu liên quan từ tài",
+      "lines": [
+        "dữ liệu liên quan từ tài"
+      ],
+      "startMs": 3445,
+      "endMs": 4704,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "liệu trên Drive hoặc email",
+      "lines": [
+        "liệu trên Drive hoặc email"
+      ],
+      "startMs": 4704,
+      "endMs": 6161,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "trước đó của bạn",
+      "lines": [
+        "trước đó của bạn"
+      ],
+      "startMs": 6161,
+      "endMs": 7022,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "để nội dung được chính xác",
+      "lines": [
+        "để nội dung được chính xác"
+      ],
+      "startMs": 7022,
+      "endMs": 8413,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 9,
+      "text": "và phù hợp hơn,",
+      "lines": [
+        "và phù hợp hơn,"
+      ],
+      "startMs": 8413,
+      "endMs": 9208,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 10,
+      "text": "thay vì bạn phải tự",
+      "lines": [
+        "thay vì bạn phải tự"
+      ],
+      "startMs": 9208,
+      "endMs": 10202,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 11,
+      "text": "mò lại thông tin rời rạc.",
+      "lines": [
+        "mò lại thông tin rời rạc."
+      ],
+      "startMs": 10202,
+      "endMs": 11527,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "Điều này cho thấy Google",
+      "lines": [
+        "Điều này cho thấy Google"
+      ],
+      "startMs": 11527,
+      "endMs": 12852,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 13,
+      "text": "đang đẩy mạnh hướng đi",
+      "lines": [
+        "đang đẩy mạnh hướng đi"
+      ],
+      "startMs": 12852,
+      "endMs": 14044,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 14,
+      "text": "cá nhân hóa hoàn toàn",
+      "lines": [
+        "cá nhân hóa hoàn toàn"
+      ],
+      "startMs": 14044,
+      "endMs": 15170,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 15,
+      "text": "cho các công cụ AI.",
+      "lines": [
+        "cho các công cụ AI."
+      ],
+      "startMs": 15170,
+      "endMs": 16164,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

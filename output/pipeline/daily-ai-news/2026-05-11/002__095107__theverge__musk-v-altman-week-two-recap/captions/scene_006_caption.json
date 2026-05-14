@@ -1,0 +1,124 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "dù phán quyết cuối cùng thế nào, tuần thứ hai này đã để lại dấu chắc chắn trong hồ sơ pháp lý và trong cuộc thảo luận rộng hơn về tương lai của openai nói riêng và của ngành trí tuệ nhân tạo nói chung.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "dù phán quyết cuối cùng thế nào,",
+      "lines": [
+        "dù phán quyết",
+        "cuối cùng thế nào,"
+      ],
+      "startMs": 0,
+      "endMs": 1531,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 2,
+      "text": "tuần thứ hai này đã",
+      "lines": [
+        "tuần thứ hai này đã"
+      ],
+      "startMs": 1531,
+      "endMs": 2414,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "để lại dấu chắc chắn",
+      "lines": [
+        "để lại dấu chắc chắn"
+      ],
+      "startMs": 2414,
+      "endMs": 3356,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong hồ sơ pháp lý",
+      "lines": [
+        "trong hồ sơ pháp lý"
+      ],
+      "startMs": 3356,
+      "endMs": 4239,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và trong cuộc thảo",
+      "lines": [
+        "và trong cuộc thảo"
+      ],
+      "startMs": 4239,
+      "endMs": 5122,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "luận rộng hơn về tương",
+      "lines": [
+        "luận rộng hơn về tương"
+      ],
+      "startMs": 5122,
+      "endMs": 6182,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "lai của openai nói riêng",
+      "lines": [
+        "lai của openai nói riêng"
+      ],
+      "startMs": 6182,
+      "endMs": 7359,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "và của ngành trí",
+      "lines": [
+        "và của ngành trí"
+      ],
+      "startMs": 7359,
+      "endMs": 8124,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 9,
+      "text": "tuệ nhân tạo nói chung.",
+      "lines": [
+        "tuệ nhân tạo nói chung."
+      ],
+      "startMs": 8124,
+      "endMs": 9242,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

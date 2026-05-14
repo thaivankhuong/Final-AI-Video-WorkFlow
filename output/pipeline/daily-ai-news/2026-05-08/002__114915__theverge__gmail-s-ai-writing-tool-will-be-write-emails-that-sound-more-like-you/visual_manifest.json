@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 13716,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+        "bodyText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 15228,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+        "bodyText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "timeline_flow",
+      "durationMs": 16164,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+        "bodyText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "comparison_split",
+      "durationMs": 15300,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+        "bodyText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "impact_matrix",
+      "durationMs": 11447,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+        "bodyText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "takeaway_punch",
+      "durationMs": 6467,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+        "bodyText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

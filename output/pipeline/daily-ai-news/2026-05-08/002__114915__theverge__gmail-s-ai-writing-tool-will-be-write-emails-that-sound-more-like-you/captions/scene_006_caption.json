@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đây là ranh giới mà cả",
+      "lines": [
+        "Đây là ranh giới mà cả"
+      ],
+      "startMs": 0,
+      "endMs": 956,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "người dùng lẫn các công ty",
+      "lines": [
+        "người dùng lẫn các công ty"
+      ],
+      "startMs": 956,
+      "endMs": 2137,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "công nghệ sẽ phải cân nhắc",
+      "lines": [
+        "công nghệ sẽ phải cân nhắc"
+      ],
+      "startMs": 2137,
+      "endMs": 3318,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "khi AI ngày càng len",
+      "lines": [
+        "khi AI ngày càng len"
+      ],
+      "startMs": 3318,
+      "endMs": 4218,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "lỏi sâu hơn vào cách",
+      "lines": [
+        "lỏi sâu hơn vào cách"
+      ],
+      "startMs": 4218,
+      "endMs": 5118,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "chúng ta giao tiếp hằng ngày.",
+      "lines": [
+        "chúng ta giao tiếp hằng ngày."
+      ],
+      "startMs": 5118,
+      "endMs": 6467,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

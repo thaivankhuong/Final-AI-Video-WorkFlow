@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:03,662
+Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu.
+
+2
+00:00:03,816 --> 00:00:15,163
+Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa,mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.

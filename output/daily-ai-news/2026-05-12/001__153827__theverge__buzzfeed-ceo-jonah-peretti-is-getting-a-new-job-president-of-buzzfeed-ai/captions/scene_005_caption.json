@@ -1,0 +1,88 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo bạo hơn trong cuộc đua truyền thông số.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Với Byron Allen ở ghế điều hành",
+      "lines": [
+        "Với Byron Allen",
+        "ở ghế điều hành"
+      ],
+      "startMs": 0,
+      "endMs": 1678,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 2,
+      "text": "và Peretti dẫn dắt mảng AI,",
+      "lines": [
+        "và Peretti dẫn dắt mảng AI,"
+      ],
+      "startMs": 1678,
+      "endMs": 3154,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "BuzzFeed đang cho thấy",
+      "lines": [
+        "BuzzFeed đang cho thấy"
+      ],
+      "startMs": 3154,
+      "endMs": 4429,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "họ muốn đi một",
+      "lines": [
+        "họ muốn đi một"
+      ],
+      "startMs": 4429,
+      "endMs": 5167,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 5,
+      "text": "bước đi táo bạo hơn",
+      "lines": [
+        "bước đi táo bạo hơn"
+      ],
+      "startMs": 5167,
+      "endMs": 6174,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trong cuộc đua truyền thông số.",
+      "lines": [
+        "trong cuộc đua truyền thông số."
+      ],
+      "startMs": 6174,
+      "endMs": 7918,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

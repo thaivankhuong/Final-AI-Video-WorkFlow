@@ -1,0 +1,1 @@
+Create a timeline with segment ordering, startMs, pauses, subtitles, image timing, and optional SFX markers.

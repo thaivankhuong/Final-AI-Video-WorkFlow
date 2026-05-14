@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vấn đề không nằm ở một sai lầm đơn lẻ. Đây là vấn đề cấu trúc trong lãnh đạo OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến những người đang cố gắng giữ vững tiêu chuẩn của tổ chức.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vấn đề không nằm ở",
+      "lines": [
+        "Vấn đề không nằm ở"
+      ],
+      "startMs": 0,
+      "endMs": 876,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "một sai lầm đơn lẻ.",
+      "lines": [
+        "một sai lầm đơn lẻ."
+      ],
+      "startMs": 876,
+      "endMs": 1814,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Đây là vấn đề cấu trúc",
+      "lines": [
+        "Đây là vấn đề cấu trúc"
+      ],
+      "startMs": 1814,
+      "endMs": 2877,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong lãnh đạo OpenAI,",
+      "lines": [
+        "trong lãnh đạo OpenAI,"
+      ],
+      "startMs": 2877,
+      "endMs": 4065,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "ảnh hưởng trực tiếp",
+      "lines": [
+        "ảnh hưởng trực tiếp"
+      ],
+      "startMs": 4065,
+      "endMs": 5066,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đến quyết định an toàn",
+      "lines": [
+        "đến quyết định an toàn"
+      ],
+      "startMs": 5066,
+      "endMs": 6192,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và đến những người",
+      "lines": [
+        "và đến những người"
+      ],
+      "startMs": 6192,
+      "endMs": 7130,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 8,
+      "text": "đang cố gắng giữ vững",
+      "lines": [
+        "đang cố gắng giữ vững"
+      ],
+      "startMs": 7130,
+      "endMs": 8193,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 9,
+      "text": "tiêu chuẩn của tổ chức.",
+      "lines": [
+        "tiêu chuẩn của tổ chức."
+      ],
+      "startMs": 8193,
+      "endMs": 9381,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

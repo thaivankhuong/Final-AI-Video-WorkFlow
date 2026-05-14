@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tức là chỉ riêng dự án này thôi đã cần gấp đôi lượng điện năng của cả một bang.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tức là chỉ riêng",
+      "lines": [
+        "Tức là chỉ riêng"
+      ],
+      "startMs": 0,
+      "endMs": 831,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "dự án này thôi đã",
+      "lines": [
+        "dự án này thôi đã"
+      ],
+      "startMs": 831,
+      "endMs": 1662,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "cần gấp đôi lượng điện",
+      "lines": [
+        "cần gấp đôi lượng điện"
+      ],
+      "startMs": 1662,
+      "endMs": 2813,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "năng của cả một bang.",
+      "lines": [
+        "năng của cả một bang."
+      ],
+      "startMs": 2813,
+      "endMs": 3901,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

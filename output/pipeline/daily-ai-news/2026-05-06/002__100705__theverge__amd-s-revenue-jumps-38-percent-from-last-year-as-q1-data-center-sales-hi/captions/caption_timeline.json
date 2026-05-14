@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "mode": "phrase_v1",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_001_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_002",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_002_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 11
+    },
+    {
+      "sceneId": "scene_003",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_003_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 10
+    },
+    {
+      "sceneId": "scene_004",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_004_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 13
+    },
+    {
+      "sceneId": "scene_005",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_005_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 13
+    },
+    {
+      "sceneId": "scene_006",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_006_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 15
+    }
+  ]
+}

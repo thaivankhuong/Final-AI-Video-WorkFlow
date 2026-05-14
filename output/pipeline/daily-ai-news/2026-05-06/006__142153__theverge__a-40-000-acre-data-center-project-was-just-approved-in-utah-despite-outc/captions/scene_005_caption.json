@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Câu chuyện này phản",
+      "lines": [
+        "Câu chuyện này phản"
+      ],
+      "startMs": 0,
+      "endMs": 271,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "ánh một nghịch lý",
+      "lines": [
+        "ánh một nghịch lý"
+      ],
+      "startMs": 271,
+      "endMs": 508,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "lớn của thời đại AI:",
+      "lines": [
+        "lớn của thời đại AI:"
+      ],
+      "startMs": 508,
+      "endMs": 779,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "chính công nghệ được quảng",
+      "lines": [
+        "chính công nghệ được quảng"
+      ],
+      "startMs": 779,
+      "endMs": 1152,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "cáo là sạch và hiện",
+      "lines": [
+        "cáo là sạch và hiện"
+      ],
+      "startMs": 1152,
+      "endMs": 1406,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đại lại đang tiêu tốn",
+      "lines": [
+        "đại lại đang tiêu tốn"
+      ],
+      "startMs": 1406,
+      "endMs": 1694,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "nguồn năng lượng khổng lồ,",
+      "lines": [
+        "nguồn năng lượng khổng lồ,"
+      ],
+      "startMs": 1694,
+      "endMs": 2067,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 8,
+      "text": "và bất kỳ ai sống",
+      "lines": [
+        "và bất kỳ ai sống"
+      ],
+      "startMs": 2067,
+      "endMs": 2287,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 9,
+      "text": "gần những dự án như thế",
+      "lines": [
+        "gần những dự án như thế"
+      ],
+      "startMs": 2287,
+      "endMs": 2592,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 10,
+      "text": "này đều phải trả giá.",
+      "lines": [
+        "này đều phải trả giá."
+      ],
+      "startMs": 2592,
+      "endMs": 2879,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

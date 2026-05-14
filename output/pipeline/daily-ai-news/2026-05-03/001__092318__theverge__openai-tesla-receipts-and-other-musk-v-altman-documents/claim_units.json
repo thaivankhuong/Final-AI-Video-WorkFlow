@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "articleTitle": "OpenAI Tesla receipts and other Musk v. Altman documents.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/922550/openai-tesla-receipts-and-other-musk-v-altman-documents",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Chào mọi người, hôm nay không có diễn biến mới tại tòa án, nhưng lại có một thông tin khá thú vị dành cho những ai đang theo dõi vụ kiện giữa Elon Musk và Sam Altman liên quan đến OpenAI",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 125,
+      "tags": [
+        "contrast",
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Cụ thể, tòa án đã bổ sung thêm nhiều bằng chứng mới vào hồ sơ vụ việc, trong đó đáng chú ý nhất là những tài liệu liên quan đến việc Elon Musk tặng xe Tesla Model 3 cho OpenAI",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 120,
+      "tags": [
+        "question",
+        "specificity"
+      ]
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Vụ kiện này xoay quanh câu hỏi liệu OpenAI có đi chệch khỏi sứ mệnh phi lợi nhuận ban đầu hay không, khi hãng chuyển đổi sang mô hình lợi nhuận và hợp tác sâu hơn với Microsoft",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 115,
+      "tags": [
+        "business",
+        "legal",
+        "question",
+        "research",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Việc các biên nhận Tesla được đưa vào hồ sơ bằng chứng cho thấy hai bên từng có mối quan hệ rất gần gũi",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 68,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Dù phiên xử hôm nay không có cập nhật gì đặc biệt, nhưng những bằng chứng mới được công bố cho thấy cuộc chiến pháp lý này sẽ còn kéo dài và phức tạp hơn nữa",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 111,
+      "tags": [
+        "contrast",
+        "legal",
+        "product"
+      ]
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "nhưng lại có một thông tin khá thú vị dành cho những ai đang theo dõi vụ kiện giữa Elon Musk và Sam Altman liên quan đến OpenAI",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 93,
+      "tags": [
+        "contrast",
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "trong đó đáng chú ý nhất là những tài liệu liên quan đến việc Elon Musk tặng xe Tesla Model 3 cho OpenAI",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 80,
+      "tags": [
+        "question",
+        "specificity"
+      ]
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Vụ kiện này xoay quanh câu hỏi liệu OpenAI có đi chệch khỏi sứ mệnh phi lợi nhuận ban đầu hay không",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 77,
+      "tags": [
+        "business",
+        "legal",
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "nhưng những bằng chứng mới được công bố cho thấy cuộc chiến pháp lý này sẽ còn kéo dài và phức tạp hơn nữa",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 81,
+      "tags": [
+        "contrast",
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Bây giờ những mối quan hệ đó đã trở thành đối thủ trong một vụ kiện tại tòa",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 64,
+      "tags": [
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "[Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/tesla-email-evidence-musk-altman.png?quality=90&strip=all]",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.98,
+      "score": 82,
+      "tags": [
+        "question",
+        "specificity"
+      ]
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "No courtroom updates today, but we have updated our rundown of the evidence with the latest exhibits added in Elon v",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.95,
+      "score": 50,
+      "tags": [
+        "general"
+      ]
+    }
+  ]
+}

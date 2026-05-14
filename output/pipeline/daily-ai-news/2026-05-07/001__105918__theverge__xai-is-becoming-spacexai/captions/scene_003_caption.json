@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Elon Musk đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty riêng biệt nữa. Tất cả sẽ được sáp nhập vào SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Elon Musk đã nói",
+      "lines": [
+        "Elon Musk đã nói"
+      ],
+      "startMs": 0,
+      "endMs": 975,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "thẳng rằng xAI sẽ không",
+      "lines": [
+        "thẳng rằng xAI sẽ không"
+      ],
+      "startMs": 975,
+      "endMs": 2401,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "còn tồn tại như một",
+      "lines": [
+        "còn tồn tại như một"
+      ],
+      "startMs": 2401,
+      "endMs": 3526,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "công ty riêng biệt nữa.",
+      "lines": [
+        "công ty riêng biệt nữa."
+      ],
+      "startMs": 3526,
+      "endMs": 4952,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Tất cả sẽ được",
+      "lines": [
+        "Tất cả sẽ được"
+      ],
+      "startMs": 4952,
+      "endMs": 5777,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 6,
+      "text": "sáp nhập vào SpaceXAI,",
+      "lines": [
+        "sáp nhập vào SpaceXAI,"
+      ],
+      "startMs": 5777,
+      "endMs": 7203,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tức là các sản phẩm",
+      "lines": [
+        "tức là các sản phẩm"
+      ],
+      "startMs": 7203,
+      "endMs": 8328,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trí tuệ nhân tạo của SpaceX.",
+      "lines": [
+        "trí tuệ nhân tạo của SpaceX."
+      ],
+      "startMs": 8328,
+      "endMs": 10054,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

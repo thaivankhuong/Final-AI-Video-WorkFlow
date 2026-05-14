@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,954
+Elon Musk đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty riêng biệt nữa. Tất cả sẽ được sáp nhập vào SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX.

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-30T10:52:58.640758+07:00",
+  "run": {
+    "date": "2026-04-29",
+    "runStem": "002__231724__theverge__more-discussion-of-who-would-own-openai",
+    "selectedAt": "2026-04-29T23:18:53.255294+07:00",
+    "latestRunPointer": "content/scripts/daily-ai-news/2026-04-29/latest-run.json"
+  },
+  "article": {
+    "title": "More discussion of who would own OpenAI.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920609/more-discussion-of-who-would-own-openai",
+    "source": "theverge",
+    "publishedAt": "2026-04-29T15:59:55+00:00",
+    "score": 9.9,
+    "summary": "As he did yesterday, Musk discusses how he initially wanted majority ownership of OpenAI that would be diluted over time, showing an email between him, Sutskever, and Brockman. “I needed to make sure it would go in the right direction and I was also providing the vast majority of the capital,” Musk says. As for Altman, Musk says “initially he said he was supportive, but my understanding is that he then convinced Greg and Ilya to go against this proposal.” He recalls that “I think we talked about"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 303,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Chào mọi người, hôm nay chúng ta cùng quay lại với vụ tranh chấp đang gây xôn xao giới công nghệ: cuộc chiến pháp lý giữa Elon Musk và Sam Altman xung quanh quyền sở hữu OpenAI. Trong phiên điều trần mới nhất, Musk tiếp tục khai về kế hoạch ban đầu của mình với OpenAI.",
+        "startWord": 0,
+        "wordCount": 56,
+        "estimatedDurationSec": 22.4
+      },
+      {
+        "index": 2,
+        "text": "Cụ thể, ông cho biết mình từng muốn nắm quyền kiểm soát đa số tại công ty, với điều kiện tỷ lệ sở hữu này sẽ dần bị pha loãng theo thời gian. Để chứng minh cho lập luận của mình, Musk đã công khai một email trao đổi với hai nhà đồng sáng lập quan trọng là Ilya Sutskever và Greg Brockman. Vậy tại sao Musk lại đặt ra điều kiện này?",
+        "startWord": 56,
+        "wordCount": 73,
+        "estimatedDurationSec": 29.2
+      },
+      {
+        "index": 3,
+        "text": "Theo lời khai của ông, có hai lý do chính. Thứ nhất, ông muốn đảm bảo OpenAI phát triển đúng hướng, đi đúng tầm nhìn ban đầu. Thứ hai, ông chính là người cung cấp phần lớn nguồn vốn cho dự án trong giai đoạn đầu. Còn phản ứng của Sam Altman thì sao? Musk cho biết Altman ban đầu tỏ ra ủng hộ ý tưởng này.",
+        "startWord": 129,
+        "wordCount": 67,
+        "estimatedDurationSec": 26.8
+      },
+      {
+        "index": 4,
+        "text": "Tuy nhiên, theo hiểu biết của Musk, Altman sau đó đã thuyết phục Greg Brockman và Ilya Sutskever phản đối đề xuất đó. Trong các cuộc thảo luận, hai bên cũng từng đề cập đến việc Musk và Altman sẽ đồng giữ vai trò đồng chủ tịch công ty. Nhưng khi được hỏi về ai sẽ là người nắm giữ chức danh CEO, Musk cho biết ông không nhớ rõ chi tiết này.",
+        "startWord": 196,
+        "wordCount": 73,
+        "estimatedDurationSec": 29.2
+      },
+      {
+        "index": 5,
+        "text": "Cuộc chiến pháp lý giữa hai bên vẫn đang tiếp diễn và hứa hẹn sẽ còn nhiều diễn biến mới. Chúng ta sẽ tiếp tục cập nhật để mọi người nắm bắt tình hình.",
+        "startWord": 269,
+        "wordCount": 34,
+        "estimatedDurationSec": 13.6
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content/scripts/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai__selected-article.json",
+    "segments": "content/scripts/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai__segments.json",
+    "scriptMd": "content/scripts/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai__script.md",
+    "rawNews": "content/scripts/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai__raw-news.json"
+  }
+}

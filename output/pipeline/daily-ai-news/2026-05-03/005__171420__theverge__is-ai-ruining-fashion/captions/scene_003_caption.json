@@ -1,0 +1,39 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng cùng một thuật toán, thì kết quả.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng cùng một thuật",
+      "lines": [
+        "Nhưng cùng một thuật"
+      ],
+      "startMs": 0,
+      "endMs": 1415,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "toán, thì kết quả.",
+      "lines": [
+        "toán, thì kết quả."
+      ],
+      "startMs": 1415,
+      "endMs": 2664,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

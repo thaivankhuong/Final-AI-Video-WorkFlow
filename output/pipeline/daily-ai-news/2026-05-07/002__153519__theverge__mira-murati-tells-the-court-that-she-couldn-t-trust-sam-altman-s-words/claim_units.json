@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "articleTitle": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 107,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Altman từng tuyên bố rằng bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần phải qua hội đồng an toàn trước khi triển khai",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 116,
+      "tags": [
+        "legal",
+        "research",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Altman từng tuyên bố rằng bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần phải qua hội đồng an toàn trước khi triển khai"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 101,
+      "tags": [
+        "admission",
+        "answer"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "twist"
+      ],
+      "relationType": "admission",
+      "sourceText": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 122,
+      "tags": [
+        "admission",
+        "answer",
+        "consequence"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "twist",
+        "implication"
+      ],
+      "relationType": "admission",
+      "sourceText": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 123,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 252,
+      "tags": [
+        "admission",
+        "answer",
+        "research",
+        "safety",
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "evidence",
+        "twist"
+      ],
+      "relationType": "admission",
+      "sourceText": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Đây là một bức tranh cho thấy rằng sự thiếu minh bạch trong lãnh đạo đã trở thành một vấn đề cấu trúc tại OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến chính những người cố gắng giữ vững tiêu chuẩn của tổ chức",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        7
+      ],
+      "confidence": 0.98,
+      "score": 145,
+      "tags": [
+        "consequence",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "statement",
+      "sourceText": "Đây là một bức tranh cho thấy rằng sự thiếu minh bạch trong lãnh đạo đã trở thành một vấn đề cấu trúc tại OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến chính những người cố gắng giữ vững tiêu chuẩn của tổ chức"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Murati đặt câu hỏi trực tiếp: liệu Altman có nói thật khi đưa ra thông tin đó không?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 114,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Murati đặt câu hỏi trực tiếp: liệu Altman có nói thật khi đưa ra thông tin đó không?"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Kết quả cô nhận được là gì?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 77,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Kết quả cô nhận được là gì?"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.97,
+      "score": 52,
+      "tags": [
+        "admission",
+        "answer",
+        "consequence"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "twist",
+        "implication"
+      ],
+      "relationType": "admission",
+      "sourceText": "Vì vậy, để đảm bảo an toàn, cô đã đảm bảo rằng mô hình đó vẫn phải đi qua hội đồng an toàn, dù Altman nói khác. Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Không phải một lần, không phải kiểu hiểu nhầm, mà là nói dối trắng trợn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 77,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Không phải một lần, không phải kiểu hiểu nhầm, mà là nói dối trắng trợn"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Nhưng câu chuyện không dừng ở Murati",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 59,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Nhưng câu chuyện không dừng ở Murati"
+    }
+  ]
+}

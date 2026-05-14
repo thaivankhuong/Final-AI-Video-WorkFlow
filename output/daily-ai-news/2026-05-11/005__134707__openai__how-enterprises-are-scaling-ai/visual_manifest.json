@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Niềm tin\nbắt đầu từ",
+        "bodyText": "Niềm tin vào AI không đến từ cảm tính, mà từ sự minh bạch: nhân viên cần hiểu AI hoạt động ra sao và có thể s…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Niềm tin\nbắt đầu từ",
+          "Minh bạch\nlà gốc rễ",
+          "Điểm xuất phát"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Bốn trụ cột\nAI thành",
+        "bodyText": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soá…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Bốn trụ cột\nAI thành",
+          "Bí quyết\ndẫn đầu",
+          "Nền tảng\nvững chắc"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Vượt qua\nthử nghiệm",
+        "bodyText": "Không ít doanh nghiệp dừng lại ở thử nghiệm rời rạc, nhưng một số khác đã xây dựng được hệ thống AI quy mô lớ…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Vượt qua\nthử nghiệm",
+          "Bước chuyển\nlớn lao",
+          "Cách nào\nkhác biệt"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Hiệu ứng\nkép là gì",
+        "bodyText": "Bốn trụ cột bổ trợ lẫn nhau tạo ra hiệu ứng kép: niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo không…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Hiệu ứng\nkép là gì",
+          "Bốn yếu tố\nliên kết",
+          "Cách nhân\nlên giá trị"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "90% cũng\ncó thể sai",
+        "bodyText": "Khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% có thể tạo ra hàng trăm sai sót nghi…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "90% cũng\ncó thể sai",
+          "Con số\nđáng lo",
+          "Khi quy mô\ntăng lên"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Con người\n+ AI nhân",
+        "bodyText": "Các doanh nghiệp hiệu quả không thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp để tạ…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Con người\n+ AI nhân",
+          "Sự kết hợp\nhoàn hảo",
+          "Công thức\ngia tăng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Khung quản\ntrị là gì",
+        "bodyText": "Hệ thống quản trị rõ ràng là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Khung quản\ntrị là gì",
+          "Ai vào\ncuộc chơi",
+          "Quy tắc\nrõ ràng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Tìm điểm\nhoàn hảo",
+        "bodyText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế qu…",
+        "visualRole": [
+          "implication_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tìm điểm\nhoàn hảo",
+          "Phân tích\ntừng khâu",
+          "Nơi AI\nphát huy"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Hiệu ứng\nkép hình",
+        "bodyText": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và lại thúc đẩy mở…",
+        "visualRole": [
+          "payoff_card"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Hiệu ứng\nkép hình",
+          "Vòng lặp\nsinh lời",
+          "Khoảng cách\nmở ra"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Giá trị\nnhân lên",
+        "bodyText": "Bài học thực sự không nằm ở công nghệ, mà ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao c…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Giá trị\nnhân lên",
+          "Điểm khác\nbiệt thật",
+          "Thử nghiệm\nhay quy mô"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

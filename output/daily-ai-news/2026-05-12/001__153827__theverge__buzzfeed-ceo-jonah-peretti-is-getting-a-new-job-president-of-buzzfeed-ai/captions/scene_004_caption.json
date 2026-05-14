@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một quyết định thực dụng, vừa là một thông điệp rõ ràng rằng trí tuệ nhân tạo không còn là xu hướng phụ mà đã trở thành trụ cột chiến lược của truyền thông hiện đại.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Thay vì rời đi",
+      "lines": [
+        "Thay vì rời đi"
+      ],
+      "startMs": 0,
+      "endMs": 657,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 2,
+      "text": "sau khi nhường ghế CEO,",
+      "lines": [
+        "sau khi nhường ghế CEO,"
+      ],
+      "startMs": 657,
+      "endMs": 1791,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Peretti vẫn ở lại",
+      "lines": [
+        "Peretti vẫn ở lại"
+      ],
+      "startMs": 1791,
+      "endMs": 2627,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nhưng với một vai",
+      "lines": [
+        "nhưng với một vai"
+      ],
+      "startMs": 2627,
+      "endMs": 3463,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trò hoàn toàn khác.",
+      "lines": [
+        "trò hoàn toàn khác."
+      ],
+      "startMs": 3463,
+      "endMs": 4418,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Đây vừa là một",
+      "lines": [
+        "Đây vừa là một"
+      ],
+      "startMs": 4418,
+      "endMs": 5075,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 7,
+      "text": "quyết định thực dụng,",
+      "lines": [
+        "quyết định thực dụng,"
+      ],
+      "startMs": 5075,
+      "endMs": 6149,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "vừa là một thông điệp",
+      "lines": [
+        "vừa là một thông điệp"
+      ],
+      "startMs": 6149,
+      "endMs": 7164,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 9,
+      "text": "rõ ràng rằng trí tuệ",
+      "lines": [
+        "rõ ràng rằng trí tuệ"
+      ],
+      "startMs": 7164,
+      "endMs": 8119,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 10,
+      "text": "nhân tạo không còn là xu",
+      "lines": [
+        "nhân tạo không còn là xu"
+      ],
+      "startMs": 8119,
+      "endMs": 9253,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 11,
+      "text": "hướng phụ mà đã trở",
+      "lines": [
+        "hướng phụ mà đã trở"
+      ],
+      "startMs": 9253,
+      "endMs": 10148,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 12,
+      "text": "thành trụ cột chiến lược",
+      "lines": [
+        "thành trụ cột chiến lược"
+      ],
+      "startMs": 10148,
+      "endMs": 11342,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 13,
+      "text": "của truyền thông hiện đại.",
+      "lines": [
+        "của truyền thông hiện đại."
+      ],
+      "startMs": 11342,
+      "endMs": 12655,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

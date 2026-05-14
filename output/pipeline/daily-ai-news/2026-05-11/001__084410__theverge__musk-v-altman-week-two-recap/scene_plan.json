@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Musk v. Altman week two recap.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+    "contradiction": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại",
+    "payoff": "Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI tiếp tục diễn ra căng thẳng, đặt ra câu hỏi lớn về tương lai ngành AI.",
+      "spokenText": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI đã khép lại, nhưng những gì diễn ra trong tuần này lại khiến cả ngành công nghệ phải nhìn lại một cách nghiêm túc.",
+      "screenText": "Tuần hai\nbắt đầu",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tuần hai\nbắt đầu",
+        "Vụ kiện\ntiếp diễn",
+        "Căng thẳng\nle thang"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Phía Musk khẳng định OpenAI đã từ bỏ sứ mệnh phi lợi nhuận ban đầu, đi ngược lại mục đích được thành lập để phục vụ nhân loại.",
+      "spokenText": "Phía Musk vẫn giữ nguyên lập trường, cáo buộc OpenAI đã từ bỏ sứ mệnh phi lợi nhuận mà tổ chức này được xây dựng lên từ đầu.",
+      "screenText": "Musk giữ\nnguyên",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Musk giữ\nnguyên",
+        "Cáo buộc\nrõ ràng",
+        "Sứ mệnh\nbị bỏ quên"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "OpenAI và Sam Altman một lần nữa khẳng định mọi quyết định đều nằm trong khuôn khổ pháp luật.",
+      "spokenText": "Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman lại một lần nữa khẳng định rằng mọi quyết định đều hoàn toàn hợp pháp.",
+      "screenText": "OpenAI\nphản bác",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "OpenAI\nphản bác",
+        "Hợp pháp\nkhẳng định",
+        "Lập trường\ntrái ngược"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Phía nguyên đơn đã công bố các email nội bộ được cho là cho thấy OpenAI chuyển hướng sang lợi nhuận thương mại.",
+      "spokenText": "Động thái đáng chú ý nhất trong tuần là việc phía nguyên đơn công bố các email nội bộ, được cho là cho thấy OpenAI đã chuyển hướng chiến lược sang tìm kiếm lợi nhuận thương mại.",
+      "screenText": "Email nội bộ\nđược công",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Email nội bộ\nđược công",
+        "Bằng chứng\nmới xuất",
+        "Cú sốc\ntuần này"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình nhưng nhấn mạnh điều đó là cần thiết để duy trì sức cạnh tranh trong cuộc đua AI toàn cầu.",
+      "spokenText": "Phía bị đơn không phủ nhận sự chuyển đổi này, nhưng nhấn mạnh rằng đây là điều cần thiết để duy trì sức cạnh tranh trong cuộc đua AI trên phạm vi toàn cầu.",
+      "screenText": "Cần thiết\ncho cạnh",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Cần thiết\ncho cạnh",
+        "Lý do\nthuyết phục",
+        "Bị đơn\nthừa nhận"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Cuộc chiến pháp lý này không chỉ đơn thuần là tranh chấp giữa hai cá nhân, mà đặt ra câu hỏi lớn hơn nhiều về tương lai ngành AI.",
+      "spokenText": "Nhưng cuộc chiến này không chỉ dừng lại ở tranh chấp cá nhân. Nó đặt ra một câu hỏi lớn hơn rất nhiều: tương lai của cả ngành trí tuệ nhân tạo sẽ ra sao.",
+      "screenText": "Không chỉ\ntranh chấp",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Không chỉ\ntranh chấp",
+        "Câu hỏi\nlớn hơn",
+        "Ai sẽ định"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất.",
+      "spokenText": "Cụ thể hơn, liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô lại là điều kiện tiên quyết để phát triển công nghệ tốt nhất.",
+      "screenText": "Phi lợi nhuận\nhay vốn",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          4,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Phi lợi nhuận\nhay vốn",
+        "Cốt lõi\ntranh luận",
+        "Hai con đường"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho câu hỏi này có thể sẽ định hình cách ngành công nghệ vận hành trong nhiều năm tới.",
+      "spokenText": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho vấn đề này có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới.",
+      "screenText": "Định hình\nngành",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_010"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Định hình\nngành",
+        "Hệ quả\nsâu rộng",
+        "Quyết định\nlớn lao"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa.",
+      "spokenText": "Nhìn lại tuần thứ hai, có thể thấy rõ mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa án.",
+      "screenText": "Nghiêm túc\ntrước tòa",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005",
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Nghiêm túc\ntrước tòa",
+        "Mỗi bên\ngiữ vững",
+        "Cuộc chiến\nchưa ngã"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Hiện tại vụ kiện vẫn đang tiếp tục và chưa có phán quyết cuối cùng, nhưng nó đã để lại những câu hỏi quan trọng về định hướng phát triển AI.",
+      "spokenText": "Hiện tại vụ kiện vẫn đang tiếp diễn và chưa có phán quyết cuối cùng. Nhưng những gì đã xảy ra trong tuần này chắc chắn sẽ ảnh hưởng sâu sắc đến cách mà chúng ta nhìn nhận về tương lai của trí tuệ nhân tạo.",
+      "screenText": "Chưa có\nkết luận",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Chưa có\nkết luận",
+        "Câu chuyện\ncòn dài",
+        "Theo dõi\ntiếp"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-11T08:54:12.643887+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": "MiniMax-M2.7",
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json",
+      "page_plan.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 9811 (char 9810)",
+    "warnings": [
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_008 spokenText may still be too prose-heavy",
+      "scene scene_010 spokenText may still be too prose-heavy",
+      "narrative validator score=44 errors=0 warnings=14",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_008 spokenText may still be too prose-heavy",
+      "scene scene_010 spokenText may still be too prose-heavy",
+      "narrative validator score=44 errors=0 warnings=14",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat."
+    ]
+  }
+}

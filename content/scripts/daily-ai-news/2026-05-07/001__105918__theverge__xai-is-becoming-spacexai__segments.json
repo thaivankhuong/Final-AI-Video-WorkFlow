@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-07",
+  "article_title": "xAI is becoming SpaceXAI.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+  "source": "theverge",
+  "script_word_count": 330,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Chào mọi người, có một tin mà nhiều người có thể đã bỏ lỡ hôm qua nhưng tôi nghĩ rất đáng chú ý: xAI không còn là xAI nữa, mà đã chính thức trở thành SpaceXAI. Cụ thể, trong thông báo về thỏa thuận hợp tác tính toán với Anthropic hồi giữa tuần, công ty từng được gọi là xAI đã tự nhận mình là SpaceXAI.",
+      "start_word": 0,
+      "word_count": 66,
+      "estimated_duration_sec": 26.4
+    },
+    {
+      "index": 2,
+      "text": "Đây là lần đầu tiên cái tên này xuất hiện trên một tài liệu chính thức. Và dù tôi không nghĩ đây là một cái tên hay cho lắm, thì nó cũng khá hợp lý khi ta nhìn vào bối cảnh: xAI đã bị SpaceX thâu tóm.",
+      "start_word": 66,
+      "word_count": 47,
+      "estimated_duration_sec": 18.8
+    },
+    {
+      "index": 3,
+      "text": "Elon Musk khi đó đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty độc lập nữa, mà sẽ chỉ trở thành SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX. Điều này có nghĩa là gì?",
+      "start_word": 113,
+      "word_count": 44,
+      "estimated_duration_sec": 17.6
+    },
+    {
+      "index": 4,
+      "text": "Cái tên xAI từng được kỳ vọng sẽ cạnh tranh trực tiếp với những tên tuổi lớn trong ngành AI giờ đã chính thức đi vào dĩ vãng, nhập vào hệ sinh thái của một công ty vũ trụ. Động thái này cho thấy Elon Musk đang đặt cược lớn hơn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX, từ điều hành tên lửa cho đến xử lý dữ liệu vệ tinh.",
+      "start_word": 157,
+      "word_count": 77,
+      "estimated_duration_sec": 30.8
+    },
+    {
+      "index": 5,
+      "text": "Nếu trước đó AI chỉ là một mảnh ghép trong hệ sinh thái Musk, thì giờ đây nó đã được đưa lên vị trí trung tâm hơn dưới một cái tên mới.",
+      "start_word": 234,
+      "word_count": 32,
+      "estimated_duration_sec": 12.8
+    },
+    {
+      "index": 6,
+      "text": "Dù tên gọi SpaceXAI có phần hơi lạ, nhưng rốt cuộc đây là minh chứng rõ ràng nhất cho thấy Elon Musk không định buông tha tham vọng AI của mình, mà ngược lại, còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích. Thị trường AI hứa hẹn sẽ còn nhiều biến chuyển đáng chờ đợi.",
+      "start_word": 266,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    }
+  ]
+}

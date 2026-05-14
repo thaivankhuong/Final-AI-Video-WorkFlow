@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Mâu thuẫn lộ ra rất rõ: hình ảnh người bảo vệ an toàn AI đang va thẳng vào cách xAI vận hành.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Mâu thuẫn lộ ra rất rõ:",
+      "lines": [
+        "Mâu thuẫn lộ ra rất rõ:"
+      ],
+      "startMs": 0,
+      "endMs": 1719,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "hình ảnh người bảo vệ",
+      "lines": [
+        "hình ảnh người bảo vệ"
+      ],
+      "startMs": 1719,
+      "endMs": 3343,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "an toàn AI đang va",
+      "lines": [
+        "an toàn AI đang va"
+      ],
+      "startMs": 3343,
+      "endMs": 4680,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thẳng vào cách xAI vận hành.",
+      "lines": [
+        "thẳng vào cách xAI vận hành."
+      ],
+      "startMs": 4680,
+      "endMs": 6876,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

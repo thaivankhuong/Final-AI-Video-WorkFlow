@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:10,779
+Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên.Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học.

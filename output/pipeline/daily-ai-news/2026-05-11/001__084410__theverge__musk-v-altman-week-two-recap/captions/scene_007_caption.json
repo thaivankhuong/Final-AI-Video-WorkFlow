@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cụ thể hơn, liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô lại là điều kiện tiên quyết để phát triển công nghệ tốt nhất.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cụ thể hơn, liệu các",
+      "lines": [
+        "Cụ thể hơn, liệu các"
+      ],
+      "startMs": 0,
+      "endMs": 910,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "phòng lab AI có nên giữ",
+      "lines": [
+        "phòng lab AI có nên giữ"
+      ],
+      "startMs": 910,
+      "endMs": 1934,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nguyên mục tiêu phi thương mại,",
+      "lines": [
+        "nguyên mục tiêu phi thương mại,"
+      ],
+      "startMs": 1934,
+      "endMs": 3413,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 4,
+      "text": "hay việc huy động vốn",
+      "lines": [
+        "hay việc huy động vốn"
+      ],
+      "startMs": 3413,
+      "endMs": 4380,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "tỷ đô lại là điều",
+      "lines": [
+        "tỷ đô lại là điều"
+      ],
+      "startMs": 4380,
+      "endMs": 5120,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "kiện tiên quyết để phát",
+      "lines": [
+        "kiện tiên quyết để phát"
+      ],
+      "startMs": 5120,
+      "endMs": 6201,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "triển công nghệ tốt nhất.",
+      "lines": [
+        "triển công nghệ tốt nhất."
+      ],
+      "startMs": 6201,
+      "endMs": 7396,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

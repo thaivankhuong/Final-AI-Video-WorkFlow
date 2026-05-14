@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Meta is working on an OpenClaw-like AI agent for regular people.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+    "contradiction": "Nhưng Meta không dừng lại ở đó",
+    "payoff": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\""
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và.",
+      "spokenText": "Điều đáng chú ý là Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và.",
+      "screenText": "Meta công\nty mẹ",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Meta công\nty mẹ",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến.",
+      "spokenText": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú.",
+      "screenText": "bạn từng\nnghe trợ?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "bạn từng\nnghe trợ?",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI.",
+      "spokenText": "Nhưng áp lực bắt đầu tăng khi áp lực bắt đầu tăng khi khi meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu ai, câu hỏi ban đầu càng khó né tránh hơn.",
+      "screenText": "Meta đưa\nloại công?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Meta đưa\nloại công?",
+        "Áp lực tăng",
+        "Câu hỏi\ndồn lên"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng. Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người.",
+      "spokenText": "Đáng chú ý hơn là tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng, còn chi tiết khóa lại là meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng.",
+      "screenText": "Tính năng\ngiúp người",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tính năng\ngiúp người",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận.",
+      "spokenText": "Nhưng vấn đề nằm ở chỗ vấn đề nằm ở chỗ nói cách khác, đây là kiểu ai mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận.",
+      "screenText": "Nói cách\nkhác kiểu",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Nói cách\nkhác kiểu",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng. Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người.",
+      "spokenText": "Đáng chú ý hơn là động thái này cho thấy meta đang đặt cược lớn vào việc tích hợp ai agent vào thói quen mua sắm hằng, còn chi tiết khóa lại là meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng.",
+      "screenText": "Động thái\nthấy Meta",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_012",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Động thái\nthấy Meta",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công.",
+      "spokenText": "Quan trọng hơn sự xuất hiện của hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: ai agent không còn là công, khiến toàn bộ câu chuyện đổi hướng sang meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng.",
+      "screenText": "Sự xuất\nhiện Hatch",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Sự xuất\nhiện Hatch",
+        "Cú xoay\nxuất hiện",
+        "Câu trả lời\nđổi chiều"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn.",
+      "spokenText": "Vì thế điều này có nghĩa là hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn.",
+      "screenText": "Điều nghĩa\nHatch thể",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_011"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Điều nghĩa\nHatch thể",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và. Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không.",
+      "spokenText": "Từ đó mới thấy từ đó mới thấy meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng cho người dùng thông thường, và, nên điều còn lại không chỉ là khi meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu.",
+      "screenText": "Meta công\nty mẹ",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Meta công\nty mẹ",
+        "Điểm chốt\nnằm đây",
+        "Đòn cuối\nở đây"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và.",
+      "spokenText": "Cuối cùng cuối cùng meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng cho người dùng thông thường, và.",
+      "screenText": "Meta công\nty mẹ",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Meta công\nty mẹ",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-06T09:35:35.863288+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": null,
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 11050 (char 11049)",
+    "warnings": [
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=68 errors=0 warnings=8",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=68 errors=0 warnings=8",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat."
+    ]
+  }
+}

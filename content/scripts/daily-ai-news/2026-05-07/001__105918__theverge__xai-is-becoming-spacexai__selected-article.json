@@ -1,0 +1,33 @@
+{
+  "title": "xAI is becoming SpaceXAI.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+  "source": "theverge",
+  "publishedAt": "2026-05-06T19:53:35+00:00",
+  "summary": "In Wednesday’s annoucement of its compute partnership with Anthropic, the company formerly known as xAI referred to itself as “SpaceXAI.” It was the first time I had seen that name, and while I don’t think it’s a good one, it made some sense following SpaceX’s acquisition of xAI. According to Elon Musk, “xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX.”",
+  "content": "In Wednesday’s annoucement of its compute partnership with Anthropic, the company formerly known as xAI referred to itself as “SpaceXAI.” It was the first time I had seen that name, and while I don’t think it’s a good one, it made some sense following SpaceX’s acquisition of xAI . According to Elon Musk , “xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX.”",
+  "raw": {
+    "title": "xAI is becoming SpaceXAI.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+    "published": "2026-05-06T19:53:35+00:00",
+    "summary": "In Wednesday’s annoucement of its compute partnership with Anthropic, the company formerly known as xAI referred to itself as “SpaceXAI.” It was the first time I had seen that name, and while I don’t think it’s a good one, it made some sense following SpaceX’s acquisition of xAI. According to Elon Musk, “xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX.”",
+    "content": [
+      {
+        "value": "In Wednesday’s annoucement of its compute partnership with Anthropic, the company formerly known as xAI referred to itself as “SpaceXAI.” It was the first time I had seen that name, and while I don’t think it’s a good one, it made some sense following SpaceX’s acquisition of xAI .\n\nAccording to Elon Musk , “xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX.”\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 8.9,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 1.0,
+    "ai_relevance": 0.9,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic"
+  }
+}

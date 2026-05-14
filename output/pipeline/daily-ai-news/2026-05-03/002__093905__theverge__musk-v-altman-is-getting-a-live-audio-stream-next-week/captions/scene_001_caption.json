@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều gì đang thực sự",
+      "lines": [
+        "Điều gì đang thực sự"
+      ],
+      "startMs": 0,
+      "endMs": 1183,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "diễn ra quanh chuyện này:",
+      "lines": [
+        "diễn ra quanh chuyện này:"
+      ],
+      "startMs": 1183,
+      "endMs": 2735,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Phía sau nó là cuộc",
+      "lines": [
+        "Phía sau nó là cuộc"
+      ],
+      "startMs": 2735,
+      "endMs": 3844,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tranh luận sâu sắc về",
+      "lines": [
+        "tranh luận sâu sắc về"
+      ],
+      "startMs": 3844,
+      "endMs": 5101,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "định hướng phát triển trí tuệ?",
+      "lines": [
+        "định hướng phát triển trí tuệ?"
+      ],
+      "startMs": 5101,
+      "endMs": 6948,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

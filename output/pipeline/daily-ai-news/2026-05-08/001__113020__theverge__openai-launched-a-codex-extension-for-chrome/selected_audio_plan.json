@@ -1,0 +1,798 @@
+{
+  "version": 1,
+  "videoAudio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    }
+  },
+  "sceneSelections": [
+    {
+      "sceneId": "scene_001",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [
+          {
+            "id": "sfx_highlight_happy_bells_bright_3s_001",
+            "group": "sfx",
+            "category": "highlight",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "title": "Happy bells notification",
+            "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+            "best_for": [
+              "key_fact",
+              "success_popup",
+              "light_highlight"
+            ],
+            "avoid_for": [
+              "sad_story",
+              "spiritual_scene"
+            ],
+            "mood": [
+              "bright",
+              "happy",
+              "clean"
+            ],
+            "energy": "medium",
+            "duration_ms": 3025,
+            "loopable": false,
+            "recommended_volume_db": -12,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+            "license": "Mixkit Sound Effects Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "highlight",
+              "bells",
+              "success"
+            ],
+            "compatible_scene_types": [
+              "key_fact",
+              "success_popup"
+            ],
+            "status": "approved"
+          }
+        ],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atSceneOffsetMs": 250,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_raising_higher_modern_98s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+          "title": "Raising Me Higher",
+          "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+          "best_for": [
+            "daily_ai_news",
+            "headline_intro",
+            "tech_explainer"
+          ],
+          "avoid_for": [
+            "buddhist_story",
+            "deep_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "modern",
+            "uplifting",
+            "focused"
+          ],
+          "energy": "medium",
+          "duration_ms": 97672,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "tech",
+            "news",
+            "background"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "headline_intro",
+            "news_segment"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [
+          {
+            "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "group": "sfx",
+            "category": "whoosh",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "title": "Arrow whoosh",
+            "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+            "best_for": [
+              "text_animation",
+              "fast_reveal",
+              "scene_transition"
+            ],
+            "avoid_for": [
+              "slow_storytelling"
+            ],
+            "mood": [
+              "fast",
+              "sharp",
+              "clean"
+            ],
+            "energy": "medium",
+            "duration_ms": 1099,
+            "loopable": false,
+            "recommended_volume_db": -14,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+            "license": "Mixkit Sound Effects Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "whoosh",
+              "swipe",
+              "reveal"
+            ],
+            "compatible_scene_types": [
+              "fast_reveal",
+              "text_animation"
+            ],
+            "status": "approved"
+          }
+        ],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atSceneOffsetMs": 250,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_raising_higher_modern_98s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+          "title": "Raising Me Higher",
+          "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+          "best_for": [
+            "daily_ai_news",
+            "headline_intro",
+            "tech_explainer"
+          ],
+          "avoid_for": [
+            "buddhist_story",
+            "deep_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "modern",
+            "uplifting",
+            "focused"
+          ],
+          "energy": "medium",
+          "duration_ms": 97672,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "tech",
+            "news",
+            "background"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "headline_intro",
+            "news_segment"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [
+          {
+            "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "group": "sfx",
+            "category": "whoosh",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "title": "Arrow whoosh",
+            "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+            "best_for": [
+              "text_animation",
+              "fast_reveal",
+              "scene_transition"
+            ],
+            "avoid_for": [
+              "slow_storytelling"
+            ],
+            "mood": [
+              "fast",
+              "sharp",
+              "clean"
+            ],
+            "energy": "medium",
+            "duration_ms": 1099,
+            "loopable": false,
+            "recommended_volume_db": -14,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+            "license": "Mixkit Sound Effects Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "whoosh",
+              "swipe",
+              "reveal"
+            ],
+            "compatible_scene_types": [
+              "fast_reveal",
+              "text_animation"
+            ],
+            "status": "approved"
+          }
+        ],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atSceneOffsetMs": 250,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_raising_higher_modern_98s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+          "title": "Raising Me Higher",
+          "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+          "best_for": [
+            "daily_ai_news",
+            "headline_intro",
+            "tech_explainer"
+          ],
+          "avoid_for": [
+            "buddhist_story",
+            "deep_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "modern",
+            "uplifting",
+            "focused"
+          ],
+          "energy": "medium",
+          "duration_ms": 97672,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "tech",
+            "news",
+            "background"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "headline_intro",
+            "news_segment"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [
+          {
+            "id": "sfx_highlight_happy_bells_bright_3s_001",
+            "group": "sfx",
+            "category": "highlight",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "title": "Happy bells notification",
+            "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+            "best_for": [
+              "key_fact",
+              "success_popup",
+              "light_highlight"
+            ],
+            "avoid_for": [
+              "sad_story",
+              "spiritual_scene"
+            ],
+            "mood": [
+              "bright",
+              "happy",
+              "clean"
+            ],
+            "energy": "medium",
+            "duration_ms": 3025,
+            "loopable": false,
+            "recommended_volume_db": -12,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+            "license": "Mixkit Sound Effects Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "highlight",
+              "bells",
+              "success"
+            ],
+            "compatible_scene_types": [
+              "key_fact",
+              "success_popup"
+            ],
+            "status": "approved"
+          }
+        ],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atSceneOffsetMs": 250,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "selection": {
+        "backgroundMusic": {
+          "id": "bgm_news_curiosity_clean_100s_001",
+          "group": "bgm",
+          "category": "news",
+          "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+          "title": "Curiosity",
+          "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+          "best_for": [
+            "daily_ai_news",
+            "tech_explainer",
+            "news_segment"
+          ],
+          "avoid_for": [
+            "meditation_reflection",
+            "sad_story"
+          ],
+          "mood": [
+            "clean",
+            "curious",
+            "modern"
+          ],
+          "energy": "medium",
+          "duration_ms": 100180,
+          "loopable": true,
+          "recommended_volume_db": -22,
+          "source_name": "Mixkit",
+          "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+          "license": "Mixkit Stock Music Free License",
+          "attribution_required": false,
+          "downloaded_at": "2026-04-30",
+          "verified_at": "2026-04-30",
+          "tags": [
+            "news",
+            "tech",
+            "clean"
+          ],
+          "compatible_scene_types": [
+            "daily_ai_news",
+            "tech_explainer"
+          ],
+          "status": "approved",
+          "duck_under_voice_db": -24
+        },
+        "highlightSfx": [],
+        "ambience": []
+      },
+      "resolvedPlacements": {
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ]
+}

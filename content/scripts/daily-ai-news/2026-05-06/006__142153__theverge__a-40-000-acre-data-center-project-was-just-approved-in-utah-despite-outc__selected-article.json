@@ -1,0 +1,33 @@
+{
+  "title": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+  "source": "theverge",
+  "publishedAt": "2026-05-05T21:45:36+00:00",
+  "summary": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now. The project is backed in part by Shark Tank investor Kevin O’Leary",
+  "content": "As reported by The Salt Lake Tribune , the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now. The project is backed in part by Shark Tank investor Kevin O’Leary",
+  "raw": {
+    "title": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+    "published": "2026-05-05T21:45:36+00:00",
+    "summary": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now. The project is backed in part by Shark Tank investor Kevin O’Leary. [Media: https://youtu.be/lo4zAfNJgN0?si=gXKnUvP_uBNI8snF]",
+    "content": [
+      {
+        "value": "As reported by The Salt Lake Tribune , the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now. The project is backed in part by Shark Tank investor Kevin O’Leary.\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 7.0,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 0.0,
+    "ai_relevance": 0.0,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.12,
+    "same_story": false,
+    "matched_title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion."
+  }
+}

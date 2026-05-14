@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-03",
+  "article_title": "OpenAI Tesla receipts and other Musk v. Altman documents.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/922550/openai-tesla-receipts-and-other-musk-v-altman-documents",
+  "source": "theverge",
+  "script_word_count": 285,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Chào mọi người, hôm nay không có diễn biến mới tại tòa án, nhưng lại có một thông tin khá thú vị dành cho những ai đang theo dõi vụ kiện giữa Elon Musk và Sam Altman liên quan đến OpenAI.",
+      "start_word": 0,
+      "word_count": 41,
+      "estimated_duration_sec": 16.4
+    },
+    {
+      "index": 2,
+      "text": "Cụ thể, tòa án đã bổ sung thêm nhiều bằng chứng mới vào hồ sơ vụ việc, trong đó đáng chú ý nhất là những tài liệu liên quan đến việc Elon Musk tặng xe Tesla Model 3 cho OpenAI. Đây là một chi tiết khá bất ngờ và cho thấy mối quan hệ tài chính phức tạp giữa hai bên trước khi mọi chuyện đổ vỡ.",
+      "start_word": 41,
+      "word_count": 67,
+      "estimated_duration_sec": 26.8
+    },
+    {
+      "index": 3,
+      "text": "Vụ kiện này xoay quanh câu hỏi liệu OpenAI có đi chệch khỏi sứ mệnh phi lợi nhuận ban đầu hay không, khi hãng chuyển đổi sang mô hình lợi nhuận và hợp tác sâu hơn với Microsoft. Elon Musk, người từng đồng sáng lập tổ chức này, cho rằng Sam Altman và các lãnh đạo khác đã phản bội lại tầm nhìn ban đầu.",
+      "start_word": 108,
+      "word_count": 65,
+      "estimated_duration_sec": 26.0
+    },
+    {
+      "index": 4,
+      "text": "Việc các biên nhận Tesla được đưa vào hồ sơ bằng chứng cho thấy hai bên từng có mối quan hệ rất gần gũi. Không chỉ tiền bạc, mà cả sự tin tưởng và hỗ trợ về mặt tài sản. Bây giờ những mối quan hệ đó đã trở thành đối thủ trong một vụ kiện tại tòa.",
+      "start_word": 173,
+      "word_count": 58,
+      "estimated_duration_sec": 23.2
+    },
+    {
+      "index": 5,
+      "text": "Dù phiên xử hôm nay không có cập nhật gì đặc biệt, nhưng những bằng chứng mới được công bố cho thấy cuộc chiến pháp lý này sẽ còn kéo dài và phức tạp hơn nữa. Mọi người cứ theo dõi, chắc chắn sẽ còn nhiều twist đáng chú ý trong thời gian tới.",
+      "start_word": 231,
+      "word_count": 54,
+      "estimated_duration_sec": 21.6
+    }
+  ]
+}

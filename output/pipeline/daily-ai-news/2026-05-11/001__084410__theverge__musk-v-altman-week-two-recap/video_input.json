@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T08:45:45.339656+07:00",
+  "run": {
+    "date": "2026-05-11",
+    "runStem": "001__084410__theverge__musk-v-altman-week-two-recap",
+    "selectedAt": "2026-05-11T08:45:45.206995+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-11\\latest-run.json"
+  },
+  "article": {
+    "title": "Musk v. Altman week two recap.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+    "source": "theverge",
+    "publishedAt": "2026-05-09T16:02:20+00:00",
+    "score": 5.6,
+    "summary": "What happened in the second week of Elon Musk’s lawsuit against OpenAI and its CEO, Sam Altman? The Verge senior AI reporter, Hayden Field, can help you catch up"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 334,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Tuần thứ hai của vụ kiện Elon Musk chống lại OpenAI và Sam Altman đã diễn ra như thế nào? Cùng nhìn lại những diễn biến đáng chú ý nhất. Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên.",
+        "startWord": 0,
+        "wordCount": 50,
+        "estimatedDurationSec": 20.0
+      },
+      {
+        "index": 2,
+        "text": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại. Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman một lần nữa khẳng định rằng mọi quyết định đều nằm trong khuôn khổ pháp luật.",
+        "startWord": 50,
+        "wordCount": 61,
+        "estimatedDurationSec": 24.4
+      },
+      {
+        "index": 3,
+        "text": "Diễn biến đáng chú ý nhất trong tuần này có lẽ là việc các bên đưa ra thêm bằng chứng và lập luận mới. Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại.",
+        "startWord": 111,
+        "wordCount": 52,
+        "estimatedDurationSec": 20.8
+      },
+      {
+        "index": 4,
+        "text": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động, nhưng nhấn mạnh điều đó là cần thiết để duy trì sự cạnh tranh trong cuộc đua AI toàn cầu. Cuộc chiến pháp lý này không chỉ đơn thuần là tranh chấp giữa hai cá nhân.",
+        "startWord": 163,
+        "wordCount": 49,
+        "estimatedDurationSec": 19.6
+      },
+      {
+        "index": 5,
+        "text": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất? Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới.",
+        "startWord": 212,
+        "wordCount": 80,
+        "estimatedDurationSec": 32.0
+      },
+      {
+        "index": 6,
+        "text": "Hiện tại, vụ kiện vẫn đang tiếp tục và chưa có phán quyết cuối cùng. Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa.",
+        "startWord": 292,
+        "wordCount": 42,
+        "estimatedDurationSec": 16.8
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap__raw-news.json"
+  }
+}

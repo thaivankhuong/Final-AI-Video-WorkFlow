@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đáng chú ý, ngoài",
+      "lines": [
+        "Đáng chú ý, ngoài"
+      ],
+      "startMs": 0,
+      "endMs": 1129,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "việc nghe trực tiếp,",
+      "lines": [
+        "việc nghe trực tiếp,"
+      ],
+      "startMs": 1129,
+      "endMs": 2500,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đội ngũ phóng viên của The",
+      "lines": [
+        "đội ngũ phóng viên của The"
+      ],
+      "startMs": 2500,
+      "endMs": 4193,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Verge vẫn tiếp tục đưa.",
+      "lines": [
+        "Verge vẫn tiếp tục đưa."
+      ],
+      "startMs": 4193,
+      "endMs": 5724,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

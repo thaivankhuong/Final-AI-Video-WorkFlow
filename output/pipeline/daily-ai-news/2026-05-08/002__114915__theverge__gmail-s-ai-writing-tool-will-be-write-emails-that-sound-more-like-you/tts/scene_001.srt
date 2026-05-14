@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:03,418
+Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email.
+
+2
+00:00:03,564 --> 00:00:13,553
+Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.

@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 14580,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI…",
+        "bodyText": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt ch…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và Ope…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 11796,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Nói cách khác, đây là cánh cổng để sinh viên tiếp c…",
+        "bodyText": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các c…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "explainer_stack",
+      "durationMs": 15120,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm…",
+        "bodyText": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàn…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm nh…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "comparison_split",
+      "durationMs": 10879,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đan…",
+        "bodyText": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cá…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "impact_matrix",
+      "durationMs": 16416,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng t…",
+        "bodyText": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đư…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia,…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "takeaway_punch",
+      "durationMs": 8313,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Đối với sinh viên Việt Nam đang muốn đứng trong dòn…",
+        "bodyText": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy c…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

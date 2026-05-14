@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhìn lại tuần thứ hai, có thể thấy rõ mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa án.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhìn lại tuần thứ hai,",
+      "lines": [
+        "Nhìn lại tuần thứ hai,"
+      ],
+      "startMs": 0,
+      "endMs": 1112,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "có thể thấy rõ mức độ",
+      "lines": [
+        "có thể thấy rõ mức độ"
+      ],
+      "startMs": 1112,
+      "endMs": 2101,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nghiêm túc của cả hai phía",
+      "lines": [
+        "nghiêm túc của cả hai phía"
+      ],
+      "startMs": 2101,
+      "endMs": 3399,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong việc bảo vệ lập",
+      "lines": [
+        "trong việc bảo vệ lập"
+      ],
+      "startMs": 3399,
+      "endMs": 4450,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trường của mình trước tòa án.",
+      "lines": [
+        "trường của mình trước tòa án."
+      ],
+      "startMs": 4450,
+      "endMs": 5933,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

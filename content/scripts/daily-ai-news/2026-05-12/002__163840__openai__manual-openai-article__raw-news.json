@@ -1,0 +1,20 @@
+{
+  "date": "2026-05-12",
+  "sources": [
+    "openai"
+  ],
+  "articles": [
+    {
+      "source": "openai",
+      "raw": {
+        "title": "Manual OpenAI article",
+        "url": "https://example.com/manual-openai",
+        "source": "openai",
+        "summary": "Manual summary",
+        "content": "Manual content body",
+        "publishedAt": "2026-05-12T16:38:40.321432+07:00",
+        "score": 100
+      }
+    }
+  ]
+}

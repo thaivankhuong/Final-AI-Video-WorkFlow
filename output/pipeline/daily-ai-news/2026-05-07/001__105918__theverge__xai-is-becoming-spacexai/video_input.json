@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-07T11:01:40.755161+07:00",
+  "run": {
+    "date": "2026-05-07",
+    "runStem": "001__105918__theverge__xai-is-becoming-spacexai",
+    "selectedAt": "2026-05-07T11:01:01.014082+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-07\\latest-run.json"
+  },
+  "article": {
+    "title": "xAI is becoming SpaceXAI.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+    "source": "theverge",
+    "publishedAt": "2026-05-06T19:53:35+00:00",
+    "score": 8.9,
+    "summary": "In Wednesday’s annoucement of its compute partnership with Anthropic, the company formerly known as xAI referred to itself as “SpaceXAI.” It was the first time I had seen that name, and while I don’t think it’s a good one, it made some sense following SpaceX’s acquisition of xAI. According to Elon Musk, “xAI will be dissolved as a separate company, so it will just be SpaceXAI, the AI products from SpaceX.”"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 330,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Chào mọi người, có một tin mà nhiều người có thể đã bỏ lỡ hôm qua nhưng tôi nghĩ rất đáng chú ý: xAI không còn là xAI nữa, mà đã chính thức trở thành SpaceXAI. Cụ thể, trong thông báo về thỏa thuận hợp tác tính toán với Anthropic hồi giữa tuần, công ty từng được gọi là xAI đã tự nhận mình là SpaceXAI.",
+        "startWord": 0,
+        "wordCount": 66,
+        "estimatedDurationSec": 26.4
+      },
+      {
+        "index": 2,
+        "text": "Đây là lần đầu tiên cái tên này xuất hiện trên một tài liệu chính thức. Và dù tôi không nghĩ đây là một cái tên hay cho lắm, thì nó cũng khá hợp lý khi ta nhìn vào bối cảnh: xAI đã bị SpaceX thâu tóm.",
+        "startWord": 66,
+        "wordCount": 47,
+        "estimatedDurationSec": 18.8
+      },
+      {
+        "index": 3,
+        "text": "Elon Musk khi đó đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty độc lập nữa, mà sẽ chỉ trở thành SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX. Điều này có nghĩa là gì?",
+        "startWord": 113,
+        "wordCount": 44,
+        "estimatedDurationSec": 17.6
+      },
+      {
+        "index": 4,
+        "text": "Cái tên xAI từng được kỳ vọng sẽ cạnh tranh trực tiếp với những tên tuổi lớn trong ngành AI giờ đã chính thức đi vào dĩ vãng, nhập vào hệ sinh thái của một công ty vũ trụ. Động thái này cho thấy Elon Musk đang đặt cược lớn hơn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX, từ điều hành tên lửa cho đến xử lý dữ liệu vệ tinh.",
+        "startWord": 157,
+        "wordCount": 77,
+        "estimatedDurationSec": 30.8
+      },
+      {
+        "index": 5,
+        "text": "Nếu trước đó AI chỉ là một mảnh ghép trong hệ sinh thái Musk, thì giờ đây nó đã được đưa lên vị trí trung tâm hơn dưới một cái tên mới.",
+        "startWord": 234,
+        "wordCount": 32,
+        "estimatedDurationSec": 12.8
+      },
+      {
+        "index": 6,
+        "text": "Dù tên gọi SpaceXAI có phần hơi lạ, nhưng rốt cuộc đây là minh chứng rõ ràng nhất cho thấy Elon Musk không định buông tha tham vọng AI của mình, mà ngược lại, còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích. Thị trường AI hứa hẹn sẽ còn nhiều biến chuyển đáng chờ đợi.",
+        "startWord": 266,
+        "wordCount": 64,
+        "estimatedDurationSec": 25.6
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai__raw-news.json"
+  }
+}

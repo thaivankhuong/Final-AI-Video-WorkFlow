@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T13:13:57.951817+07:00",
+  "run": {
+    "date": "2026-05-11",
+    "runStem": "004__131244__openai__openai-campus-network-student-club-interest-form",
+    "selectedAt": "2026-05-11T13:13:57.824582+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-11\\latest-run.json"
+  },
+  "article": {
+    "title": "OpenAI Campus Network: Student club interest form",
+    "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+    "source": "openai",
+    "publishedAt": "2026-05-11T10:00:00+00:00",
+    "score": 7.3,
+    "summary": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 350,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó.",
+        "startWord": 0,
+        "wordCount": 64,
+        "estimatedDurationSec": 25.6
+      },
+      {
+        "index": 2,
+        "text": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và biến cộng đồng trường học của mình thành một không gian sáng tạo với trí tuệ nhân tạo. Vậy điều gì khiến chương trình này đáng chú ý?",
+        "startWord": 64,
+        "wordCount": 53,
+        "estimatedDurationSec": 21.2
+      },
+      {
+        "index": 3,
+        "text": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàng đồng hành xây dựng hệ sinh thái AI ngay từ trong khuôn viên trường. Đó là lý do vì sao họ phát hành biểu mẫu đăng ký quan tâm – để sàng lọc và hỗ trợ những nhóm thực sự nghiêm túc.",
+        "startWord": 117,
+        "wordCount": 68,
+        "estimatedDurationSec": 27.2
+      },
+      {
+        "index": 4,
+        "text": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học.",
+        "startWord": 185,
+        "wordCount": 49,
+        "estimatedDurationSec": 19.6
+      },
+      {
+        "index": 5,
+        "text": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đường, từng phòng lab, từng cuộc thi sinh viên – mà không cần tốn chi phí quảng cáo truyền thống. Đây là chiến lược xây dựng tản mạn đầy tham vọng, và nếu thành công, nó sẽ định hình cách mà thế hệ tiếp theo tiếp xúc với AI từ rất sớm.",
+        "startWord": 234,
+        "wordCount": 75,
+        "estimatedDurationSec": 30.0
+      },
+      {
+        "index": 6,
+        "text": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để vừa học hỏi, vừa đóng góp vào hành trình phát triển của trí tuệ nhân tạo.",
+        "startWord": 309,
+        "wordCount": 41,
+        "estimatedDurationSec": 16.4
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form__raw-news.json"
+  }
+}

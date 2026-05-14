@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-06T10:12:13.946568+07:00",
+  "run": {
+    "date": "2026-05-06",
+    "runStem": "002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi",
+    "selectedAt": "2026-05-06T10:07:38.270012+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-06\\latest-run.json"
+  },
+  "article": {
+    "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+    "url": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+    "source": "theverge",
+    "publishedAt": "2026-05-06T00:04:59+00:00",
+    "score": 9.7,
+    "summary": "Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE), to help close the performance gap with GPUs. Its client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles. [Link: AMD Reports First Quarter 2026 Financial Results | https"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 359,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion..",
+        "startWord": 0,
+        "wordCount": 39,
+        "estimatedDurationSec": 15.6
+      },
+      {
+        "index": 2,
+        "text": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+        "startWord": 39,
+        "wordCount": 58,
+        "estimatedDurationSec": 23.2
+      },
+      {
+        "index": 3,
+        "text": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....",
+        "startWord": 97,
+        "wordCount": 52,
+        "estimatedDurationSec": 20.8
+      },
+      {
+        "index": 4,
+        "text": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng. Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung.",
+        "startWord": 149,
+        "wordCount": 69,
+        "estimatedDurationSec": 27.6
+      },
+      {
+        "index": 5,
+        "text": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.",
+        "startWord": 218,
+        "wordCount": 64,
+        "estimatedDurationSec": 25.6
+      },
+      {
+        "index": 6,
+        "text": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới. Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+        "startWord": 282,
+        "wordCount": 77,
+        "estimatedDurationSec": 30.8
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi__raw-news.json"
+  }
+}

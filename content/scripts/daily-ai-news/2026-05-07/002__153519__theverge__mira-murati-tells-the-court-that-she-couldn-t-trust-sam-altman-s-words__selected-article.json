@@ -1,0 +1,33 @@
+{
+  "title": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+  "source": "theverge",
+  "publishedAt": "2026-05-06T17:55:53+00:00",
+  "summary": "Murati also said that Altman made her work more difficult",
+  "content": "OpenAI’s former CEO testified under oath that Altman lied to her. OpenAI’s former CEO testified under oath that Altman lied to her. Mira Murati, OpenAI’s former CTO, has testified under oath that CEO Sam Altman lied to her about the safety standards for a new AI model. In a video deposition shown during the ongoing Musk v. Altman trial on Wednesday, Murati said Altman falsely stated that OpenAI’s legal department determined a new AI model did not need to go through the company’s deployment safety board. “As you understand it, was Mr. Altman telling the truth when he made that statement to you?” Murati was asked in the deposition. “No,” Murati said. Murati said that during her tenure at OpenAI, Altman made her work more difficult. Her criticism “is completely management related,” she said. “I had an incredibly hard job to do in an organization that was very complex. I was asking Sam to lead, and lead with clarity, and not undermine my ability to do my job.” A free, limited-run newsletter about the biggest moments from the Musk v. Altman trial. The safety situation around one of OpenAI’s GPT models was an example. Murati testified that after speaking with Altman, she checked with Jason Kwon, who joined OpenAI in 2021 as its general counsel and is now the company’s chief strategy officer. Murati said that there was “misalignment” between what Kwon and Altman; “I confirmed that what Jason was saying and what Sam was saying were not the same thing.” To be safe, she said, she made sure the model went through the board. It’s not the first time Altman has been accused of lying. Cofounder Ilya Sutskever, in part of a 52-page memo to OpenAI’s board that was read in a deposition , said that Altman “exhibits a consistent pattern of lying, undermining his execs, and pitting his execs against one another.” Former OpenAI board member Helen Toner, in a 2024 podcast where she discussed Altman’s brief firing in November 2023, also said that OpenAI executives had shared evidence with the board of Altman “lying and being manipulative in different situations.” Murati agreed with descriptions of Altman as pitting executives against each other and undermining her. The board, when it fired Altman, said that he “was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities. The board no longer has confidence in his ability to continue leading OpenAI.” (When Altman was asked by The Verge why he thought the board lost trust in him, Altman said that “That will be a better question for them.”)",
+  "raw": {
+    "title": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+    "published": "2026-05-06T17:55:53+00:00",
+    "summary": "Murati also said that Altman made her work more difficult.",
+    "content": [
+      {
+        "value": "OpenAI’s former CEO testified under oath that Altman lied to her.\n\nOpenAI’s former CEO testified under oath that Altman lied to her.\n\nMira Murati, OpenAI’s former CTO, has testified under oath that CEO Sam Altman lied to her about the safety standards for a new AI model. In a video deposition shown during the ongoing Musk v. Altman trial on Wednesday, Murati said Altman falsely stated that OpenAI’s legal department determined a new AI model did not need to go through the company’s deployment safety board. “As you understand it, was Mr. Altman telling the truth when he made that statement to you?” Murati was asked in the deposition. “No,” Murati said.\n\nMurati said that during her tenure at OpenAI, Altman made her work more difficult. Her criticism “is completely management related,” she said. “I had an incredibly hard job to do in an organization that was very complex. I was asking Sam to lead, and lead with clarity, and not undermine my ability to do my job.”\n\nA free, limited-run newsletter about the biggest moments from the Musk v. Altman trial.\n\nThe safety situation around one of OpenAI’s GPT models was an example. Murati testified that after speaking with Altman, she checked with Jason Kwon, who joined OpenAI in 2021 as its general counsel and is now the company’s chief strategy officer. Murati said that there was “misalignment” between what Kwon and Altman; “I confirmed that what Jason was saying and what Sam was saying were not the same thing.” To be safe, she said, she made sure the model went through the board.\n\nIt’s not the first time Altman has been accused of lying. Cofounder Ilya Sutskever, in part of a 52-page memo to OpenAI’s board that was read in a deposition , said that Altman “exhibits a consistent pattern of lying, undermining his execs, and pitting his execs against one another.” Former OpenAI board member Helen Toner, in a 2024 podcast where she discussed Altman’s brief firing in November 2023, also said that OpenAI executives had shared evidence with the board of Altman “lying and being manipulative in different situations.” Murati agreed with descriptions of Altman as pitting executives against each other and undermining her.\n\nThe board, when it fired Altman, said that he “was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities. The board no longer has confidence in his ability to continue leading OpenAI.” (When Altman was asked by The Verge why he thought the board lost trust in him, Altman said that “That will be a better question for them.”)"
+      }
+    ]
+  },
+  "score": 8.2,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 0.0,
+    "ai_relevance": 1.2,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.077,
+    "same_story": false,
+    "matched_title": "OpenAI Tesla receipts and other Musk v. Altman documents."
+  }
+}

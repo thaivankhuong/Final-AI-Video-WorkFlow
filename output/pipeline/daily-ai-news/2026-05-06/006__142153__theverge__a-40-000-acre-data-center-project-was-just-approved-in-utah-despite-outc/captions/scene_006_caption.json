@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Dự án có sự tham gia của Kevin O'Leary, nhà đầu tư nổi tiếng từ Shark Tank. Điều này cho thấy ông ấy đang đặt cược lớn vào nhu cầu hạ tầng AI trong tương lai.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Dự án có sự",
+      "lines": [
+        "Dự án có sự"
+      ],
+      "startMs": 0,
+      "endMs": 569,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 11
+    },
+    {
+      "phraseIndex": 2,
+      "text": "tham gia của Kevin O'Leary,",
+      "lines": [
+        "tham gia của Kevin O'Leary,"
+      ],
+      "startMs": 569,
+      "endMs": 2204,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhà đầu tư nổi",
+      "lines": [
+        "nhà đầu tư nổi"
+      ],
+      "startMs": 2204,
+      "endMs": 2986,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tiếng từ Shark Tank.",
+      "lines": [
+        "tiếng từ Shark Tank."
+      ],
+      "startMs": 2986,
+      "endMs": 4194,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Điều này cho thấy",
+      "lines": [
+        "Điều này cho thấy"
+      ],
+      "startMs": 4194,
+      "endMs": 5189,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "ông ấy đang đặt cược",
+      "lines": [
+        "ông ấy đang đặt cược"
+      ],
+      "startMs": 5189,
+      "endMs": 6326,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "lớn vào nhu cầu hạ",
+      "lines": [
+        "lớn vào nhu cầu hạ"
+      ],
+      "startMs": 6326,
+      "endMs": 7321,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 8,
+      "text": "tầng AI trong tương lai.",
+      "lines": [
+        "tầng AI trong tương lai."
+      ],
+      "startMs": 7321,
+      "endMs": 8742,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

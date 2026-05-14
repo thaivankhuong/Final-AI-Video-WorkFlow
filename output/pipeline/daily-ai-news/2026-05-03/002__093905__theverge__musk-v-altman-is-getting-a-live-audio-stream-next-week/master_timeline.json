@@ -1,0 +1,1081 @@
+{
+  "version": 1,
+  "video": {
+    "videoId": "daily-ai-news-2026-05-03-002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week",
+    "runStem": "002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week",
+    "title": "Musk v. Altman is getting a live audio stream next week.",
+    "format": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "language": "vi-VN",
+    "totalDurationMs": 62044
+  },
+  "article": {
+    "title": "Musk v. Altman is getting a live audio stream next week.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+    "source": "theverge",
+    "publishedAt": "2026-05-02T23:17:13+00:00",
+    "score": 9.9,
+    "summary": "In addition to our ongoing reporting from the courtroom and digging through newly released evidence, you will be able to listen in live via YouTube. While recording to rebroadcasting the stream is prohibited, we can expect it to be live generally between 11AM and 5PM ET while court is in session. For now, though, Hayden Field can catch you up on all the evidence released. [Media: https://www.youtube.com/watch?v=5D5ahC-YjKg]"
+  },
+  "globalAudio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 8568,
+      "spokenText": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+      "screenText": "Phía nó\ncuộc tranh?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.srt",
+        "durationMs": 6948
+      },
+      "pauseAfterMs": 120,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_001_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 5
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phía nó\ncuộc tranh?",
+        "bodyText": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 8568,
+      "endMs": 14148,
+      "spokenText": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+      "screenText": "Từ tuần\nphiên tòa",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.srt",
+        "durationMs": 5400
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_002_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Từ tuần\nphiên tòa",
+        "bodyText": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 14148,
+      "endMs": 17316,
+      "spokenText": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích.",
+      "screenText": "bạn dõi\ncuộc chiến?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_003.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_003.srt",
+        "durationMs": 2988
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_003_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 2
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "bạn dõi\ncuộc chiến?",
+        "bodyText": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích.",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "explain",
+      "startMs": 17316,
+      "endMs": 23616,
+      "spokenText": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+      "screenText": "Phiên tòa\ndiễn khung",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.srt",
+        "durationMs": 6120
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_004_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phiên tòa\ndiễn khung",
+        "bodyText": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "important",
+      "startMs": 23616,
+      "endMs": 31844,
+      "spokenText": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ.",
+      "screenText": "Cuộc tranh\nchấp xoay",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_005.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_005.srt",
+        "durationMs": 8028
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_005_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 5
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Cuộc tranh\nchấp xoay",
+        "bodyText": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 23866,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneType": "explain",
+      "startMs": 31844,
+      "endMs": 37748,
+      "spokenText": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+      "screenText": "Ngoài việc\nnghe trực",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.srt",
+        "durationMs": 5724
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_006_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Ngoài việc\nnghe trực",
+        "bodyText": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneType": "important",
+      "startMs": 37748,
+      "endMs": 42684,
+      "spokenText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+      "screenText": "Tuy nhiên\nkhán giả",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.srt",
+        "durationMs": 4716
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_007_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Tuy nhiên\nkhán giả",
+        "bodyText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 37998,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneType": "explain",
+      "startMs": 42684,
+      "endMs": 47564,
+      "spokenText": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+      "screenText": "nên điều\nhành như?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.srt",
+        "durationMs": 4680
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_008_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "nên điều\nhành như?",
+        "bodyText": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneType": "important",
+      "startMs": 47564,
+      "endMs": 52904,
+      "spokenText": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+      "screenText": "Phía nó\ncuộc tranh?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.srt",
+        "durationMs": 5040
+      },
+      "pauseAfterMs": 300,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_009_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phía nó\ncuộc tranh?",
+        "bodyText": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 47814,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneType": "summary",
+      "startMs": 52904,
+      "endMs": 61044,
+      "spokenText": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+      "screenText": "Kết quả\nvụ kiện",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.srt",
+        "durationMs": 7920
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/captions/scene_010_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 5
+      },
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Kết quả\nvụ kiện",
+        "bodyText": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output/videos/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/final.mp4",
+    "metadataPath": "output/videos/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/metadata.json"
+  }
+}

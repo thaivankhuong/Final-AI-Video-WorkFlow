@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-08T13:24:39.529212+07:00",
+  "run": {
+    "date": "2026-05-08",
+    "runStem": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "selectedAt": "2026-05-08T11:50:15.832298+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-08\\latest-run.json"
+  },
+  "article": {
+    "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+    "url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "source": "theverge",
+    "publishedAt": "2026-05-07T23:59:05+00:00",
+    "score": 8.6,
+    "summary": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail. [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/Improvements-To-Help-Me-Write-in-Gmail-6523.png?quality=90&strip=all]"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 359,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.",
+        "startWord": 0,
+        "wordCount": 60,
+        "estimatedDurationSec": 24.0
+      },
+      {
+        "index": 2,
+        "text": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất. Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.",
+        "startWord": 60,
+        "wordCount": 68,
+        "estimatedDurationSec": 27.2
+      },
+      {
+        "index": 3,
+        "text": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn, thay vì bạn phải tự mò lại thông tin rời rạc. Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.",
+        "startWord": 128,
+        "wordCount": 74,
+        "estimatedDurationSec": 29.6
+      },
+      {
+        "index": 4,
+        "text": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa, mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.",
+        "startWord": 202,
+        "wordCount": 71,
+        "estimatedDurationSec": 28.4
+      },
+      {
+        "index": 5,
+        "text": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?",
+        "startWord": 273,
+        "wordCount": 52,
+        "estimatedDurationSec": 20.8
+      },
+      {
+        "index": 6,
+        "text": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.",
+        "startWord": 325,
+        "wordCount": 34,
+        "estimatedDurationSec": 13.6
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__raw-news.json"
+  }
+}

@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:05,995
+Vì thế điều này có nghĩa là hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn.

@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nếu một mô hình nghe",
+      "lines": [
+        "Nếu một mô hình nghe"
+      ],
+      "startMs": 0,
+      "endMs": 921,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "có vẻ thân thiện hơn",
+      "lines": [
+        "có vẻ thân thiện hơn"
+      ],
+      "startMs": 921,
+      "endMs": 1842,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhưng lại dễ sai hơn,",
+      "lines": [
+        "nhưng lại dễ sai hơn,"
+      ],
+      "startMs": 1842,
+      "endMs": 2821,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thì đó là vấn",
+      "lines": [
+        "thì đó là vấn"
+      ],
+      "startMs": 2821,
+      "endMs": 3397,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 5,
+      "text": "đề rất đáng chú ý.",
+      "lines": [
+        "đề rất đáng chú ý."
+      ],
+      "startMs": 3397,
+      "endMs": 4203,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Với doanh nghiệp và đội",
+      "lines": [
+        "Với doanh nghiệp và đội"
+      ],
+      "startMs": 4203,
+      "endMs": 5297,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "ngũ phát triển sản phẩm,",
+      "lines": [
+        "ngũ phát triển sản phẩm,"
+      ],
+      "startMs": 5297,
+      "endMs": 6448,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "câu chuyện này còn",
+      "lines": [
+        "câu chuyện này còn"
+      ],
+      "startMs": 6448,
+      "endMs": 7312,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "liên quan trực tiếp đến",
+      "lines": [
+        "liên quan trực tiếp đến"
+      ],
+      "startMs": 7312,
+      "endMs": 8406,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 10,
+      "text": "cách cân bằng giữa độ",
+      "lines": [
+        "cách cân bằng giữa độ"
+      ],
+      "startMs": 8406,
+      "endMs": 9385,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 11,
+      "text": "tự nhiên trong giao tiếp,",
+      "lines": [
+        "tự nhiên trong giao tiếp,"
+      ],
+      "startMs": 9385,
+      "endMs": 10594,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "mức độ thuyết phục và độ",
+      "lines": [
+        "mức độ thuyết phục và độ"
+      ],
+      "startMs": 10594,
+      "endMs": 11688,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 13,
+      "text": "chính xác của hệ thống.",
+      "lines": [
+        "chính xác của hệ thống."
+      ],
+      "startMs": 11688,
+      "endMs": 12780,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

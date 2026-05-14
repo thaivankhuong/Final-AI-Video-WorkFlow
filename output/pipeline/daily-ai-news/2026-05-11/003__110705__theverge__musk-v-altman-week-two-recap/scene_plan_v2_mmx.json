@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "OpenAI đang ở giữa một cuộc khủng hoảng truyền thông khi vụ kiện của Elon Musk làm dấy lên nghi vấn về định hướng phát triển của tổ chức.",
+      "spokenText": "OpenAI đang ở giữa một cuộc khủng hoảng truyền thông. Vụ kiện của Elon Musk đặt ra câu hỏi lớn: liệu tổ chức này có đang từ bỏ sứ mệnh ban đầu?",
+      "screenText": "OpenAI có\nđang lệch hướng?",
+      "altHeadlineOptions": [
+        "OpenAI có đang lệch hướng?",
+        "Câu hỏi lớn về OpenAI",
+        "Điểm nóng tuần này"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Tuần thứ hai của vụ kiện Musk chống lại OpenAI và Sam Altman đã diễn ra, với những cập nhật liên tục từ The Verge.",
+      "spokenText": "Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa. Theo dõi sát nhất từ trang The Verge, phóng viên cao cấp chuyên về AI, Hayden Field, đã gửi về những cập nhật liên tục từ phòng xử.",
+      "screenText": "Tuần thứ hai\nra tòa",
+      "altHeadlineOptions": [
+        "Tuần thứ hai ra tòa",
+        "Bối cảnh chính",
+        "Chuyện đang xoay quanh gì?"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "Vụ kiện không chỉ là tranh chấp pháp lý đơn thuần, mà còn đặt ra câu hỏi về định hướng phát triển của OpenAI.",
+      "spokenText": "Nhưng áp lực bắt đầu tăng rõ rệt. Vụ kiện này không đơn thuần là một cuộc tranh chấp pháp lý. Câu hỏi ban đầu càng khó né tránh hơn: OpenAI đang đi đúng hướng không?",
+      "screenText": "Câu hỏi lớn\nchưa có lời đáp",
+      "altHeadlineOptions": [
+        "Câu hỏi lớn chưa có lời đáp",
+        "Áp lực ngày càng tăng",
+        "Chuyện không chỉ là luật"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Elon Musk dù đã rời khỏi ban điều hành từ lâu nhưng vẫn kiên quyết theo đuổi vụ kiện. Tuần hai có thêm động thái pháp lý mới từ các bên.",
+      "spokenText": "Đáng chú ý là Elon Musk, dù đã rời khỏi ban điều hành công ty từ lâu, vẫn kiên quyết theo đuổi vụ kiện như một cách buộc OpenAI phải chịu trách nhiệm. Ở tuần hai, các bên đã có thêm những động thái pháp lý mới.",
+      "screenText": "Musk kiên quyết\ntheo đuổi vụ kiện",
+      "altHeadlineOptions": [
+        "Musk kiên quyết theo đuổi vụ kiện",
+        "Chi tiết cụ thể tuần hai",
+        "Động thái pháp lý mới"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Vụ kiện ngày càng thu hút sự chú ý của dư luận và giới công nghệ toàn cầu, không chỉ tại Mỹ.",
+      "spokenText": "Nhưng vấn đề nằm ở chỗ: nội dung chi tiết của những động thái mới này vẫn đang được cập nhật liên tục. Điều chắc chắn là vụ kiện đang ngày càng thu hút sự chú ý của dư luận và giới công nghệ, không chỉ tại Mỹ mà trên toàn cầu.",
+      "screenText": "Chi tiết vụ kiện\ncòn mờ",
+      "altHeadlineOptions": [
+        "Chi tiết vụ kiện còn mờ",
+        "Mâu thuẫn lộ rõ",
+        "Chưa rõ ai đúng"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý.",
+      "spokenText": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất từ trang The Verge, những cập nhật liên tục từ phòng xử đã được gửi về.",
+      "screenText": "Diễn biến đáng\nchú ý tuần qua",
+      "altHeadlineOptions": [
+        "Diễn biến đáng chú ý tuần qua",
+        "Chi tiết tuần hai",
+        "Bằng chứng mới"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Vụ kiện đặt ra câu hỏi lớn về định hướng phát triển của OpenAI – liệu tổ chức này có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại hay không.",
+      "spokenText": "Quan trọng hơn, điều gì đã xảy ra ở tuần hai trong vụ kiện của Elon Musk chống lại OpenAI và CEO Sam Altman? Câu chuyện đổi hướng khi nó đặt ra câu hỏi lớn: liệu OpenAI có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại?",
+      "screenText": "OpenAI có bỏ\nlợi nhuận?",
+      "altHeadlineOptions": [
+        "OpenAI có bỏ lợi nhuận?",
+        "Cú xoay câu chuyện",
+        "Câu trả lời chưa rõ"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Để nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh chấp chắc chắn chưa dừng lại ở tuần hai.",
+      "spokenText": "Vì thế, nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh. Vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai.",
+      "screenText": "Theo dõi tiếp\ndiễn biến",
+      "altHeadlineOptions": [
+        "Theo dõi tiếp diễn biến",
+        "Vì sao chuyện này lớn",
+        "Hệ quả bắt đầu lộ"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Ở tuần hai, các bên đã có thêm động thái pháp lý mới nhưng nội dung chi tiết vẫn đang được cập nhật. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa.",
+      "spokenText": "Từ đó mới thấy, ở tuần hai này, các bên đã có thêm những động thái pháp lý mới nhưng nội dung chi tiết vẫn đang được cập nhật liên tục. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất cho thấy câu chuyện vẫn đang diễn ra.",
+      "screenText": "Động thái mới\ntuần hai",
+      "altHeadlineOptions": [
+        "Động thái mới tuần hai",
+        "Điểm chốt nằm đây",
+        "Đòn cuối ở đây"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Vụ kiện đang ngày càng thu hút sự chú ý của dư luận và giới công nghệ toàn cầu, không chỉ tại Mỹ.",
+      "spokenText": "Cuối cùng, đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa. Theo dõi sát nhất từ trang The Verge cho thấy câu chuyện vẫn đang diễn ra và chắc chắn chưa kết thúc ở đây.",
+      "screenText": "Tuần thứ hai\nvẫn đang tiếp diễn",
+      "altHeadlineOptions": [
+        "Tuần thứ hai vẫn đang tiếp diễn",
+        "Điều còn đọng lại",
+        "Câu chuyện chưa dừng"
+      ]
+    }
+  ]
+}

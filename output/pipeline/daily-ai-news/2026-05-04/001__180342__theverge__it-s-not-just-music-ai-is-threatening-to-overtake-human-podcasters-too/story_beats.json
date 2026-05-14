@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 152400,
+  "coreConflict": {
+    "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+    "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+    "payoff": "Hệ quả của xu hướng này thì vô cùng nghiêm trọng"
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_007"
+      ],
+      "sourceSegmentIndexes": [
+        7
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_003"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_004",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        4
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_009"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất",
+        "openLoop": "Câu trả lời có thể khiến bạn bất ngờ",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_005",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_012",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        5
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ",
+        "openLoop": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa",
+        "openLoop": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_002",
+        "claim_007"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        7
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa",
+        "openLoop": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa"
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "openLoop": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "openLoop": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người"
+      },
+      "outputState": {
+        "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+        "latestClaim": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "openLoop": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+        "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+        "payoff": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người"
+      },
+      "targetDurationMs": 6000
+    }
+  ]
+}

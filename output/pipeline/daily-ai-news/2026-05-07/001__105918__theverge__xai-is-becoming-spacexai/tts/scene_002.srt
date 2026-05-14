@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:08,886
+Sự thay đổi này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic. Đây là lần đầu tiên cái tên SpaceXAI xuất hiện chính thức trước công chúng.

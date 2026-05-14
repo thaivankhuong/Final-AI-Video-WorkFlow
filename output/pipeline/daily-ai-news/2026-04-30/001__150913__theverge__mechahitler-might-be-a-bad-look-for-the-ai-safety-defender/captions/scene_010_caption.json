@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Sau cùng, thứ bị xét lại không chỉ là vụ kiện, mà là vai trò của Musk trong cuộc đua AI.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Sau cùng, thứ bị xét",
+      "lines": [
+        "Sau cùng, thứ bị xét"
+      ],
+      "startMs": 0,
+      "endMs": 1440,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "lại không chỉ là vụ kiện,",
+      "lines": [
+        "lại không chỉ là vụ kiện,"
+      ],
+      "startMs": 1440,
+      "endMs": 3240,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "mà là vai trò của Musk",
+      "lines": [
+        "mà là vai trò của Musk"
+      ],
+      "startMs": 3240,
+      "endMs": 4770,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong cuộc đua AI.",
+      "lines": [
+        "trong cuộc đua AI."
+      ],
+      "startMs": 4770,
+      "endMs": 6120,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

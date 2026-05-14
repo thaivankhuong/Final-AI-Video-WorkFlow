@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman lại một lần nữa khẳng định rằng mọi quyết định đều hoàn toàn hợp pháp.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Trong khi đó, đội",
+      "lines": [
+        "Trong khi đó, đội"
+      ],
+      "startMs": 0,
+      "endMs": 834,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "ngũ pháp lý của OpenAI",
+      "lines": [
+        "ngũ pháp lý của OpenAI"
+      ],
+      "startMs": 834,
+      "endMs": 1906,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và Sam Altman lại một lần",
+      "lines": [
+        "và Sam Altman lại một lần"
+      ],
+      "startMs": 1906,
+      "endMs": 3098,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nữa khẳng định rằng mọi quyết",
+      "lines": [
+        "nữa khẳng định rằng mọi quyết"
+      ],
+      "startMs": 3098,
+      "endMs": 4528,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 5,
+      "text": "định đều hoàn toàn hợp pháp.",
+      "lines": [
+        "định đều hoàn toàn hợp pháp."
+      ],
+      "startMs": 4528,
+      "endMs": 5898,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

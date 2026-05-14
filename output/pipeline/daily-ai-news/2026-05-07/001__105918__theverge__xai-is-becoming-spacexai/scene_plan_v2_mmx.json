@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "xAI đã chính thức đổi tên thành SpaceXAI, đánh dấu một bước ngoặt lớn trong chiến lược AI của Elon Musk.",
+      "spokenText": "xAI giờ đã không còn là xAI nữa. Công ty này đã chính thức đổi tên thành SpaceXAI, và đây mới là lần đầu tiên cái tên đó xuất hiện trên một tài liệu chính thức.",
+      "screenText": "xAI đổi tên\nthành SpaceXAI",
+      "altHeadlineOptions": [
+        "xAI đổi tên\nthành SpaceXAI",
+        "Cái tên mới\nxuất hiện rồi",
+        "Bước ngoặt\nlớn của Musk"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Thông tin này được công bố trong thông báo hợp tác tính toán với Anthropic hồi giữa tuần.",
+      "spokenText": "Sự thay đổi này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic. Đây là lần đầu tiên cái tên SpaceXAI xuất hiện chính thức trước công chúng.",
+      "screenText": "Công bố trong\nthỏa thuận Anthropic",
+      "altHeadlineOptions": [
+        "Công bố trong\nthỏa thuận Anthropic",
+        "Thông tin\ngiữa tuần",
+        "Tin từ\nthỏa thuận mới"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "Elon Musk khẳng định xAI sẽ không còn tồn tại như một công ty độc lập, mà sẽ trở thành một phần của SpaceX.",
+      "spokenText": "Elon Musk đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty riêng biệt nữa. Tất cả sẽ được sáp nhập vào SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX.",
+      "screenText": "xAI sáp nhập\nvào SpaceX",
+      "altHeadlineOptions": [
+        "xAI sáp nhập\nvào SpaceX",
+        "Musk nói thẳng\nvề tương lai",
+        "Động thái\nrõ ràng"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Quyết định này diễn ra sau khi SpaceX thâu tóm xAI, cho thấy Elon Musk đang đặt cược lớn vào AI.",
+      "spokenText": "Động thái này có lý khi nhìn vào bối cảnh: SpaceX đã chính thức thâu tóm xAI. Và Elon Musk đang cho thấy ông đặt cược rất lớn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX.",
+      "screenText": "SpaceX thâu\ntóm xAI",
+      "altHeadlineOptions": [
+        "SpaceX thâu\ntóm xAI",
+        "Bối cảnh\nthâu tóm",
+        "Musk đặt cược\nlớn hơn"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Trước đây AI chỉ là một phần nhỏ trong hệ sinh thái của Musk, nhưng giờ đã được đưa lên vị trí trung tâm hơn.",
+      "spokenText": "Trước đây, AI chỉ là một mảnh ghép trong hệ sinh thái của Musk. Giờ thì mọi thứ đã thay đổi. AI giờ đã được đặt ở vị trí trung tâm hơn nhiều.",
+      "screenText": "AI từ mảnh\nghép thành trung tâm",
+      "altHeadlineOptions": [
+        "AI từ mảnh\nghép thành trung tâm",
+        "Vai trò AI\nthay đổi lớn",
+        "Hệ sinh thái\n Musk thay đổi"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Dù tên gọi SpaceXAI có phần lạ lẫm, nhưng nó phản ánh đúng bản chất mới của công ty dưới SpaceX.",
+      "spokenText": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất. xAI giờ đã là một phần không thể tách rời của SpaceX.",
+      "screenText": "Tên mới\nphản ánh thực tế",
+      "altHeadlineOptions": [
+        "Tên mới\nphản ánh thực tế",
+        "Cái tên\nnói lên tất cả",
+        "Sự thật\nđằng sau tên"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Đây là minh chứng cho thấy Elon Musk không hề từ bỏ tham vọng AI, mà ngược lại, đang mở rộng quy mô và tầm ảnh hưởng.",
+      "spokenText": "Điều quan trọng là tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI của mình. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích.",
+      "screenText": "Musk không\ntừ bỏ tham vọng AI",
+      "altHeadlineOptions": [
+        "Musk không\ntừ bỏ tham vọng AI",
+        "Tham vọng AI\nngày càng lớn",
+        "Dấu hiệu rõ\nvề chiến lược"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Việc tích hợp AI vào SpaceX bao gồm từ điều hành tên lửa đến xử lý dữ liệu vệ tinh, cho thấy tầm ứng dụng rộng khắp.",
+      "spokenText": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộng từ phía Musk.",
+      "screenText": "AI vào tên lửa\nvà vệ tinh",
+      "altHeadlineOptions": [
+        "AI vào tên lửa\nvà vệ tinh",
+        "Tầm ứng dụng\nrộng khắp",
+        "Tầm nhìn\ncủa Musk"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Sau cùng, thương vụ này cho thấy thị trường AI đang chứng kiến những bước di chuyển chiến lược quan trọng từ các tay chơi lớn.",
+      "spokenText": "Nói chung, thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi khổng lồ. Ai cũng đang đặt cược mạnh vào lĩnh vực này.",
+      "screenText": "Thị trường AI\nnóng lên",
+      "altHeadlineOptions": [
+        "Thị trường AI\nnóng lên",
+        "Cuộc đua\nAI ngày càng lớn",
+        "Chiến lược\ntừ tay chơi lớn"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Câu chuyện SpaceXAI mở ra những câu hỏi về tương lai của AI trong ngành vũ trụ và hơn thế nữa.",
+      "spokenText": "Và đó là lý do câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác biệt từ giờ trở đi.",
+      "screenText": "Tương lai AI\ntrong vũ trụ",
+      "altHeadlineOptions": [
+        "Tương lai AI\ntrong vũ trụ",
+        "Câu chuyện\nchưa dừng ở đây",
+        "Điều gì tiếp\ntheo cho AI"
+      ]
+    }
+  ]
+}

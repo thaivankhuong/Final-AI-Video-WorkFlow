@@ -1,0 +1,20 @@
+{
+  "backgroundMusic": {
+    "mood": "news",
+    "path": "assets/music/background/news/bg_001.mp3",
+    "volumeWhenVoiceDb": -22,
+    "volumeWhenNoVoiceDb": -14,
+    "fadeInMs": 1000,
+    "fadeOutMs": 1500
+  },
+  "highlightPolicy": {
+    "enabled": true,
+    "maxPerMinute": 6,
+    "defaultVolumeDb": -12
+  },
+  "transitionPolicy": {
+    "enabled": false,
+    "defaultVolumeDb": -16,
+    "playBeforeSceneChangeMs": 200
+  }
+}

@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:06,970
+Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy mở rộng phạm vi ứng dụng.
+
+2
+00:00:07,128 --> 00:00:14,238
+Đó chính là cách hiệu ứng kép hình thành, và cũng là lý do khoảng cách giữa doanh nghiệp dẫn đầu và đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt.

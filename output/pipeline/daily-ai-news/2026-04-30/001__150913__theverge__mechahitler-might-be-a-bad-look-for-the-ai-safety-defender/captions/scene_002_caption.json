@@ -1,0 +1,52 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Savitt không đánh thẳng vào pháp lý. Ông đánh vào uy tín an toàn AI của Musk.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Savitt không đánh thẳng vào pháp lý.",
+      "lines": [
+        "Savitt không đánh",
+        "thẳng vào pháp lý."
+      ],
+      "startMs": 0,
+      "endMs": 2709,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 36
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Ông đánh vào uy tín",
+      "lines": [
+        "Ông đánh vào uy tín"
+      ],
+      "startMs": 2709,
+      "endMs": 4063,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "an toàn AI của Musk.",
+      "lines": [
+        "an toàn AI của Musk."
+      ],
+      "startMs": 4063,
+      "endMs": 5508,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

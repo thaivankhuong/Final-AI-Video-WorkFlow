@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-03",
+  "article_title": "Musk v. Altman is getting a live audio stream next week.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+  "source": "theverge",
+  "script_word_count": 322,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì tin này chắc chắn sẽ khiến bạn phấn khích. Từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này sẽ được phát sóng trực tiếp trên YouTube, cho phép công chúng nghe toàn bộ diễn biến từ phòng xử án.",
+      "start_word": 0,
+      "word_count": 62,
+      "estimated_duration_sec": 24.8
+    },
+    {
+      "index": 2,
+      "text": "Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ. Phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều theo giờ miền Đông nước Mỹ, tức khoảng nửa đêm đến 6 giờ sáng giờ Việt Nam. Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream sau khi kết thúc.",
+      "start_word": 62,
+      "word_count": 77,
+      "estimated_duration_sec": 30.8
+    },
+    {
+      "index": 3,
+      "text": "Ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa tin từ bên trong phòng xử án, đồng thời đào sâu vào các bằng chứng mới được công bố. Phóng viên Hayden Field sẽ tổng hợp toàn bộ các bằng chứng đã được hé lộ để khán giả nắm bắt đầy đủ bối cảnh.",
+      "start_word": 139,
+      "word_count": 60,
+      "estimated_duration_sec": 24.0
+    },
+    {
+      "index": 4,
+      "text": "Điều này thực sự quan trọng bởi vì đây không đơn thuần là một vụ kiện cá nhân giữa hai người giàu có nhất thế giới. Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại.",
+      "start_word": 199,
+      "word_count": 73,
+      "estimated_duration_sec": 29.2
+    },
+    {
+      "index": 5,
+      "text": "Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm AI lớn được quản lý và vận hành trong tương lai. Nói một cách đơn giản, tuần tới sẽ là tuần mà thế giới công nghệ nên dành thời gian theo dõi sát sao.",
+      "start_word": 272,
+      "word_count": 50,
+      "estimated_duration_sec": 20.0
+    }
+  ]
+}

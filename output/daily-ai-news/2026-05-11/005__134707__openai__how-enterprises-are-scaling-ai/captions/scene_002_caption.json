@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng. Đây là những gì những doanh nghiệp dẫn đầu đều thống nhất.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Bốn trụ cột giúp doanh",
+      "lines": [
+        "Bốn trụ cột giúp doanh"
+      ],
+      "startMs": 0,
+      "endMs": 1056,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "nghiệp triển khai AI thành công:",
+      "lines": [
+        "nghiệp triển khai AI thành công:"
+      ],
+      "startMs": 1056,
+      "endMs": 2641,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 3,
+      "text": "niềm tin, quản trị,",
+      "lines": [
+        "niềm tin, quản trị,"
+      ],
+      "startMs": 2641,
+      "endMs": 3580,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "quy trình chiến lược,",
+      "lines": [
+        "quy trình chiến lược,"
+      ],
+      "startMs": 3580,
+      "endMs": 4636,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và kiểm soát chất lượng.",
+      "lines": [
+        "và kiểm soát chất lượng."
+      ],
+      "startMs": 4636,
+      "endMs": 5810,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Đây là những gì những doanh",
+      "lines": [
+        "Đây là những gì những doanh"
+      ],
+      "startMs": 5810,
+      "endMs": 7101,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 7,
+      "text": "nghiệp dẫn đầu đều thống nhất.",
+      "lines": [
+        "nghiệp dẫn đầu đều thống nhất."
+      ],
+      "startMs": 7101,
+      "endMs": 8569,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

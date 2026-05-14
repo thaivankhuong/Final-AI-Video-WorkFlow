@@ -1,0 +1,33 @@
+{
+  "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+  "url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+  "source": "theverge",
+  "publishedAt": "2026-05-07T23:59:05+00:00",
+  "summary": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail. [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/Improvements-To-Help-Me-Write-in-Gmail-6523.png?quality=90&strip=all]",
+  "content": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail",
+  "raw": {
+    "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+    "link": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "published": "2026-05-07T23:59:05+00:00",
+    "summary": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail. [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/Improvements-To-Help-Me-Write-in-Gmail-6523.png?quality=90&strip=all]",
+    "content": [
+      {
+        "value": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail.\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 8.6,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.0,
+    "ai_relevance": 0.6,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "OpenAI launched a Codex extension for Chrome."
+  }
+}

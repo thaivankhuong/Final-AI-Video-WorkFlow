@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy mở rộng phạm vi ứng dụng. Đó chính là cách hiệu ứng kép hình thành, và cũng là lý do khoảng cách giữa doanh nghiệp dẫn đầu và đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cứ mỗi vòng lặp hoàn thiện,",
+      "lines": [
+        "Cứ mỗi vòng lặp hoàn thiện,"
+      ],
+      "startMs": 0,
+      "endMs": 1408,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "hệ thống lại vận",
+      "lines": [
+        "hệ thống lại vận"
+      ],
+      "startMs": 1408,
+      "endMs": 2240,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 3,
+      "text": "hành trơn tru hơn,",
+      "lines": [
+        "hành trơn tru hơn,"
+      ],
+      "startMs": 2240,
+      "endMs": 3200,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tạo ra nhiều giá trị hơn,",
+      "lines": [
+        "tạo ra nhiều giá trị hơn,"
+      ],
+      "startMs": 3200,
+      "endMs": 4480,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và từ đó lại thúc đẩy",
+      "lines": [
+        "và từ đó lại thúc đẩy"
+      ],
+      "startMs": 4480,
+      "endMs": 5504,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "mở rộng phạm vi ứng dụng.",
+      "lines": [
+        "mở rộng phạm vi ứng dụng."
+      ],
+      "startMs": 5504,
+      "endMs": 6784,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Đó chính là cách",
+      "lines": [
+        "Đó chính là cách"
+      ],
+      "startMs": 6784,
+      "endMs": 7616,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "hiệu ứng kép hình thành,",
+      "lines": [
+        "hiệu ứng kép hình thành,"
+      ],
+      "startMs": 7616,
+      "endMs": 8896,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "và cũng là lý do",
+      "lines": [
+        "và cũng là lý do"
+      ],
+      "startMs": 8896,
+      "endMs": 9664,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 10,
+      "text": "khoảng cách giữa doanh nghiệp",
+      "lines": [
+        "khoảng cách giữa doanh nghiệp"
+      ],
+      "startMs": 9664,
+      "endMs": 11264,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 11,
+      "text": "dẫn đầu và đơn vị",
+      "lines": [
+        "dẫn đầu và đơn vị"
+      ],
+      "startMs": 11264,
+      "endMs": 12096,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 12,
+      "text": "chỉ thử nghiệm AI ngày",
+      "lines": [
+        "chỉ thử nghiệm AI ngày"
+      ],
+      "startMs": 12096,
+      "endMs": 13248,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 13,
+      "text": "càng tách biệt rõ rệt.",
+      "lines": [
+        "càng tách biệt rõ rệt."
+      ],
+      "startMs": 13248,
+      "endMs": 14400,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

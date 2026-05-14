@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-04T18:06:06.067898+07:00",
+  "run": {
+    "date": "2026-05-04",
+    "runStem": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too",
+    "selectedAt": "2026-05-04T18:05:47.639105+07:00",
+    "latestRunPointer": "content/scripts/daily-ai-news/2026-05-04/latest-run.json"
+  },
+  "article": {
+    "title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+    "source": "theverge",
+    "publishedAt": "2026-05-03T19:54:43+00:00",
+    "score": 7.6,
+    "summary": "Bloomberg recently reported that 39 percent of podcasts over a nine-day period were likely AI-generated, according to data from Podcast Index. Inception Point AI is at the forefront, reportedly publishing 3,000 episodes a week, flooding podcasting apps with low-quality trash. According to Bloomberg: > And the Inception Point team isn’t the only one who’s executing on this type of strategy. In the past nine days or so, 10,871 new podcast feeds have been created; approximately 4,243, or 39%, might"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 381,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Bạn có bao giờ tự hỏi rằng podcast mình đang nghe có thật sự do con người tạo ra không? Câu trả lời có thể khiến bạn bất ngờ.",
+        "startWord": 0,
+        "wordCount": 29,
+        "estimatedDurationSec": 11.6
+      },
+      {
+        "index": 2,
+        "text": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người.",
+        "startWord": 29,
+        "wordCount": 73,
+        "estimatedDurationSec": 29.2
+      },
+      {
+        "index": 3,
+        "text": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả. Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới.",
+        "startWord": 102,
+        "wordCount": 58,
+        "estimatedDurationSec": 23.2
+      },
+      {
+        "index": 4,
+        "text": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất. Đây là một chiến lược ngập tràn thị trường bằng nội dung số lượng lớn mà hoàn toàn không cần đến bất kỳ nhà sáng tạo thật nào. Hệ quả của xu hướng này thì vô cùng nghiêm trọng.",
+        "startWord": 160,
+        "wordCount": 64,
+        "estimatedDurationSec": 25.6
+      },
+      {
+        "index": 5,
+        "text": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo. Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ.",
+        "startWord": 224,
+        "wordCount": 72,
+        "estimatedDurationSec": 28.8
+      },
+      {
+        "index": 6,
+        "text": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa.",
+        "startWord": 296,
+        "wordCount": 35,
+        "estimatedDurationSec": 14.0
+      },
+      {
+        "index": 7,
+        "text": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình.",
+        "startWord": 331,
+        "wordCount": 50,
+        "estimatedDurationSec": 20.0
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content/scripts/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__selected-article.json",
+    "segments": "content/scripts/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__segments.json",
+    "scriptMd": "content/scripts/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__script.md",
+    "rawNews": "content/scripts/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__raw-news.json"
+  }
+}

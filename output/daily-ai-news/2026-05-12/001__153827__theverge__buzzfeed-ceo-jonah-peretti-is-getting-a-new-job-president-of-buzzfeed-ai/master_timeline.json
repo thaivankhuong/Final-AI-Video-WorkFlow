@@ -1,0 +1,3381 @@
+{
+  "version": 2,
+  "templateId": "DailyAiNewsDynamicV4",
+  "videoId": "daily-ai-news-2026-05-12-001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+  "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+  "language": "vi-VN",
+  "format": "9:16",
+  "totalDurationMs": 74175,
+  "article": {
+    "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+    "source": "theverge",
+    "publishedAt": "2026-05-11T23:38:54+00:00",
+    "score": 9.6,
+    "summary": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed, and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release. [Link: BuzzFeed, Inc. Announces Proposed Majority Stake Investment by Byron Allen’s Family Office | https://investors.buzz"
+  },
+  "renderPlan": {
+    "version": 2,
+    "video": {
+      "totalDurationMs": 74175,
+      "initialOffsetMs": 1500,
+      "endingPadMs": 1000
+    },
+    "scenes": [
+      {
+        "sceneId": "scene_001",
+        "sceneType": "hook",
+        "startMs": 1500,
+        "endMs": 21144,
+        "voiceDurationMs": 19044,
+        "pauseAfterMs": 600,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_001",
+            "sourceSceneId": "scene_001",
+            "pageType": "hook_blast",
+            "startMs": 1500,
+            "durationMs": 19044,
+            "endMs": 20544,
+            "durationHintMs": 19044,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "signal_cut",
+            "transition": {
+              "hint": "signal_cut",
+              "preset": "overlay_flash",
+              "durationMs": 420,
+              "startOffsetMs": 18624
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 18444
+              },
+              "exitPrep": {
+                "startOffsetMs": 18444,
+                "endOffsetMs": 19044
+              }
+            },
+            "normalizedText": {
+              "headline": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+              "subheadline": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+              "supportingPoints": [
+                "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "headline_hook"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_001_caption_01",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 1500,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_02",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 2769,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_03",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 4038,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_04",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 5307,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_05",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 6576,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_06",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 7845,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_07",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 9114,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_08",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 10383,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_09",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 11652,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_10",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 12921,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_11",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 14190,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_12",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 15459,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_13",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 16728,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_14",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 13,
+                "startMs": 17997,
+                "durationMs": 1269
+              },
+              {
+                "groupId": "page_001_caption_15",
+                "sceneId": "scene_001",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 14,
+                "startMs": 19266,
+                "durationMs": 1278
+              }
+            ],
+            "audioCues": [
+              {
+                "cueId": "page_001_sfx_01",
+                "type": "semantic_sfx",
+                "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "atMs": 1750,
+                "volumeDb": -12,
+                "reason": "scene emphasis"
+              }
+            ],
+            "mediaStrategy": "kinetic_typography",
+            "mediaAsset": {
+              "mode": "kinetic_typography",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_hook_blast",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_002",
+        "sceneType": "news",
+        "startMs": 21144,
+        "endMs": 36620,
+        "voiceDurationMs": 14976,
+        "pauseAfterMs": 500,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_002",
+            "sourceSceneId": "scene_002",
+            "pageType": "explainer_stack",
+            "startMs": 21144,
+            "durationMs": 14976,
+            "endMs": 36120,
+            "durationHintMs": 14976,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe",
+            "transition": {
+              "hint": "signal_wipe",
+              "preset": "wipe",
+              "durationMs": 420,
+              "startOffsetMs": 14556
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 500
+              },
+              "primaryReveal": {
+                "startOffsetMs": 500,
+                "endOffsetMs": 1400
+              },
+              "supportBeat": {
+                "startOffsetMs": 1400,
+                "endOffsetMs": 2100
+              },
+              "meaningBeat": {
+                "startOffsetMs": 2100,
+                "endOffsetMs": 14376
+              },
+              "exitPrep": {
+                "startOffsetMs": 14376,
+                "endOffsetMs": 14976
+              }
+            },
+            "normalizedText": {
+              "headline": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+              "subheadline": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+              "supportingPoints": [
+                "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "news_context"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_002_caption_01",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 21144,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_02",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 22392,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_03",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 23640,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_04",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 24888,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_05",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 26136,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_06",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 27384,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_07",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 28632,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_08",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 29880,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_09",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 31128,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_10",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 32376,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_11",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 33624,
+                "durationMs": 1248
+              },
+              {
+                "groupId": "page_002_caption_12",
+                "sceneId": "scene_002",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 34872,
+                "durationMs": 1248
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "icon_stack",
+            "mediaAsset": {
+              "mode": "icon_stack",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_explainer_stack",
+              "motionPreset": "medium"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_003",
+        "sceneType": "explain",
+        "startMs": 36620,
+        "endMs": 51152,
+        "voiceDurationMs": 13932,
+        "pauseAfterMs": 600,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_003",
+            "sourceSceneId": "scene_003",
+            "pageType": "explainer_stack",
+            "startMs": 36620,
+            "durationMs": 13932,
+            "endMs": 50552,
+            "durationHintMs": 13932,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe",
+            "transition": {
+              "hint": "signal_wipe",
+              "preset": "wipe",
+              "durationMs": 420,
+              "startOffsetMs": 13512
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 500
+              },
+              "primaryReveal": {
+                "startOffsetMs": 500,
+                "endOffsetMs": 1400
+              },
+              "supportBeat": {
+                "startOffsetMs": 1400,
+                "endOffsetMs": 2100
+              },
+              "meaningBeat": {
+                "startOffsetMs": 2100,
+                "endOffsetMs": 13332
+              },
+              "exitPrep": {
+                "startOffsetMs": 13332,
+                "endOffsetMs": 13932
+              }
+            },
+            "normalizedText": {
+              "headline": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+              "subheadline": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+              "supportingPoints": [
+                "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "explainer_card"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_003_caption_01",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 36620,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_02",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 37691,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_03",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 38762,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_04",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 39833,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_05",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 40904,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_06",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 41975,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_07",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 43046,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_08",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 44117,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_09",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 45188,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_10",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 46259,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_11",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 47330,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_12",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 48401,
+                "durationMs": 1071
+              },
+              {
+                "groupId": "page_003_caption_13",
+                "sceneId": "scene_003",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 49472,
+                "durationMs": 1080
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "icon_stack",
+            "mediaAsset": {
+              "mode": "icon_stack",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_explainer_stack",
+              "motionPreset": "medium"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_004",
+        "sceneType": "important",
+        "startMs": 51152,
+        "endMs": 64557,
+        "voiceDurationMs": 12655,
+        "pauseAfterMs": 750,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_004",
+            "sourceSceneId": "scene_004",
+            "pageType": "comparison_split",
+            "startMs": 51152,
+            "durationMs": 12655,
+            "endMs": 63807,
+            "durationHintMs": 12655,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "match_cut",
+            "transition": {
+              "hint": "match_cut",
+              "preset": "slide",
+              "durationMs": 420,
+              "startOffsetMs": 12235
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 12055
+              },
+              "exitPrep": {
+                "startOffsetMs": 12055,
+                "endOffsetMs": 12655
+              }
+            },
+            "normalizedText": {
+              "headline": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+              "subheadline": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+              "supportingPoints": [
+                "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "key_takeaway"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_004_caption_01",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 51152,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_02",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 52125,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_03",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 53098,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_04",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 54071,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_05",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 55044,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_06",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 56017,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_07",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 56990,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_08",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 57963,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_09",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 58936,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_10",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 59909,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_11",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 60882,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_12",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 61855,
+                "durationMs": 973
+              },
+              {
+                "groupId": "page_004_caption_13",
+                "sceneId": "scene_004",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 62828,
+                "durationMs": 979
+              }
+            ],
+            "audioCues": [
+              {
+                "cueId": "page_004_sfx_01",
+                "type": "semantic_sfx",
+                "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "atMs": 51402,
+                "volumeDb": -12,
+                "reason": "scene emphasis"
+              }
+            ],
+            "mediaStrategy": "split_compare",
+            "mediaAsset": {
+              "mode": "split_compare",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_comparison_split",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_005",
+        "sceneType": "summary",
+        "startMs": 64557,
+        "endMs": 73175,
+        "voiceDurationMs": 7918,
+        "pauseAfterMs": 700,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_005",
+            "sourceSceneId": "scene_005",
+            "pageType": "takeaway_punch",
+            "startMs": 64557,
+            "durationMs": 7918,
+            "endMs": 72475,
+            "durationHintMs": 7918,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch",
+            "transition": {
+              "hint": "hold_then_punch",
+              "preset": "fade",
+              "durationMs": 420,
+              "startOffsetMs": 7498
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 7318
+              },
+              "exitPrep": {
+                "startOffsetMs": 7318,
+                "endOffsetMs": 7918
+              }
+            },
+            "normalizedText": {
+              "headline": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+              "subheadline": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+              "supportingPoints": [
+                "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "summary_wrapup"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_005_caption_01",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 64557,
+                "durationMs": 1319
+              },
+              {
+                "groupId": "page_005_caption_02",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 65876,
+                "durationMs": 1319
+              },
+              {
+                "groupId": "page_005_caption_03",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 67195,
+                "durationMs": 1319
+              },
+              {
+                "groupId": "page_005_caption_04",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 68514,
+                "durationMs": 1319
+              },
+              {
+                "groupId": "page_005_caption_05",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 69833,
+                "durationMs": 1319
+              },
+              {
+                "groupId": "page_005_caption_06",
+                "sceneId": "scene_005",
+                "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 71152,
+                "durationMs": 1323
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "takeaway_card",
+            "mediaAsset": {
+              "mode": "takeaway_card",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_takeaway_punch",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "pageId": "page_001",
+        "sourceSceneId": "scene_001",
+        "pageType": "hook_blast",
+        "startMs": 1500,
+        "durationMs": 19044,
+        "endMs": 20544,
+        "durationHintMs": 19044,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut",
+        "transition": {
+          "hint": "signal_cut",
+          "preset": "overlay_flash",
+          "durationMs": 420,
+          "startOffsetMs": 18624
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 18444
+          },
+          "exitPrep": {
+            "startOffsetMs": 18444,
+            "endOffsetMs": 19044
+          }
+        },
+        "normalizedText": {
+          "headline": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+          "subheadline": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+          "supportingPoints": [
+            "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "headline_hook"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_001_caption_01",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 1500,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_02",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 2769,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_03",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 4038,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_04",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 5307,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_05",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 6576,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_06",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 7845,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_07",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 9114,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_08",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 10383,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_09",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 11652,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_10",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 12921,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_11",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 14190,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_12",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 15459,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_13",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 16728,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_14",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 13,
+            "startMs": 17997,
+            "durationMs": 1269
+          },
+          {
+            "groupId": "page_001_caption_15",
+            "sceneId": "scene_001",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 14,
+            "startMs": 19266,
+            "durationMs": 1278
+          }
+        ],
+        "audioCues": [
+          {
+            "cueId": "page_001_sfx_01",
+            "type": "semantic_sfx",
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "mediaStrategy": "kinetic_typography",
+        "mediaAsset": {
+          "mode": "kinetic_typography",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_hook_blast",
+          "motionPreset": "high"
+        }
+      },
+      {
+        "pageId": "page_002",
+        "sourceSceneId": "scene_002",
+        "pageType": "explainer_stack",
+        "startMs": 21144,
+        "durationMs": 14976,
+        "endMs": 36120,
+        "durationHintMs": 14976,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe",
+        "transition": {
+          "hint": "signal_wipe",
+          "preset": "wipe",
+          "durationMs": 420,
+          "startOffsetMs": 14556
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 500
+          },
+          "primaryReveal": {
+            "startOffsetMs": 500,
+            "endOffsetMs": 1400
+          },
+          "supportBeat": {
+            "startOffsetMs": 1400,
+            "endOffsetMs": 2100
+          },
+          "meaningBeat": {
+            "startOffsetMs": 2100,
+            "endOffsetMs": 14376
+          },
+          "exitPrep": {
+            "startOffsetMs": 14376,
+            "endOffsetMs": 14976
+          }
+        },
+        "normalizedText": {
+          "headline": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+          "subheadline": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+          "supportingPoints": [
+            "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "news_context"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_002_caption_01",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 21144,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_02",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 22392,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_03",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 23640,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_04",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 24888,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_05",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 26136,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_06",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 27384,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_07",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 28632,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_08",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 29880,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_09",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 31128,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_10",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 32376,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_11",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 33624,
+            "durationMs": 1248
+          },
+          {
+            "groupId": "page_002_caption_12",
+            "sceneId": "scene_002",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 34872,
+            "durationMs": 1248
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "icon_stack",
+        "mediaAsset": {
+          "mode": "icon_stack",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_explainer_stack",
+          "motionPreset": "medium"
+        }
+      },
+      {
+        "pageId": "page_003",
+        "sourceSceneId": "scene_003",
+        "pageType": "explainer_stack",
+        "startMs": 36620,
+        "durationMs": 13932,
+        "endMs": 50552,
+        "durationHintMs": 13932,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe",
+        "transition": {
+          "hint": "signal_wipe",
+          "preset": "wipe",
+          "durationMs": 420,
+          "startOffsetMs": 13512
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 500
+          },
+          "primaryReveal": {
+            "startOffsetMs": 500,
+            "endOffsetMs": 1400
+          },
+          "supportBeat": {
+            "startOffsetMs": 1400,
+            "endOffsetMs": 2100
+          },
+          "meaningBeat": {
+            "startOffsetMs": 2100,
+            "endOffsetMs": 13332
+          },
+          "exitPrep": {
+            "startOffsetMs": 13332,
+            "endOffsetMs": 13932
+          }
+        },
+        "normalizedText": {
+          "headline": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+          "subheadline": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+          "supportingPoints": [
+            "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "explainer_card"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_003_caption_01",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 36620,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_02",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 37691,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_03",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 38762,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_04",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 39833,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_05",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 40904,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_06",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 41975,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_07",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 43046,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_08",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 44117,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_09",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 45188,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_10",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 46259,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_11",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 47330,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_12",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 48401,
+            "durationMs": 1071
+          },
+          {
+            "groupId": "page_003_caption_13",
+            "sceneId": "scene_003",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 49472,
+            "durationMs": 1080
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "icon_stack",
+        "mediaAsset": {
+          "mode": "icon_stack",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_explainer_stack",
+          "motionPreset": "medium"
+        }
+      },
+      {
+        "pageId": "page_004",
+        "sourceSceneId": "scene_004",
+        "pageType": "comparison_split",
+        "startMs": 51152,
+        "durationMs": 12655,
+        "endMs": 63807,
+        "durationHintMs": 12655,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "match_cut",
+        "transition": {
+          "hint": "match_cut",
+          "preset": "slide",
+          "durationMs": 420,
+          "startOffsetMs": 12235
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 12055
+          },
+          "exitPrep": {
+            "startOffsetMs": 12055,
+            "endOffsetMs": 12655
+          }
+        },
+        "normalizedText": {
+          "headline": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+          "subheadline": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+          "supportingPoints": [
+            "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "key_takeaway"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_004_caption_01",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 51152,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_02",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 52125,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_03",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 53098,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_04",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 54071,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_05",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 55044,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_06",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 56017,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_07",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 56990,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_08",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 57963,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_09",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 58936,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_10",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 59909,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_11",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 60882,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_12",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 61855,
+            "durationMs": 973
+          },
+          {
+            "groupId": "page_004_caption_13",
+            "sceneId": "scene_004",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 62828,
+            "durationMs": 979
+          }
+        ],
+        "audioCues": [
+          {
+            "cueId": "page_004_sfx_01",
+            "type": "semantic_sfx",
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 51402,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "mediaStrategy": "split_compare",
+        "mediaAsset": {
+          "mode": "split_compare",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_comparison_split",
+          "motionPreset": "high"
+        }
+      },
+      {
+        "pageId": "page_005",
+        "sourceSceneId": "scene_005",
+        "pageType": "takeaway_punch",
+        "startMs": 64557,
+        "durationMs": 7918,
+        "endMs": 72475,
+        "durationHintMs": 7918,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch",
+        "transition": {
+          "hint": "hold_then_punch",
+          "preset": "fade",
+          "durationMs": 420,
+          "startOffsetMs": 7498
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 7318
+          },
+          "exitPrep": {
+            "startOffsetMs": 7318,
+            "endOffsetMs": 7918
+          }
+        },
+        "normalizedText": {
+          "headline": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+          "subheadline": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+          "supportingPoints": [
+            "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "summary_wrapup"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_005_caption_01",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 64557,
+            "durationMs": 1319
+          },
+          {
+            "groupId": "page_005_caption_02",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 65876,
+            "durationMs": 1319
+          },
+          {
+            "groupId": "page_005_caption_03",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 67195,
+            "durationMs": 1319
+          },
+          {
+            "groupId": "page_005_caption_04",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 68514,
+            "durationMs": 1319
+          },
+          {
+            "groupId": "page_005_caption_05",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 69833,
+            "durationMs": 1319
+          },
+          {
+            "groupId": "page_005_caption_06",
+            "sceneId": "scene_005",
+            "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 71152,
+            "durationMs": 1323
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "takeaway_card",
+        "mediaAsset": {
+          "mode": "takeaway_card",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_takeaway_punch",
+          "motionPreset": "high"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    },
+    "segments": [
+      {
+        "sceneId": "scene_001",
+        "sceneType": "hook",
+        "startMs": 1500,
+        "endMs": 21144,
+        "spokenText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn toàn khác. Ông không còn là CEO nữa. Thay vào đó, ông sẽ đảm nhận vị trí mới mang tên President of BuzzFeed AI — Tổng thống phụ trách Trí tuệ nhân tạo. Sự thay đổi này xảy ra trong bối cảnh BuzzFeed đang trải qua một cuộc chuyển giao lớn về quyền sở hữu.",
+        "screenText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên,...",
+        "voice": {
+          "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.mp3",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+          "durationMs": 19044
+        },
+        "pauseAfterMs": 600,
+        "captions": {
+          "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 15
+        },
+        "visual": {
+          "component": "HookBlastPage",
+          "backgroundStyle": "gradient_hook_fire",
+          "animationPreset": "shock_zoom",
+          "headlineText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+          "bodyText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+          "visualRole": [
+            "headline_hook"
+          ],
+          "importance": "high",
+          "supportingPoints": [
+            "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "signal_cut"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_001",
+            "sourceSceneId": "scene_001",
+            "pageType": "hook_blast",
+            "durationMs": 19044,
+            "visual": {
+              "component": "HookBlastPage",
+              "backgroundStyle": "gradient_hook_fire",
+              "animationPreset": "shock_zoom",
+              "headlineText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+              "bodyText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+              "visualRole": [
+                "headline_hook"
+              ],
+              "importance": "high",
+              "supportingPoints": [
+                "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "signal_cut"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [
+              {
+                "id": "sfx_highlight_happy_bells_bright_3s_001",
+                "group": "sfx",
+                "category": "highlight",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "title": "Happy bells notification",
+                "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+                "best_for": [
+                  "key_fact",
+                  "success_popup",
+                  "light_highlight"
+                ],
+                "avoid_for": [
+                  "sad_story",
+                  "spiritual_scene"
+                ],
+                "mood": [
+                  "bright",
+                  "happy",
+                  "clean"
+                ],
+                "energy": "medium",
+                "duration_ms": 3025,
+                "loopable": false,
+                "recommended_volume_db": -12,
+                "source_name": "Mixkit",
+                "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+                "license": "Mixkit Sound Effects Free License",
+                "attribution_required": false,
+                "downloaded_at": "2026-04-30",
+                "verified_at": "2026-04-30",
+                "tags": [
+                  "highlight",
+                  "bells",
+                  "success"
+                ],
+                "compatible_scene_types": [
+                  "key_fact",
+                  "success_popup"
+                ],
+                "status": "approved"
+              }
+            ],
+            "ambience": []
+          },
+          "highlightSfx": [
+            {
+              "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "atMs": 1750,
+              "volumeDb": -12,
+              "reason": "scene emphasis"
+            }
+          ],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_002",
+        "sceneType": "news",
+        "startMs": 21144,
+        "endMs": 36620,
+        "spokenText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed. Byron Allen từ đây sẽ giữ vai trò Chủ tịch và CEO của tập đoàn truyền thông này. Còn Jonah Peretti sẽ chuyển hướng sang lĩnh vực mà ông cho rằng sẽ định hình lại tương lai của truyền thông.",
+        "screenText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lạ...",
+        "voice": {
+          "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.mp3",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+          "durationMs": 14976
+        },
+        "pauseAfterMs": 500,
+        "captions": {
+          "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 12
+        },
+        "visual": {
+          "component": "ExplainerStackPage",
+          "backgroundStyle": "gradient_explainer_grid",
+          "animationPreset": "stack_reveal",
+          "headlineText": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+          "bodyText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+          "visualRole": [
+            "news_context"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "medium",
+          "transitionHint": "signal_wipe"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_002",
+            "sourceSceneId": "scene_002",
+            "pageType": "explainer_stack",
+            "durationMs": 14976,
+            "visual": {
+              "component": "ExplainerStackPage",
+              "backgroundStyle": "gradient_explainer_grid",
+              "animationPreset": "stack_reveal",
+              "headlineText": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+              "bodyText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+              "visualRole": [
+                "news_context"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "medium",
+              "transitionHint": "signal_wipe"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_003",
+        "sceneType": "explain",
+        "startMs": 36620,
+        "endMs": 51152,
+        "spokenText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo, đổi mới sản phẩm, và phát triển những định dạng truyền thông hoàn toàn mới dựa trên công nghệ. Điều này cho thấy BuzzFeed đang đặt cược rất lớn vào trí tuệ nhân tạo như động lực phát triển chiến lược.",
+        "screenText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên...",
+        "voice": {
+          "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.mp3",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+          "durationMs": 13932
+        },
+        "pauseAfterMs": 600,
+        "captions": {
+          "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 13
+        },
+        "visual": {
+          "component": "ExplainerStackPage",
+          "backgroundStyle": "gradient_explainer_grid",
+          "animationPreset": "stack_reveal",
+          "headlineText": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+          "bodyText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+          "visualRole": [
+            "explainer_card"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "medium",
+          "transitionHint": "signal_wipe"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_003",
+            "sourceSceneId": "scene_003",
+            "pageType": "explainer_stack",
+            "durationMs": 13932,
+            "visual": {
+              "component": "ExplainerStackPage",
+              "backgroundStyle": "gradient_explainer_grid",
+              "animationPreset": "stack_reveal",
+              "headlineText": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+              "bodyText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+              "visualRole": [
+                "explainer_card"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "medium",
+              "transitionHint": "signal_wipe"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_004",
+        "sceneType": "important",
+        "startMs": 51152,
+        "endMs": 64557,
+        "spokenText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một quyết định thực dụng, vừa là một thông điệp rõ ràng rằng trí tuệ nhân tạo không còn là xu hướng phụ mà đã trở thành trụ cột chiến lược của truyền thông hiện đại.",
+        "screenText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai tr...",
+        "voice": {
+          "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.mp3",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+          "durationMs": 12655
+        },
+        "pauseAfterMs": 750,
+        "captions": {
+          "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 13
+        },
+        "visual": {
+          "component": "ComparisonSplitPage",
+          "backgroundStyle": "gradient_conflict_split",
+          "animationPreset": "split_reveal",
+          "headlineText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+          "bodyText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+          "visualRole": [
+            "key_takeaway"
+          ],
+          "importance": "high",
+          "supportingPoints": [
+            "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "match_cut"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_004",
+            "sourceSceneId": "scene_004",
+            "pageType": "comparison_split",
+            "durationMs": 12655,
+            "visual": {
+              "component": "ComparisonSplitPage",
+              "backgroundStyle": "gradient_conflict_split",
+              "animationPreset": "split_reveal",
+              "headlineText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+              "bodyText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+              "visualRole": [
+                "key_takeaway"
+              ],
+              "importance": "high",
+              "supportingPoints": [
+                "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "match_cut"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [
+              {
+                "id": "sfx_highlight_happy_bells_bright_3s_001",
+                "group": "sfx",
+                "category": "highlight",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "title": "Happy bells notification",
+                "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+                "best_for": [
+                  "key_fact",
+                  "success_popup",
+                  "light_highlight"
+                ],
+                "avoid_for": [
+                  "sad_story",
+                  "spiritual_scene"
+                ],
+                "mood": [
+                  "bright",
+                  "happy",
+                  "clean"
+                ],
+                "energy": "medium",
+                "duration_ms": 3025,
+                "loopable": false,
+                "recommended_volume_db": -12,
+                "source_name": "Mixkit",
+                "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+                "license": "Mixkit Sound Effects Free License",
+                "attribution_required": false,
+                "downloaded_at": "2026-04-30",
+                "verified_at": "2026-04-30",
+                "tags": [
+                  "highlight",
+                  "bells",
+                  "success"
+                ],
+                "compatible_scene_types": [
+                  "key_fact",
+                  "success_popup"
+                ],
+                "status": "approved"
+              }
+            ],
+            "ambience": []
+          },
+          "highlightSfx": [
+            {
+              "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "atMs": 51402,
+              "volumeDb": -12,
+              "reason": "scene emphasis"
+            }
+          ],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_005",
+        "sceneType": "summary",
+        "startMs": 64557,
+        "endMs": 73175,
+        "spokenText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo bạo hơn trong cuộc đua truyền thông số.",
+        "screenText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho...",
+        "voice": {
+          "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.mp3",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+          "durationMs": 7918
+        },
+        "pauseAfterMs": 700,
+        "captions": {
+          "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+          "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 6
+        },
+        "visual": {
+          "component": "TakeawayPunchPage",
+          "backgroundStyle": "gradient_summary_gold",
+          "animationPreset": "resolve_glow",
+          "headlineText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+          "bodyText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+          "visualRole": [
+            "summary_wrapup"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "hold_then_punch"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_005",
+            "sourceSceneId": "scene_005",
+            "pageType": "takeaway_punch",
+            "durationMs": 7918,
+            "visual": {
+              "component": "TakeawayPunchPage",
+              "backgroundStyle": "gradient_summary_gold",
+              "animationPreset": "resolve_glow",
+              "headlineText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+              "bodyText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+              "visualRole": [
+                "summary_wrapup"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "hold_then_punch"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 21144,
+      "spokenText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn toàn khác. Ông không còn là CEO nữa. Thay vào đó, ông sẽ đảm nhận vị trí mới mang tên President of BuzzFeed AI — Tổng thống phụ trách Trí tuệ nhân tạo. Sự thay đổi này xảy ra trong bối cảnh BuzzFeed đang trải qua một cuộc chuyển giao lớn về quyền sở hữu.",
+      "screenText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên,...",
+      "voice": {
+        "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.mp3",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+        "durationMs": 19044
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_001_caption.json",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 15
+      },
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+        "bodyText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_001",
+          "sourceSceneId": "scene_001",
+          "pageType": "hook_blast",
+          "durationMs": 19044,
+          "visual": {
+            "component": "HookBlastPage",
+            "backgroundStyle": "gradient_hook_fire",
+            "animationPreset": "shock_zoom",
+            "headlineText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFee…",
+            "bodyText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn…",
+            "visualRole": [
+              "headline_hook"
+            ],
+            "importance": "high",
+            "supportingPoints": [
+              "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ nhữ…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "signal_cut"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 21144,
+      "endMs": 36620,
+      "spokenText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed. Byron Allen từ đây sẽ giữ vai trò Chủ tịch và CEO của tập đoàn truyền thông này. Còn Jonah Peretti sẽ chuyển hướng sang lĩnh vực mà ông cho rằng sẽ định hình lại tương lai của truyền thông.",
+      "screenText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lạ...",
+      "voice": {
+        "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.mp3",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+        "durationMs": 14976
+      },
+      "pauseAfterMs": 500,
+      "captions": {
+        "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_002_caption.json",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 12
+      },
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+        "bodyText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_002",
+          "sourceSceneId": "scene_002",
+          "pageType": "explainer_stack",
+          "durationMs": 14976,
+          "visual": {
+            "component": "ExplainerStackPage",
+            "backgroundStyle": "gradient_explainer_grid",
+            "animationPreset": "stack_reveal",
+            "headlineText": "Byron Allen, thông qua công ty đầu tư gia đình của…",
+            "bodyText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed.…",
+            "visualRole": [
+              "news_context"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 36620,
+      "endMs": 51152,
+      "spokenText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo, đổi mới sản phẩm, và phát triển những định dạng truyền thông hoàn toàn mới dựa trên công nghệ. Điều này cho thấy BuzzFeed đang đặt cược rất lớn vào trí tuệ nhân tạo như động lực phát triển chiến lược.",
+      "screenText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên...",
+      "voice": {
+        "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.mp3",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+        "durationMs": 13932
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_003_caption.json",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 13
+      },
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+        "bodyText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_003",
+          "sourceSceneId": "scene_003",
+          "pageType": "explainer_stack",
+          "durationMs": 13932,
+          "visual": {
+            "component": "ExplainerStackPage",
+            "backgroundStyle": "gradient_explainer_grid",
+            "animationPreset": "stack_reveal",
+            "headlineText": "Theo thông báo chính thức, Peretti sẽ tập trung vào…",
+            "bodyText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo,…",
+            "visualRole": [
+              "explainer_card"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "important",
+      "startMs": 51152,
+      "endMs": 64557,
+      "spokenText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một quyết định thực dụng, vừa là một thông điệp rõ ràng rằng trí tuệ nhân tạo không còn là xu hướng phụ mà đã trở thành trụ cột chiến lược của truyền thông hiện đại.",
+      "screenText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai tr...",
+      "voice": {
+        "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.mp3",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+        "durationMs": 12655
+      },
+      "pauseAfterMs": 750,
+      "captions": {
+        "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_004_caption.json",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 13
+      },
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+        "bodyText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_004",
+          "sourceSceneId": "scene_004",
+          "pageType": "comparison_split",
+          "durationMs": 12655,
+          "visual": {
+            "component": "ComparisonSplitPage",
+            "backgroundStyle": "gradient_conflict_split",
+            "animationPreset": "split_reveal",
+            "headlineText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn…",
+            "bodyText": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một…",
+            "visualRole": [
+              "key_takeaway"
+            ],
+            "importance": "high",
+            "supportingPoints": [
+              "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nh…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "match_cut"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 51402,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "summary",
+      "startMs": 64557,
+      "endMs": 73175,
+      "spokenText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo bạo hơn trong cuộc đua truyền thông số.",
+      "screenText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho...",
+      "voice": {
+        "file": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.mp3",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+        "durationMs": 7918
+      },
+      "pauseAfterMs": 700,
+      "captions": {
+        "captionFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\captions\\scene_005_caption.json",
+        "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+        "bodyText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_005",
+          "sourceSceneId": "scene_005",
+          "pageType": "takeaway_punch",
+          "durationMs": 7918,
+          "visual": {
+            "component": "TakeawayPunchPage",
+            "backgroundStyle": "gradient_summary_gold",
+            "animationPreset": "resolve_glow",
+            "headlineText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt…",
+            "bodyText": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo…",
+            "visualRole": [
+              "summary_wrapup"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI,…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\final.mp4",
+    "metadataPath": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\metadata.json"
+  }
+}

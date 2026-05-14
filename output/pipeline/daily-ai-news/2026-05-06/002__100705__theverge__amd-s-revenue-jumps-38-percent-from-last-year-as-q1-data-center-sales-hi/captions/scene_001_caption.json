@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion..",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Hôm nay có một tin AI",
+      "lines": [
+        "Hôm nay có một tin AI"
+      ],
+      "startMs": 0,
+      "endMs": 1222,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "nổi bật đến từ The Verge.",
+      "lines": [
+        "nổi bật đến từ The Verge."
+      ],
+      "startMs": 1222,
+      "endMs": 2749,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Bài viết được chú ý nhất",
+      "lines": [
+        "Bài viết được chú ý nhất"
+      ],
+      "startMs": 2749,
+      "endMs": 4200,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong ngày mang tiêu đề",
+      "lines": [
+        "trong ngày mang tiêu đề"
+      ],
+      "startMs": 4200,
+      "endMs": 5651,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "AMD’s revenue jumps 38 percent",
+      "lines": [
+        "AMD’s revenue jumps 38 percent"
+      ],
+      "startMs": 5651,
+      "endMs": 7637,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 6,
+      "text": "from last year as Q1",
+      "lines": [
+        "from last year as Q1"
+      ],
+      "startMs": 7637,
+      "endMs": 8859,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "data center sales hit $5.8 billion..",
+      "lines": [
+        "data center sales hit $5.8 billion.."
+      ],
+      "startMs": 8859,
+      "endMs": 11227,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 36
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

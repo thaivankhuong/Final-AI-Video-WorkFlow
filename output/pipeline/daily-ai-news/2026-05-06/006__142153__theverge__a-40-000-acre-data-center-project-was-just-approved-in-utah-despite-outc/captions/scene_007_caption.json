@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Dù cộng đồng phản đối, dự án trung tâm dữ liệu 40 nghìn mẫu đất này vẫn được chính thức phê duyệt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Dù cộng đồng phản đối,",
+      "lines": [
+        "Dù cộng đồng phản đối,"
+      ],
+      "startMs": 0,
+      "endMs": 1178,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "dự án trung tâm dữ",
+      "lines": [
+        "dự án trung tâm dữ"
+      ],
+      "startMs": 1178,
+      "endMs": 2094,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "liệu 40 nghìn mẫu đất này",
+      "lines": [
+        "liệu 40 nghìn mẫu đất này"
+      ],
+      "startMs": 2094,
+      "endMs": 3403,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 4,
+      "text": "vẫn được chính thức phê duyệt.",
+      "lines": [
+        "vẫn được chính thức phê duyệt."
+      ],
+      "startMs": 3403,
+      "endMs": 5039,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

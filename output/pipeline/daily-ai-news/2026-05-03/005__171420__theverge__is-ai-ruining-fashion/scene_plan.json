@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Is AI ruining… fashion?",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": "Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các thương hiệu khác nhau ngày càng trông giống nhau?",
+      "spokenText": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+      "screenText": "Bạn bao\ngiờ nhận?",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Bạn bao\ngiờ nhận?",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch là nội dung rác – không còn bị giới hạn trên không gian mạng nữa",
+      "spokenText": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch.",
+      "screenText": "lý do\nthuyết phục",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "lý do\nthuyết phục",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Khi tất cả đều dựa trên cùng một nguồn dữ liệu, cùng một thuật toán, thì kết quả tất yếu là sự đồng nhất đáng lo ngại",
+      "spokenText": "Nhưng cùng một thuật toán, thì kết quả.",
+      "screenText": "tất cả\nđều dựa?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "tất cả\nđều dựa?",
+        "Áp lực tăng",
+        "Câu hỏi\ndồn lên"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu là phong cách, đâu chỉ là sản phẩm của thuật toán Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình",
+      "spokenText": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây.",
+      "screenText": "Rất ít\nthương hiệu",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Rất ít\nthương hiệu",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa",
+      "spokenText": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm.",
+      "screenText": "máy móc\nquyết định",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "máy móc\nquyết định",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ nhân tạo để tạo ra hàng loạt mẫu thiết kế chỉ trong vài phút Kết hợp với công nghệ \"trend scraping\" – tức thu thập và phân tích xu hướng từ khắp mạng xã hội – các thuật toán sẽ cho ra những gì được dự đoán là \"hot nhất\"",
+      "spokenText": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp.",
+      "screenText": "Thay đội\nngũ nhà",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_012"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Thay đội\nngũ nhà",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình",
+      "spokenText": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc.",
+      "screenText": "máy móc\nquyết định",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_010",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "máy móc\nquyết định",
+        "Cú xoay\nxuất hiện",
+        "Câu trả lời\nđổi chiều"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về những gì đang diễn ra trong tủ quần áo của chính bạn",
+      "spokenText": "Vì vậy, Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về.",
+      "screenText": "Nó len\nlỏi vào",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_011"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Nó len\nlỏi vào",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa",
+      "spokenText": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy.",
+      "screenText": "chính mâu\nthuẫn lớn",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005",
+          "claim_009"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "chính mâu\nthuẫn lớn",
+        "Điểm chốt\nnằm đây",
+        "Đòn cuối\nở đây"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình",
+      "spokenText": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính.",
+      "screenText": "chính mâu\nthuẫn lớn",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "chính mâu\nthuẫn lớn",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-03T23:27:29.181332+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": null,
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 10303 (char 10302)",
+    "warnings": [
+      "narrative validator score=88 errors=0 warnings=3",
+      "narrative duration.readability-mismatch: scene_009 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_010 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative continuity.bridge-weak: scene_008 - Scene transition may be too abrupt in audio-only listening.",
+      "narrative validator score=88 errors=0 warnings=3",
+      "narrative duration.readability-mismatch: scene_009 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_010 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative continuity.bridge-weak: scene_008 - Scene transition may be too abrupt in audio-only listening."
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nếu dữ liệu huấn luyện dính nội dung phân biệt, xAI có chịu hậu quả không?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nếu dữ liệu huấn luyện",
+      "lines": [
+        "Nếu dữ liệu huấn luyện"
+      ],
+      "startMs": 0,
+      "endMs": 1384,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "dính nội dung phân biệt,",
+      "lines": [
+        "dính nội dung phân biệt,"
+      ],
+      "startMs": 1384,
+      "endMs": 2922,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "xAI có chịu hậu quả không?",
+      "lines": [
+        "xAI có chịu hậu quả không?"
+      ],
+      "startMs": 2922,
+      "endMs": 4536,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

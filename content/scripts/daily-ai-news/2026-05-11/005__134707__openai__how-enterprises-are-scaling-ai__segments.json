@@ -1,0 +1,87 @@
+{
+  "date": "2026-05-11",
+  "article_title": "How enterprises are scaling AI",
+  "article_url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "source": "openai",
+  "script_word_count": 699,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Chuyện kể rằng, trong mỗi công ty lớn hiện nay, đều có một giai đoạn mà người ta gọi là \"thử nghiệm AI\". Có người dùng chatbot trả lời khách hàng, có người cho AI viết email marketing, có người bắt đầu tự động hóa một vài bước trong quy trình nội bộ. Những thử nghiệm này thường rời rạc, manh mún, và không ít khi chìm nghỉm trong báo cáo quên lãng. Nhưng một số doanh nghiệp thì khác.",
+      "start_word": 0,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 2,
+      "text": "Họ không dừng lại ở những bước đi rời rạc ấy, mà từ đó xây dựng được một hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian. Vậy điều gì đã làm nên sự khác biệt đó? Câu trả lời nằm ở bốn trụ cột mà những doanh nghiệp thành công khi triển khai AI đều thống nhất một cách tường minh. Thứ nhất là niềm tin.",
+      "start_word": 80,
+      "word_count": 74,
+      "estimated_duration_sec": 29.6
+    },
+    {
+      "index": 3,
+      "text": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch: nhân viên cần biết AI hoạt động ra sao, AI đưa ra quyết định dựa trên cơ sở nào, và quan trọng nhất, AI có thể sai và sai ở đâu.",
+      "start_word": 154,
+      "word_count": 51,
+      "estimated_duration_sec": 20.4
+    },
+    {
+      "index": 4,
+      "text": "Khi niềm tin ấy được thiết lập, người dùng nội bộ sẽ thực sự tin tưởng đưa AI vào các quyết định quan trọng, thay vì chỉ dùng nó cho những tác vụ phụ. Thứ hai là hệ thống quản trị rõ ràng. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+      "start_word": 205,
+      "word_count": 69,
+      "estimated_duration_sec": 27.6
+    },
+    {
+      "index": 5,
+      "text": "Không có khung quản trị, AI sẽ nhanh chóng trở thành một mớ hỗn độn không ai kiểm soát. Bước thứ ba là thiết kế quy trình làm việc có chiến lược. Các doanh nghiệp hiệu quả không cố gắng thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp với nhau để tạo ra giá trị gấp bội.",
+      "start_word": 274,
+      "word_count": 66,
+      "estimated_duration_sec": 26.4
+    },
+    {
+      "index": 6,
+      "text": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để hai bên phối hợp nhịp nhàng. Và cuối cùng, trụ cột thứ tư: chất lượng ở quy mô lớn. Một bản thảo do AI viết ra với độ chính xác 90% có thể chấp nhận được khi thử nghiệm nhỏ lẻ.",
+      "start_word": 340,
+      "word_count": 68,
+      "estimated_duration_sec": 27.2
+    },
+    {
+      "index": 7,
+      "text": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, con số 90% ấy có thể tạo ra hàng trăm sai sót nghiêm trọng. Vì thế, các doanh nghiệp đi đầu đều xây dựng hệ thống kiểm soát chất lượng đồng bộ, từ đầu vào cho đến đầu ra. Tất cả bốn trụ cột ấy không tồn tại độc lập. Chúng bổ trợ lẫn nhau theo cách mà các nhà quản lý gọi là \"lợi tức kép\".",
+      "start_word": 408,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 8,
+      "text": "Niềm tin tạo điều kiện cho AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi ấy không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự, và kiểm soát chất lượng giữ cho mọi thứ không đổ vỡ khi quy mô tăng lên.",
+      "start_word": 488,
+      "word_count": 54,
+      "estimated_duration_sec": 21.6
+    },
+    {
+      "index": 9,
+      "text": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy việc mở rộng phạm vi ứng dụng. Đó chính là cách mà hiệu ứng kép hình thành, và cũng là lý do tại sao khoảng cách giữa các doanh nghiệp dẫn đầu và những đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt.",
+      "start_word": 542,
+      "word_count": 72,
+      "estimated_duration_sec": 28.8
+    },
+    {
+      "index": 10,
+      "text": "Nhìn lại, bài học ở đây không nằm ở công nghệ. AI đã có sẵn, đã mạnh mẽ, và ngày càng rẻ. Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên.",
+      "start_word": 614,
+      "word_count": 54,
+      "estimated_duration_sec": 21.6
+    },
+    {
+      "index": 11,
+      "text": "Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn.",
+      "start_word": 668,
+      "word_count": 31,
+      "estimated_duration_sec": 12.4
+    }
+  ]
+}

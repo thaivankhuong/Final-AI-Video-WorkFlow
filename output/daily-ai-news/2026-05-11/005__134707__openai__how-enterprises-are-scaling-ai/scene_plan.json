@@ -1,0 +1,843 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Cách doanh nghiệp mở rộng AI từ thử nghiệm đến hiệu ứng kép",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Nhiều doanh nghiệp bắt đầu với các bước thử nghiệm rời rạc: chatbot chăm sóc khách hàng, email marketing tự động, hay tự động hóa một vài quy trình nội bộ. Nhưng họ không dừng lại ở đó, mà từ đó xây dựng hệ thống AI quy mô lớn tạo ra giá trị ngày càng lớn theo thời gian.",
+    "contradiction": "Khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% tưởng như cao nhưng có thể tạo ra hàng trăm sai sót nghiêm trọng nếu thiếu nền tảng phù hợp.",
+    "payoff": "Bốn trụ cột - niềm tin, quản trị, quy trình chiến lược, kiểm soát chất lượng - bổ trợ lẫn nhau tạo ra hiệu ứng kép. Niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo không gây rủi ro, quy trình tốt giúp AI phát huy sức mạnh thực sự, và kiểm soát chất lượng giữ cho mọi thứ không đổ vỡ khi quy mô tăng lên. Các doanh nghiệp hiệu quả không thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp để tạo ra giá trị gấp bội, và đó là thứ quyết định xem doanh nghiệp sẽ mãi dậm chân ở giai đoạn thử nghiệm hay thực sự bước vào kỷ nguyên AI quy mô lớn."
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Niềm tin vào AI không đến từ cảm tính, mà từ sự minh bạch: nhân viên cần hiểu AI hoạt động ra sao và có thể sai ở đâu.",
+      "spokenText": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch. Nhân viên cần biết AI hoạt động ra sao, và quan trọng hơn, AI có thể sai ở đâu.",
+      "screenText": "Niềm tin\nbắt đầu từ",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Niềm tin\nbắt đầu từ",
+        "Minh bạch\nlà gốc rễ",
+        "Điểm xuất phát"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng.",
+      "spokenText": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng. Đây là những gì những doanh nghiệp dẫn đầu đều thống nhất.",
+      "screenText": "Bốn trụ cột\nAI thành",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_008"
+        ],
+        "sourceSegmentIndexes": [
+          8
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Bốn trụ cột\nAI thành",
+        "Bí quyết\ndẫn đầu",
+        "Nền tảng\nvững chắc"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Không ít doanh nghiệp dừng lại ở thử nghiệm rời rạc, nhưng một số khác đã xây dựng được hệ thống AI quy mô lớn tạo ra giá trị ngày càng lớn.",
+      "spokenText": "Nhiều doanh nghiệp chỉ dừng ở thử nghiệm nhỏ lẻ, nhưng một số khác đã vượt qua giai đoạn đó và xây dựng được hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian.",
+      "screenText": "Vượt qua\nthử nghiệm",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Vượt qua\nthử nghiệm",
+        "Bước chuyển\nlớn lao",
+        "Cách nào\nkhác biệt"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Bốn trụ cột bổ trợ lẫn nhau tạo ra hiệu ứng kép: niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo không gây rủi ro, quy trình tốt giúp AI phát huy sức mạnh thực sự.",
+      "spokenText": "Bốn trụ cột này bổ trợ lẫn nhau, tạo ra cái gọi là hiệu ứng kép. Niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự.",
+      "screenText": "Hiệu ứng\nkép là gì",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009",
+          "claim_008"
+        ],
+        "sourceSegmentIndexes": [
+          8,
+          9
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Hiệu ứng\nkép là gì",
+        "Bốn yếu tố\nliên kết",
+        "Cách nhân\nlên giá trị"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% có thể tạo ra hàng trăm sai sót nghiêm trọng.",
+      "spokenText": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% tưởng chừng ổn định ấy có thể tạo ra hàng trăm sai sót nghiêm trọng.",
+      "screenText": "90% cũng\ncó thể sai",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          7
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "90% cũng\ncó thể sai",
+        "Con số\nđáng lo",
+        "Khi quy mô\ntăng lên"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Các doanh nghiệp hiệu quả không thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp để tạo ra giá trị gấp bội.",
+      "spokenText": "Các doanh nghiệp hiệu quả không cố thay thế con người bằng AI, mà tổ chức lại cách hai bên kết hợp với nhau để tạo ra giá trị gấp bội.",
+      "screenText": "Con người\n+ AI nhân",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005",
+          "claim_008"
+        ],
+        "sourceSegmentIndexes": [
+          5,
+          8
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Con người\n+ AI nhân",
+        "Sự kết hợp\nhoàn hảo",
+        "Công thức\ngia tăng"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Hệ thống quản trị rõ ràng là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+      "spokenText": "Không có khung quản trị, AI sẽ nhanh chóng trở thành mớ hỗn độn không ai kiểm soát. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+      "screenText": "Khung quản\ntrị là gì",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_003"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          4
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Khung quản\ntrị là gì",
+        "Ai vào\ncuộc chơi",
+        "Quy tắc\nrõ ràng"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để hai bên phối hợp nhịp nhàng.",
+      "spokenText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để con người và AI phối hợp nhịp nhàng với nhau.",
+      "screenText": "Tìm điểm\nhoàn hảo",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Tìm điểm\nhoàn hảo",
+        "Phân tích\ntừng khâu",
+        "Nơi AI\nphát huy"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và lại thúc đẩy mở rộng phạm vi ứng dụng. Đó là cách hiệu ứng kép hình thành.",
+      "spokenText": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy mở rộng phạm vi ứng dụng. Đó chính là cách hiệu ứng kép hình thành, và cũng là lý do khoảng cách giữa doanh nghiệp dẫn đầu và đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt.",
+      "screenText": "Hiệu ứng\nkép hình",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_008",
+          "claim_003"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          8
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Hiệu ứng\nkép hình",
+        "Vòng lặp\nsinh lời",
+        "Khoảng cách\nmở ra"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Bài học thực sự không nằm ở công nghệ, mà ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại mà nhân lên.",
+      "spokenText": "Nhìn lại, bài học ở đây không nằm ở công nghệ. AI đã có sẵn, đã mạnh mẽ, và ngày càng rẻ. Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên. Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn.",
+      "screenText": "Giá trị\nnhân lên",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_011"
+        ],
+        "sourceSegmentIndexes": [
+          11
+        ],
+        "articleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "articleSource": "openai"
+      },
+      "altHeadlineOptions": [
+        "Giá trị\nnhân lên",
+        "Điểm khác\nbiệt thật",
+        "Thử nghiệm\nhay quy mô"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-12T09:44:20.878456+07:00",
+  "planner": {
+    "type": "mmx_editorial",
+    "model": "MiniMax-M2.7",
+    "stage": "editorial_primary",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json",
+      "page_plan.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "warnings": [
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_002 spokenText may still be too prose-heavy",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_008 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "scene scene_010 spokenText may still be too prose-heavy",
+      "narrative validator score=36 errors=0 warnings=16",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_002 spokenText may still be too prose-heavy",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_008 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "scene scene_010 spokenText may still be too prose-heavy",
+      "narrative validator score=36 errors=0 warnings=16",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative beat.hook-low-tension: scene_001 - Hook may not create enough curiosity or tension in audio-only mode.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat."
+    ]
+  }
+}

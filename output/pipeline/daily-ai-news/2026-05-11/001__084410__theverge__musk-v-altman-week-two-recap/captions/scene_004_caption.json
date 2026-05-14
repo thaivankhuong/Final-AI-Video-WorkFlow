@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Động thái đáng chú ý nhất trong tuần là việc phía nguyên đơn công bố các email nội bộ, được cho là cho thấy OpenAI đã chuyển hướng chiến lược sang tìm kiếm lợi nhuận thương mại.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Động thái đáng chú ý nhất",
+      "lines": [
+        "Động thái đáng chú ý nhất"
+      ],
+      "startMs": 0,
+      "endMs": 1069,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 2,
+      "text": "trong tuần là việc",
+      "lines": [
+        "trong tuần là việc"
+      ],
+      "startMs": 1069,
+      "endMs": 1871,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "phía nguyên đơn công",
+      "lines": [
+        "phía nguyên đơn công"
+      ],
+      "startMs": 1871,
+      "endMs": 2779,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "bố các email nội bộ,",
+      "lines": [
+        "bố các email nội bộ,"
+      ],
+      "startMs": 2779,
+      "endMs": 3634,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "được cho là cho thấy OpenAI",
+      "lines": [
+        "được cho là cho thấy OpenAI"
+      ],
+      "startMs": 3634,
+      "endMs": 4810,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đã chuyển hướng chiến lược sang",
+      "lines": [
+        "đã chuyển hướng chiến lược sang"
+      ],
+      "startMs": 4810,
+      "endMs": 6199,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tìm kiếm lợi nhuận thương mại.",
+      "lines": [
+        "tìm kiếm lợi nhuận thương mại."
+      ],
+      "startMs": 6199,
+      "endMs": 7535,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

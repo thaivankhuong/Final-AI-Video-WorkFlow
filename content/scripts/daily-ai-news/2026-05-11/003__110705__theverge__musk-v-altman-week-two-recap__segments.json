@@ -1,0 +1,38 @@
+{
+  "date": "2026-05-11",
+  "article_title": "Musk v. Altman week two recap.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+  "source": "theverge",
+  "script_word_count": 250,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất từ trang The Verge, phóng viên cao cấp chuyên về AI, Hayden Field, đã gửi về những cập nhật liên tục từ phòng xử. Vụ kiện này không đơn thuần là một cuộc tranh chấp pháp lý.",
+      "start_word": 0,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 2,
+      "text": "Nó đặt ra câu hỏi lớn về định hướng phát triển của OpenAI – liệu tổ chức này có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại hay không. Elon Musk, dù đã rời khỏi ban điều hành công ty từ lâu, vẫn kiên quyết theo đuổi vụ kiện như một cách để buộc OpenAI phải chịu trách nhiệm với những lời hứa mà ông cho rằng đã bị phá vỡ.",
+      "start_word": 80,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 3,
+      "text": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhật liên tục. Điều chắc chắn là vụ kiện đang ngày càng thu hút sự chú ý của dư luận và giới công nghệ, không chỉ tại Mỹ mà trên toàn cầu.",
+      "start_word": 160,
+      "word_count": 56,
+      "estimated_duration_sec": 22.4
+    },
+    {
+      "index": 4,
+      "text": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai.",
+      "start_word": 216,
+      "word_count": 34,
+      "estimated_duration_sec": 13.6
+    }
+  ]
+}

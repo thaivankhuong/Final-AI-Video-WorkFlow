@@ -1,0 +1,16 @@
+{
+  "runStem": "005__134707__openai__how-enterprises-are-scaling-ai",
+  "selectedAt": "2026-05-11T13:48:40.298878+07:00",
+  "article": {
+    "title": "How enterprises are scaling AI",
+    "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+    "source": "openai",
+    "score": 7.0
+  },
+  "files": {
+    "rawNews": "005__134707__openai__how-enterprises-are-scaling-ai__raw-news.json",
+    "selectedArticle": "005__134707__openai__how-enterprises-are-scaling-ai__selected-article.json",
+    "script": "005__134707__openai__how-enterprises-are-scaling-ai__script.md",
+    "segments": "005__134707__openai__how-enterprises-are-scaling-ai__segments.json"
+  }
+}

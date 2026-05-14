@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,745
+Chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần. Codex đang thay đổi cách chúng ta làm việc với AI.

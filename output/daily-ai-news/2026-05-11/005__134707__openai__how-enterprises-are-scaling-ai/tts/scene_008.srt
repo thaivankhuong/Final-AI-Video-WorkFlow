@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:08,108
+Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để con người và AI phối hợp nhịp nhàng với nhau.

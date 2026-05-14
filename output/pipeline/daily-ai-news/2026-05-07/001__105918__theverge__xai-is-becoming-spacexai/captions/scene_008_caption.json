@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộng từ phía Musk.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Kế hoạch tích hợp AI",
+      "lines": [
+        "Kế hoạch tích hợp AI"
+      ],
+      "startMs": 0,
+      "endMs": 1046,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "bao gồm cả việc điều",
+      "lines": [
+        "bao gồm cả việc điều"
+      ],
+      "startMs": 1046,
+      "endMs": 2092,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "hành tên lửa lẫn xử",
+      "lines": [
+        "hành tên lửa lẫn xử"
+      ],
+      "startMs": 2092,
+      "endMs": 3073,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "lý dữ liệu vệ tinh.",
+      "lines": [
+        "lý dữ liệu vệ tinh."
+      ],
+      "startMs": 3073,
+      "endMs": 4054,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Đây là một tầm nhìn",
+      "lines": [
+        "Đây là một tầm nhìn"
+      ],
+      "startMs": 4054,
+      "endMs": 5035,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "rất rộng từ phía Musk.",
+      "lines": [
+        "rất rộng từ phía Musk."
+      ],
+      "startMs": 5035,
+      "endMs": 6211,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

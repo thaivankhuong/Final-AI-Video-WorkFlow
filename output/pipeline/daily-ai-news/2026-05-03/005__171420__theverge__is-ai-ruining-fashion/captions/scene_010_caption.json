@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cuối cùng, và đây chính",
+      "lines": [
+        "Cuối cùng, và đây chính"
+      ],
+      "startMs": 0,
+      "endMs": 1495,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "là mâu thuẫn lớn hơn:",
+      "lines": [
+        "là mâu thuẫn lớn hơn:"
+      ],
+      "startMs": 1495,
+      "endMs": 2832,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "thời trang vốn là một",
+      "lines": [
+        "thời trang vốn là một"
+      ],
+      "startMs": 2832,
+      "endMs": 4169,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "hình thức biểu đạt cá nhân,",
+      "lines": [
+        "hình thức biểu đạt cá nhân,"
+      ],
+      "startMs": 4169,
+      "endMs": 5900,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "là cách con người",
+      "lines": [
+        "là cách con người"
+      ],
+      "startMs": 5900,
+      "endMs": 7001,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "kể câu chuyện về chính.",
+      "lines": [
+        "kể câu chuyện về chính."
+      ],
+      "startMs": 7001,
+      "endMs": 8496,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

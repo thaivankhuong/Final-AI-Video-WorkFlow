@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-06T09:35:35.889373+07:00",
+  "voice": "Vietnamese_kindhearted_girl",
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_001.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_001.srt",
+      "durationMs": 9072,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Điều đáng chú ý là Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_002.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_002.srt",
+      "durationMs": 6156,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_003.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_003.srt",
+      "durationMs": 12600,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng áp lực bắt đầu tăng khi áp lực bắt đầu tăng khi khi meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu ai, câu hỏi ban đầu càng khó né tránh hơn."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_004.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_004.srt",
+      "durationMs": 14076,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý hơn là tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng, còn chi tiết khóa lại là meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_005.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_005.srt",
+      "durationMs": 8784,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng vấn đề nằm ở chỗ vấn đề nằm ở chỗ nói cách khác, đây là kiểu ai mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_006.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_006.srt",
+      "durationMs": 14868,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý hơn là động thái này cho thấy meta đang đặt cược lớn vào việc tích hợp ai agent vào thói quen mua sắm hằng, còn chi tiết khóa lại là meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_007.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_007.srt",
+      "durationMs": 15372,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Quan trọng hơn sự xuất hiện của hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: ai agent không còn là công, khiến toàn bộ câu chuyện đổi hướng sang meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_008.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_008.srt",
+      "durationMs": 6156,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Vì thế điều này có nghĩa là hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_009.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_009.srt",
+      "durationMs": 16092,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Từ đó mới thấy từ đó mới thấy meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng cho người dùng thông thường, và, nên điều còn lại không chỉ là khi meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_010.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people/tts/scene_010.srt",
+      "durationMs": 9252,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cuối cùng cuối cùng meta, công ty mẹ của facebook và instagram, đang phát triển một agent ai dành riêng cho người dùng thông thường, và."
+    }
+  ]
+}

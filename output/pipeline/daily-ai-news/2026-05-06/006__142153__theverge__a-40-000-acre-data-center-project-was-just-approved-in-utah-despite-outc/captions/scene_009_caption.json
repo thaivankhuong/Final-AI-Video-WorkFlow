@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Người dân lo ngại hệ thống điện có đáp ứng nổi không, nguồn năng lượng từ đâu, và quan trọng nhất là hóa đơn tiền điện của họ sẽ ra sao khi nhu cầu tăng vọt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Người dân lo ngại hệ thống",
+      "lines": [
+        "Người dân lo ngại hệ thống"
+      ],
+      "startMs": 0,
+      "endMs": 1217,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 2,
+      "text": "điện có đáp ứng nổi không,",
+      "lines": [
+        "điện có đáp ứng nổi không,"
+      ],
+      "startMs": 1217,
+      "endMs": 2434,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nguồn năng lượng từ đâu,",
+      "lines": [
+        "nguồn năng lượng từ đâu,"
+      ],
+      "startMs": 2434,
+      "endMs": 3593,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "và quan trọng nhất",
+      "lines": [
+        "và quan trọng nhất"
+      ],
+      "startMs": 3593,
+      "endMs": 4462,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 5,
+      "text": "là hóa đơn tiền điện",
+      "lines": [
+        "là hóa đơn tiền điện"
+      ],
+      "startMs": 4462,
+      "endMs": 5389,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "của họ sẽ ra sao",
+      "lines": [
+        "của họ sẽ ra sao"
+      ],
+      "startMs": 5389,
+      "endMs": 6084,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 7,
+      "text": "khi nhu cầu tăng vọt.",
+      "lines": [
+        "khi nhu cầu tăng vọt."
+      ],
+      "startMs": 6084,
+      "endMs": 7070,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

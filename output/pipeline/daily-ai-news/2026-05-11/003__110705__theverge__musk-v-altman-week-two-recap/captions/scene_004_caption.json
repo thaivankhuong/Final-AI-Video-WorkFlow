@@ -1,0 +1,124 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều đáng chú ý là Elon Musk, dù đã rời khỏi ban điều hành OpenAI từ lâu, vẫn kiên quyết theo đuổi vụ kiện này. Ông muốn buộc tổ chức phải chịu trách nhiệm với những lời hứa mà ông cho rằng đã bị phá vỡ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều đáng chú ý là Elon Musk,",
+      "lines": [
+        "Điều đáng chú",
+        "ý là Elon Musk,"
+      ],
+      "startMs": 0,
+      "endMs": 1413,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 2,
+      "text": "dù đã rời khỏi",
+      "lines": [
+        "dù đã rời khỏi"
+      ],
+      "startMs": 1413,
+      "endMs": 2089,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 3,
+      "text": "ban điều hành OpenAI",
+      "lines": [
+        "ban điều hành OpenAI"
+      ],
+      "startMs": 2089,
+      "endMs": 3133,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "từ lâu, vẫn kiên quyết",
+      "lines": [
+        "từ lâu, vẫn kiên quyết"
+      ],
+      "startMs": 3133,
+      "endMs": 4239,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "theo đuổi vụ kiện này.",
+      "lines": [
+        "theo đuổi vụ kiện này."
+      ],
+      "startMs": 4239,
+      "endMs": 5345,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Ông muốn buộc tổ",
+      "lines": [
+        "Ông muốn buộc tổ"
+      ],
+      "startMs": 5345,
+      "endMs": 6144,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 7,
+      "text": "chức phải chịu trách nhiệm",
+      "lines": [
+        "chức phải chịu trách nhiệm"
+      ],
+      "startMs": 6144,
+      "endMs": 7495,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 8,
+      "text": "với những lời hứa mà ông",
+      "lines": [
+        "với những lời hứa mà ông"
+      ],
+      "startMs": 7495,
+      "endMs": 8662,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "cho rằng đã bị phá vỡ.",
+      "lines": [
+        "cho rằng đã bị phá vỡ."
+      ],
+      "startMs": 8662,
+      "endMs": 9706,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

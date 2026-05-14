@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:12,090
+Điểm đặc biệt là Codex sẽ hoạt động trong một nhóm tab riêng biệt.Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần rời bất kỳ tab nào.

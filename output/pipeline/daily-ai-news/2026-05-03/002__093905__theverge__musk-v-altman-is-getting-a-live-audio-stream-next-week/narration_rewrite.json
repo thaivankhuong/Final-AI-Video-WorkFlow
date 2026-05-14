@@ -1,0 +1,676 @@
+{
+  "applied": true,
+  "changedScenes": [
+    {
+      "sceneId": "scene_001",
+      "before": "Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+      "after": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?"
+    },
+    {
+      "sceneId": "scene_002",
+      "before": "Bối cảnh của câu chuyện nằm ở đây: Từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+      "after": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này."
+    },
+    {
+      "sceneId": "scene_003",
+      "before": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì?",
+      "after": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích."
+    },
+    {
+      "sceneId": "scene_004",
+      "before": "Chi tiết cụ thể được đưa ra là Phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+      "after": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều."
+    },
+    {
+      "sceneId": "scene_005",
+      "before": "Mâu thuẫn lộ ra ở đúng chỗ này: Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã.",
+      "after": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ."
+    },
+    {
+      "sceneId": "scene_006",
+      "before": "Chi tiết cụ thể được đưa ra là Ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+      "after": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa."
+    },
+    {
+      "sceneId": "scene_007",
+      "before": "Cú xoay của câu chuyện là Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+      "after": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream."
+    },
+    {
+      "sceneId": "scene_008",
+      "before": "Điều này đáng nói vì Liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+      "after": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục."
+    },
+    {
+      "sceneId": "scene_009",
+      "before": "Điểm chốt cuối cùng là Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+      "after": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ."
+    },
+    {
+      "sceneId": "scene_010",
+      "before": "Hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+      "after": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm."
+    }
+  ],
+  "before": {
+    "ok": false,
+    "score": 0,
+    "errors": [
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText ends with a hard-blacklisted trailing fragment.",
+        "sceneId": "scene_003",
+        "details": {
+          "spokenText": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì?"
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_003",
+        "details": {
+          "spokenText": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì?"
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText ends with a hard-blacklisted trailing fragment.",
+        "sceneId": "scene_005",
+        "details": {
+          "spokenText": "Mâu thuẫn lộ ra ở đúng chỗ này: Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã."
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_005",
+        "details": {
+          "spokenText": "Mâu thuẫn lộ ra ở đúng chỗ này: Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã."
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_002",
+        "details": {
+          "prefix": "bối cảnh của câu chuyện nằm ở đây"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_004",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là"
+        }
+      },
+      {
+        "ruleId": "beat.evidence-template-heavy",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "Evidence/explain beat still sounds template-heavy instead of spoken-natural.",
+        "sceneId": "scene_004"
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_006",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là"
+        }
+      },
+      {
+        "ruleId": "beat.evidence-template-heavy",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "Evidence/explain beat still sounds template-heavy instead of spoken-natural.",
+        "sceneId": "scene_006"
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_007",
+        "details": {
+          "prefix": "cú xoay của câu chuyện là"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_008",
+        "details": {
+          "prefix": "điều này đáng nói vì"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_009",
+        "details": {
+          "prefix": "điểm chốt cuối cùng là"
+        }
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_002",
+        "nextSceneId": "scene_003"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_004",
+        "nextSceneId": "scene_005"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_005",
+        "nextSceneId": "scene_006"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_006",
+        "nextSceneId": "scene_007"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_006",
+        "nextSceneId": "scene_007"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_007",
+        "nextSceneId": "scene_008"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_007",
+        "nextSceneId": "scene_008"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_009",
+        "nextSceneId": "scene_010"
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "bối cảnh của câu chuyện nằm ở đây",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là",
+          "count": 2
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "cú xoay của câu chuyện là",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "điều này đáng nói vì",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "điểm chốt cuối cùng là",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "global.transition-signals-thin",
+        "severity": "warning",
+        "scope": "global",
+        "message": "The full narration arc may lack enough explicit transition signals between beats."
+      }
+    ],
+    "sceneChecks": [
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_002",
+        "details": {
+          "prefix": "bối cảnh của câu chuyện nằm ở đây"
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText ends with a hard-blacklisted trailing fragment.",
+        "sceneId": "scene_003",
+        "details": {
+          "spokenText": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì?"
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_003",
+        "details": {
+          "spokenText": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì?"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_004",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là"
+        }
+      },
+      {
+        "ruleId": "beat.evidence-template-heavy",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "Evidence/explain beat still sounds template-heavy instead of spoken-natural.",
+        "sceneId": "scene_004"
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText ends with a hard-blacklisted trailing fragment.",
+        "sceneId": "scene_005",
+        "details": {
+          "spokenText": "Mâu thuẫn lộ ra ở đúng chỗ này: Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã."
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_005",
+        "details": {
+          "spokenText": "Mâu thuẫn lộ ra ở đúng chỗ này: Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã."
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_006",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là"
+        }
+      },
+      {
+        "ruleId": "beat.evidence-template-heavy",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "Evidence/explain beat still sounds template-heavy instead of spoken-natural.",
+        "sceneId": "scene_006"
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_007",
+        "details": {
+          "prefix": "cú xoay của câu chuyện là"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_008",
+        "details": {
+          "prefix": "điều này đáng nói vì"
+        }
+      },
+      {
+        "ruleId": "template.boilerplate-prefix",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText starts with a boilerplate beat label instead of natural narration.",
+        "sceneId": "scene_009",
+        "details": {
+          "prefix": "điểm chốt cuối cùng là"
+        }
+      }
+    ],
+    "adjacencyChecks": [
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_002",
+        "nextSceneId": "scene_003"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_004",
+        "nextSceneId": "scene_005"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_005",
+        "nextSceneId": "scene_006"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_006",
+        "nextSceneId": "scene_007"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_006",
+        "nextSceneId": "scene_007"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_007",
+        "nextSceneId": "scene_008"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_007",
+        "nextSceneId": "scene_008"
+      },
+      {
+        "ruleId": "continuity.adjacent-reset",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Next scene sounds like it resets the story instead of continuing it.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_009",
+        "nextSceneId": "scene_010"
+      }
+    ],
+    "globalChecks": [
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "bối cảnh của câu chuyện nằm ở đây",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "chi tiết cụ thể được đưa ra là",
+          "count": 2
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "cú xoay của câu chuyện là",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "điều này đáng nói vì",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "template.repetition",
+        "severity": "warning",
+        "scope": "global",
+        "message": "Boilerplate narration prefix repeats too often across the story arc.",
+        "details": {
+          "prefix": "điểm chốt cuối cùng là",
+          "count": 1
+        }
+      },
+      {
+        "ruleId": "global.transition-signals-thin",
+        "severity": "warning",
+        "scope": "global",
+        "message": "The full narration arc may lack enough explicit transition signals between beats."
+      }
+    ],
+    "summary": {
+      "sceneCount": 10,
+      "errorCount": 4,
+      "warningCount": 26
+    }
+  },
+  "after": {
+    "ok": true,
+    "score": 88,
+    "errors": [],
+    "warnings": [
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_009",
+        "nextSceneId": "scene_010"
+      }
+    ],
+    "sceneChecks": [],
+    "adjacencyChecks": [
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_003",
+        "nextSceneId": "scene_004"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_009",
+        "nextSceneId": "scene_010"
+      }
+    ],
+    "globalChecks": [],
+    "summary": {
+      "sceneCount": 10,
+      "errorCount": 0,
+      "warningCount": 3
+    }
+  },
+  "summary": {
+    "changedSceneCount": 10,
+    "errorDelta": -4,
+    "warningDelta": -23,
+    "scoreDelta": 88
+  }
+}

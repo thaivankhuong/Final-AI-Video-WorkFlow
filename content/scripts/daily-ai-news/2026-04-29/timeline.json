@@ -1,0 +1,80 @@
+{
+  "videoId": "daily-ai-news-2026-04-29",
+  "title": "5 tin AI mới nhất hôm nay",
+  "language": "vi",
+  "format": "short",
+  "totalDurationMs": 31360,
+  "audio": {
+    "backgroundMusic": {
+      "mood": "news",
+      "path": "assets/music/background/news/bg_001.mp3",
+      "volumeWhenVoiceDb": -22,
+      "volumeWhenNoVoiceDb": -14,
+      "fadeInMs": 1000,
+      "fadeOutMs": 1500
+    },
+    "segments": [
+      {
+        "id": "001",
+        "text": "Hôm nay, thế giới AI có năm tin tức rất đáng chú ý.",
+        "ttsPath": "generated/tts/2026-04-29/segment_001.mp3",
+        "startMs": 2000,
+        "durationMs": 3816,
+        "pauseAfterMs": 700,
+        "needHighlight": true,
+        "sfx": [
+          {
+            "type": "highlight",
+            "path": "assets/music/highlight/impact/soft_hit_001.mp3",
+            "atMs": 2000,
+            "volumeDb": -12
+          }
+        ]
+      },
+      {
+        "id": "002",
+        "text": "Tin đầu tiên là một mô hình đa phương thức mới đang đẩy nhanh tốc độ tạo nội dung.",
+        "ttsPath": "generated/tts/2026-04-29/segment_002.mp3",
+        "startMs": 6516,
+        "durationMs": 5184,
+        "pauseAfterMs": 600,
+        "needHighlight": false,
+        "sfx": []
+      },
+      {
+        "id": "003",
+        "text": "Tiếp theo, phần cứng AI tiếp tục nóng lên khi các hãng chip tối ưu mạnh cho suy luận.",
+        "ttsPath": "generated/tts/2026-04-29/segment_003.mp3",
+        "startMs": 12300,
+        "durationMs": 5292,
+        "pauseAfterMs": 600,
+        "needHighlight": false,
+        "sfx": []
+      },
+      {
+        "id": "004",
+        "text": "Cuộc đua trợ lý AI cá nhân cũng đang tăng tốc với trải nghiệm ngày càng tự nhiên hơn.",
+        "ttsPath": "generated/tts/2026-04-29/segment_004.mp3",
+        "startMs": 18192,
+        "durationMs": 4968,
+        "pauseAfterMs": 600,
+        "needHighlight": false,
+        "sfx": []
+      },
+      {
+        "id": "005",
+        "text": "Và điều quan trọng nhất là tốc độ thay đổi đang nhanh hơn khả năng thích nghi của nhiều đội ngũ.",
+        "ttsPath": "generated/tts/2026-04-29/segment_005.mp3",
+        "startMs": 23760,
+        "durationMs": 5400,
+        "pauseAfterMs": 1000,
+        "needHighlight": true,
+        "sfx": []
+      }
+    ]
+  },
+  "output": {
+    "videoPath": "output/videos/daily-ai-news/2026-04-29/final.mp4",
+    "metadataPath": "output/videos/daily-ai-news/2026-04-29/metadata.json"
+  }
+}

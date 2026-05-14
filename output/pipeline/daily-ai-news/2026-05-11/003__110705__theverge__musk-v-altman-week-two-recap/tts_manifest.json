@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T11:15:10.688038+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+      "durationMs": 5759,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Và đây là câu hỏi lớn nhất: Liệu OpenAI có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại?"
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+      "durationMs": 8034,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Chào mừng bạn quay lại với bản tin tuần này. Đây là tuần thứ hai kể từ khi vụ kiện giữa Elon Musk và OpenAI được đưa ra tòa, và diễn biến vẫn đang rất gay gắt."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+      "durationMs": 7314,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Rõ ràng là vụ kiện này không chỉ là một cuộc tranh chấp pháp lý thông thường. Nó đang thu hút sự chú ý của cả giới công nghệ lẫn dư luận toàn cầu."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+      "durationMs": 9706,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Điều đáng chú ý là Elon Musk, dù đã rời khỏi ban điều hành OpenAI từ lâu, vẫn kiên quyết theo đuổi vụ kiện này. Ông muốn buộc tổ chức phải chịu trách nhiệm với những lời hứa mà ông cho rằng đã bị phá vỡ."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+      "durationMs": 7674,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Tuần qua, các bên đã có thêm động thái pháp lý mới. Tuy nhiên, nội dung chi tiết vẫn đang được cập nhật liên tục, khiến nhiều người phải chờ đợi thêm thông tin."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+      "durationMs": 8742,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nếu bạn đang theo dõi sát vụ kiện giữa Musk và OpenAI, chắc hẳn tuần vừa qua bạn đã thấy không ít diễn biến đáng chú ý. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.srt",
+      "durationMs": 9311,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Điều đó đặt ra câu hỏi lớn: What happened in the second week of Elon Musk's lawsuit against OpenAI? Vụ kiện này thực chất đang nói gì về định hướng phát triển của OpenAI."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.srt",
+      "durationMs": 7500,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, đừng bỏ lỡ các bản tin tiếp theo trên kênh. Vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.srt",
+      "durationMs": 7779,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhìn lại, tuần hai đã mang đến những động thái pháp lý mới từ các bên. Dù chi tiết vẫn đang được cập nhật, điều rõ ràng là vụ kiện vẫn đang tiếp diễn mạnh mẽ."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.srt",
+      "durationMs": 6467,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Đó là những gì đã xảy ra trong tuần hai của vụ kiện Musk kiện OpenAI. Cảm ơn bạn đã theo dõi, hẹn gặp lại trong bản tin tiếp theo."
+    }
+  ]
+}

@@ -47,10 +47,6 @@ Thumbs.db
 *.swp
 *.swo
 
-# Generated output (keep source code, not rendered output)
-generated/
-output/
-content/
 
 # n8n
 n8n/

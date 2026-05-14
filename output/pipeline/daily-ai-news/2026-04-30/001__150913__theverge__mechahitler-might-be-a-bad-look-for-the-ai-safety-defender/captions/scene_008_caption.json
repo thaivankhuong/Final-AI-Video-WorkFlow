@@ -1,0 +1,76 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vì vậy câu chuyện này không còn là một vụ kiện đơn lẻ. Nó kéo cả uy tín và vai trò của Musk vào tâm điểm.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vì vậy câu chuyện này không",
+      "lines": [
+        "Vì vậy câu chuyện này không"
+      ],
+      "startMs": 0,
+      "endMs": 1980,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "còn là một vụ kiện đơn lẻ.",
+      "lines": [
+        "còn là một vụ",
+        "kiện đơn lẻ."
+      ],
+      "startMs": 1980,
+      "endMs": 3780,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Nó kéo cả uy",
+      "lines": [
+        "Nó kéo cả uy"
+      ],
+      "startMs": 3780,
+      "endMs": 4590,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 12
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tín và vai trò",
+      "lines": [
+        "tín và vai trò"
+      ],
+      "startMs": 4590,
+      "endMs": 5580,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 5,
+      "text": "của Musk vào tâm điểm.",
+      "lines": [
+        "của Musk vào tâm điểm."
+      ],
+      "startMs": 5580,
+      "endMs": 7200,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

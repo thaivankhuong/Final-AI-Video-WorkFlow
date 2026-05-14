@@ -1,0 +1,147 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điểm khiến chủ đề này",
+      "lines": [
+        "Điểm khiến chủ đề này"
+      ],
+      "startMs": 0,
+      "endMs": 1151,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đáng quan tâm là vì nó",
+      "lines": [
+        "đáng quan tâm là vì nó"
+      ],
+      "startMs": 1151,
+      "endMs": 2302,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "phản ánh rất rõ cách",
+      "lines": [
+        "phản ánh rất rõ cách"
+      ],
+      "startMs": 2302,
+      "endMs": 3385,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "các hệ thống AI hiện",
+      "lines": [
+        "các hệ thống AI hiện"
+      ],
+      "startMs": 3385,
+      "endMs": 4468,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "nay đang được đánh giá",
+      "lines": [
+        "nay đang được đánh giá"
+      ],
+      "startMs": 4468,
+      "endMs": 5687,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "không chỉ ở khả năng tạo",
+      "lines": [
+        "không chỉ ở khả năng tạo"
+      ],
+      "startMs": 5687,
+      "endMs": 6974,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 7,
+      "text": "ra câu trả lời hay, mà",
+      "lines": [
+        "ra câu trả lời hay, mà"
+      ],
+      "startMs": 6974,
+      "endMs": 8125,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "còn ở độ chính xác,",
+      "lines": [
+        "còn ở độ chính xác,"
+      ],
+      "startMs": 8125,
+      "endMs": 9141,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 9,
+      "text": "độ đáng tin và mức",
+      "lines": [
+        "độ đáng tin và mức"
+      ],
+      "startMs": 9141,
+      "endMs": 10089,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 10,
+      "text": "độ an toàn khi đưa",
+      "lines": [
+        "độ an toàn khi đưa"
+      ],
+      "startMs": 10089,
+      "endMs": 11037,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 11,
+      "text": "vào sử dụng thực tế.",
+      "lines": [
+        "vào sử dụng thực tế."
+      ],
+      "startMs": 11037,
+      "endMs": 12121,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

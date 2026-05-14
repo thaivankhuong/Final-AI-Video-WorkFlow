@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cựu đồng sáng lập Ilya Sutskever đã ghi lại tất cả trong bản ghi nhớ 52 trang gửi hội đồng quản trị. Câu chuyện này chắc chắn chưa kết thúc.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cựu đồng sáng lập Ilya",
+      "lines": [
+        "Cựu đồng sáng lập Ilya"
+      ],
+      "startMs": 0,
+      "endMs": 1186,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Sutskever đã ghi lại tất cả",
+      "lines": [
+        "Sutskever đã ghi lại tất cả"
+      ],
+      "startMs": 1186,
+      "endMs": 2636,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong bản ghi nhớ 52",
+      "lines": [
+        "trong bản ghi nhớ 52"
+      ],
+      "startMs": 2636,
+      "endMs": 3690,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trang gửi hội đồng quản trị.",
+      "lines": [
+        "trang gửi hội đồng quản trị."
+      ],
+      "startMs": 3690,
+      "endMs": 5206,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Câu chuyện này chắc",
+      "lines": [
+        "Câu chuyện này chắc"
+      ],
+      "startMs": 5206,
+      "endMs": 6260,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "chắn chưa kết thúc.",
+      "lines": [
+        "chắn chưa kết thúc."
+      ],
+      "startMs": 6260,
+      "endMs": 7314,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

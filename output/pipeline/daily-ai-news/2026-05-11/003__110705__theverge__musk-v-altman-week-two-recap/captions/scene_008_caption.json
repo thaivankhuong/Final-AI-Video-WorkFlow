@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, đừng bỏ lỡ các bản tin tiếp theo trên kênh. Vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nếu bạn muốn nắm bắt",
+      "lines": [
+        "Nếu bạn muốn nắm bắt"
+      ],
+      "startMs": 0,
+      "endMs": 1034,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đầy đủ diễn biến từng ngày,",
+      "lines": [
+        "đầy đủ diễn biến từng ngày,"
+      ],
+      "startMs": 1034,
+      "endMs": 2456,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đừng bỏ lỡ các bản",
+      "lines": [
+        "đừng bỏ lỡ các bản"
+      ],
+      "startMs": 2456,
+      "endMs": 3361,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tin tiếp theo trên kênh.",
+      "lines": [
+        "tin tiếp theo trên kênh."
+      ],
+      "startMs": 3361,
+      "endMs": 4654,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Vì vụ tranh chấp",
+      "lines": [
+        "Vì vụ tranh chấp"
+      ],
+      "startMs": 4654,
+      "endMs": 5495,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 6,
+      "text": "này chắc chắn chưa",
+      "lines": [
+        "này chắc chắn chưa"
+      ],
+      "startMs": 5495,
+      "endMs": 6465,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 7,
+      "text": "dừng lại ở tuần hai.",
+      "lines": [
+        "dừng lại ở tuần hai."
+      ],
+      "startMs": 6465,
+      "endMs": 7500,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

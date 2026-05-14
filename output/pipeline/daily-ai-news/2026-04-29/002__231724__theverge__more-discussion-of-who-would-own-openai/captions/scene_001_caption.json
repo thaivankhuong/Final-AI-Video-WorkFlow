@@ -1,0 +1,147 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_001.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Chào mọi người, hôm nay chúng ta cùng quay lại với vụ tranh chấp đang gây xôn xao giới công nghệ: cuộc chiến pháp lý giữa Elon Musk và Sam Altman xung quanh quyền sở hữu OpenAI. Trong phiên điều trần mới nhất, Musk tiếp tục khai về kế hoạch ban đầu của mình với OpenAI.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Chào mọi người, hôm nay",
+      "lines": [
+        "Chào mọi người, hôm nay"
+      ],
+      "startMs": 0,
+      "endMs": 1429,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "chúng ta cùng quay lại",
+      "lines": [
+        "chúng ta cùng quay lại"
+      ],
+      "startMs": 1429,
+      "endMs": 2783,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "với vụ tranh chấp đang",
+      "lines": [
+        "với vụ tranh chấp đang"
+      ],
+      "startMs": 2783,
+      "endMs": 4137,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "gây xôn xao giới công nghệ:",
+      "lines": [
+        "gây xôn xao giới công nghệ:"
+      ],
+      "startMs": 4137,
+      "endMs": 5791,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "cuộc chiến pháp lý giữa",
+      "lines": [
+        "cuộc chiến pháp lý giữa"
+      ],
+      "startMs": 5791,
+      "endMs": 7220,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Elon Musk và Sam Altman",
+      "lines": [
+        "Elon Musk và Sam Altman"
+      ],
+      "startMs": 7220,
+      "endMs": 8649,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "xung quanh quyền sở hữu OpenAI.",
+      "lines": [
+        "xung quanh quyền sở hữu OpenAI."
+      ],
+      "startMs": 8649,
+      "endMs": 10604,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 8,
+      "text": "Trong phiên điều trần mới nhất,",
+      "lines": [
+        "Trong phiên điều trần mới nhất,"
+      ],
+      "startMs": 10604,
+      "endMs": 12559,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Musk tiếp tục khai",
+      "lines": [
+        "Musk tiếp tục khai"
+      ],
+      "startMs": 12559,
+      "endMs": 13687,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 10,
+      "text": "về kế hoạch ban",
+      "lines": [
+        "về kế hoạch ban"
+      ],
+      "startMs": 13687,
+      "endMs": 14589,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 11,
+      "text": "đầu của mình với OpenAI.",
+      "lines": [
+        "đầu của mình với OpenAI."
+      ],
+      "startMs": 14589,
+      "endMs": 16092,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

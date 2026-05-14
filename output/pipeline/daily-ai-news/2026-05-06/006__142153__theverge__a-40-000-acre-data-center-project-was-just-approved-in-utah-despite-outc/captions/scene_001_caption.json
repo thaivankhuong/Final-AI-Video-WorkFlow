@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Có một dự án vừa được",
+      "lines": [
+        "Có một dự án vừa được"
+      ],
+      "startMs": 0,
+      "endMs": 272,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "phê duyệt tại Mỹ đang gây",
+      "lines": [
+        "phê duyệt tại Mỹ đang gây"
+      ],
+      "startMs": 272,
+      "endMs": 612,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "ra làn sóng tranh cãi lớn,",
+      "lines": [
+        "ra làn sóng tranh cãi lớn,"
+      ],
+      "startMs": 612,
+      "endMs": 969,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "và nó liên quan trực",
+      "lines": [
+        "và nó liên quan trực"
+      ],
+      "startMs": 969,
+      "endMs": 1241,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "tiếp đến cuộc đua AI",
+      "lines": [
+        "tiếp đến cuộc đua AI"
+      ],
+      "startMs": 1241,
+      "endMs": 1513,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đang diễn ra khắp thế giới.",
+      "lines": [
+        "đang diễn ra khắp thế giới."
+      ],
+      "startMs": 1513,
+      "endMs": 1887,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Cụ thể, bang Utah",
+      "lines": [
+        "Cụ thể, bang Utah"
+      ],
+      "startMs": 1887,
+      "endMs": 2125,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 8,
+      "text": "vừa chính thức thông qua",
+      "lines": [
+        "vừa chính thức thông qua"
+      ],
+      "startMs": 2125,
+      "endMs": 2465,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "dự án xây dựng một",
+      "lines": [
+        "dự án xây dựng một"
+      ],
+      "startMs": 2465,
+      "endMs": 2703,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 10,
+      "text": "trung tâm dữ liệu khổng",
+      "lines": [
+        "trung tâm dữ liệu khổng"
+      ],
+      "startMs": 2703,
+      "endMs": 3026,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 11,
+      "text": "lồ tại hạt Box Elder,",
+      "lines": [
+        "lồ tại hạt Box Elder,"
+      ],
+      "startMs": 3026,
+      "endMs": 3315,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 12,
+      "text": "với quy mô lên",
+      "lines": [
+        "với quy mô lên"
+      ],
+      "startMs": 3315,
+      "endMs": 3502,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 13,
+      "text": "tới 40 nghìn mẫu đất.",
+      "lines": [
+        "tới 40 nghìn mẫu đất."
+      ],
+      "startMs": 3502,
+      "endMs": 3796,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

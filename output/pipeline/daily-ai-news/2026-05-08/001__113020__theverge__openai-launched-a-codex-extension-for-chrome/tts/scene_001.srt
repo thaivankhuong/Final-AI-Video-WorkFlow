@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:10,175
+OpenAI vừa khiến giới công nghệ phải ngước nhìn. Họ ra mắt tiện ích Codex cho Chrome, nghe có vẻ bình thường, nhưng thực ra đây là bước tiến lớn trong cách AI hỗ trợ công việc hằng ngày của chúng ta.

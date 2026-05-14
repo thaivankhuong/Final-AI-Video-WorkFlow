@@ -1,0 +1,184 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_004.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tuy nhiên, theo hiểu biết của Musk, Altman sau đó đã thuyết phục Greg Brockman và Ilya Sutskever phản đối đề xuất đó. Trong các cuộc thảo luận, hai bên cũng từng đề cập đến việc Musk và Altman sẽ đồng giữ vai trò đồng chủ tịch công ty. Nhưng khi được hỏi về ai sẽ là người nắm giữ chức danh CEO, Musk cho biết ông không nhớ rõ chi tiết này.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tuy nhiên, theo hiểu biết của Musk,",
+      "lines": [
+        "Tuy nhiên, theo",
+        "hiểu biết của Musk,"
+      ],
+      "startMs": 0,
+      "endMs": 2544,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 35
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Altman sau đó đã thuyết",
+      "lines": [
+        "Altman sau đó đã thuyết"
+      ],
+      "startMs": 2544,
+      "endMs": 4211,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "phục Greg Brockman và Ilya",
+      "lines": [
+        "phục Greg Brockman và Ilya"
+      ],
+      "startMs": 4211,
+      "endMs": 6141,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Sutskever phản đối đề xuất đó.",
+      "lines": [
+        "Sutskever phản đối đề xuất đó."
+      ],
+      "startMs": 6141,
+      "endMs": 8334,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Trong các cuộc thảo luận,",
+      "lines": [
+        "Trong các cuộc thảo luận,"
+      ],
+      "startMs": 8334,
+      "endMs": 10176,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 6,
+      "text": "hai bên cũng từng",
+      "lines": [
+        "hai bên cũng từng"
+      ],
+      "startMs": 10176,
+      "endMs": 11404,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 7,
+      "text": "đề cập đến việc Musk",
+      "lines": [
+        "đề cập đến việc Musk"
+      ],
+      "startMs": 11404,
+      "endMs": 12807,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 8,
+      "text": "và Altman sẽ đồng giữ vai",
+      "lines": [
+        "và Altman sẽ đồng giữ vai"
+      ],
+      "startMs": 12807,
+      "endMs": 14561,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "trò đồng chủ tịch công ty.",
+      "lines": [
+        "trò đồng chủ tịch công ty."
+      ],
+      "startMs": 14561,
+      "endMs": 16403,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 10,
+      "text": "Nhưng khi được hỏi",
+      "lines": [
+        "Nhưng khi được hỏi"
+      ],
+      "startMs": 16403,
+      "endMs": 17719,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 11,
+      "text": "về ai sẽ là người",
+      "lines": [
+        "về ai sẽ là người"
+      ],
+      "startMs": 17719,
+      "endMs": 18859,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 12,
+      "text": "nắm giữ chức danh CEO,",
+      "lines": [
+        "nắm giữ chức danh CEO,"
+      ],
+      "startMs": 18859,
+      "endMs": 20438,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 13,
+      "text": "Musk cho biết ông không",
+      "lines": [
+        "Musk cho biết ông không"
+      ],
+      "startMs": 20438,
+      "endMs": 22105,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 14,
+      "text": "nhớ rõ chi tiết này.",
+      "lines": [
+        "nhớ rõ chi tiết này."
+      ],
+      "startMs": 22105,
+      "endMs": 23508,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

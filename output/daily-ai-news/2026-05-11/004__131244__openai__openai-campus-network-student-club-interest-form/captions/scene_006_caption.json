@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để vừa học hỏi, vừa đóng góp vào hành trình phát triển của trí tuệ nhân tạo.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đối với sinh viên Việt",
+      "lines": [
+        "Đối với sinh viên Việt"
+      ],
+      "startMs": 0,
+      "endMs": 1046,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Nam đang muốn đứng trong dòng",
+      "lines": [
+        "Nam đang muốn đứng trong dòng"
+      ],
+      "startMs": 1046,
+      "endMs": 2441,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 3,
+      "text": "chảy công nghệ toàn cầu,",
+      "lines": [
+        "chảy công nghệ toàn cầu,"
+      ],
+      "startMs": 2441,
+      "endMs": 3604,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đây có thể là cơ hội",
+      "lines": [
+        "đây có thể là cơ hội"
+      ],
+      "startMs": 3604,
+      "endMs": 4476,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "hiếm có để vừa học hỏi,",
+      "lines": [
+        "hiếm có để vừa học hỏi,"
+      ],
+      "startMs": 4476,
+      "endMs": 5522,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "vừa đóng góp vào",
+      "lines": [
+        "vừa đóng góp vào"
+      ],
+      "startMs": 5522,
+      "endMs": 6278,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 7,
+      "text": "hành trình phát triển",
+      "lines": [
+        "hành trình phát triển"
+      ],
+      "startMs": 6278,
+      "endMs": 7324,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "của trí tuệ nhân tạo.",
+      "lines": [
+        "của trí tuệ nhân tạo."
+      ],
+      "startMs": 7324,
+      "endMs": 8313,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

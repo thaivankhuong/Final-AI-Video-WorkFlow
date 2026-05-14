@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cụ thể, từ tuần sau,",
+      "lines": [
+        "Cụ thể, từ tuần sau,"
+      ],
+      "startMs": 0,
+      "endMs": 1464,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "phiên tòa xét xử",
+      "lines": [
+        "phiên tòa xét xử"
+      ],
+      "startMs": 1464,
+      "endMs": 2654,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 3,
+      "text": "vụ kiện giữa hai",
+      "lines": [
+        "vụ kiện giữa hai"
+      ],
+      "startMs": 2654,
+      "endMs": 3844,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tỷ phú công nghệ này.",
+      "lines": [
+        "tỷ phú công nghệ này."
+      ],
+      "startMs": 3844,
+      "endMs": 5400,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

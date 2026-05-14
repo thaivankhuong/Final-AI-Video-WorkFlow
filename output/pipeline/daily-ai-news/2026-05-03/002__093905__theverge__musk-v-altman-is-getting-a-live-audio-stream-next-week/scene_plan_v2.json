@@ -1,0 +1,749 @@
+{
+  "version": 2,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Musk v. Altman is getting a live audio stream next week.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": "Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "beatType": "hook",
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại",
+      "spokenText": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+      "screenText": "Phía nó\ncuộc tranh?",
+      "altHeadlineOptions": [
+        "Phía nó\ncuộc tranh?",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ],
+      "emotionTarget": "curiosity",
+      "retentionGoal": "make viewer stop scrolling",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "beatType": "setup",
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này sẽ được phát sóng trực tiếp trên YouTube, cho phép công chúng nghe toàn bộ diễn biến từ phòng xử án",
+      "spokenText": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+      "screenText": "Từ tuần\nphiên tòa",
+      "altHeadlineOptions": [
+        "Từ tuần\nphiên tòa",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ],
+      "emotionTarget": "clarity",
+      "retentionGoal": "orient the viewer fast",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "beatType": "escalation",
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì tin này chắc chắn sẽ khiến bạn phấn khích",
+      "spokenText": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích.",
+      "screenText": "bạn dõi\ncuộc chiến?",
+      "altHeadlineOptions": [
+        "bạn dõi\ncuộc chiến?",
+        "Áp lực tăng",
+        "Câu hỏi\ndồn lên"
+      ],
+      "emotionTarget": "tension",
+      "retentionGoal": "increase stakes",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "beatType": "evidence",
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều theo giờ miền Đông nước Mỹ, tức khoảng nửa đêm đến 6 giờ sáng giờ Việt Nam Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm AI lớn được quản lý và vận hành trong tương lai",
+      "spokenText": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+      "screenText": "Phiên tòa\ndiễn khung",
+      "altHeadlineOptions": [
+        "Phiên tòa\ndiễn khung",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "emotionTarget": "credibility",
+      "retentionGoal": "support the claim",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "beatType": "contradiction",
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ",
+      "spokenText": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ.",
+      "screenText": "Cuộc tranh\nchấp xoay",
+      "altHeadlineOptions": [
+        "Cuộc tranh\nchấp xoay",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ],
+      "emotionTarget": "shock",
+      "retentionGoal": "surface contradiction",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "beatType": "evidence",
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa tin từ bên trong phòng xử án, đồng thời đào sâu vào các bằng chứng mới được công bố Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại",
+      "spokenText": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+      "screenText": "Ngoài việc\nnghe trực",
+      "altHeadlineOptions": [
+        "Ngoài việc\nnghe trực",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "emotionTarget": "credibility",
+      "retentionGoal": "support the claim",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "beatType": "twist",
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream sau khi kết thúc Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại",
+      "spokenText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+      "screenText": "Tuy nhiên\nkhán giả",
+      "altHeadlineOptions": [
+        "Tuy nhiên\nkhán giả",
+        "Cú xoay\nxuất hiện",
+        "Câu trả lời\nđổi chiều"
+      ],
+      "emotionTarget": "surprise",
+      "retentionGoal": "deliver the twist",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_008",
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "beatType": "implication",
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại",
+      "spokenText": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+      "screenText": "nên điều\nhành như?",
+      "altHeadlineOptions": [
+        "nên điều\nhành như?",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ],
+      "emotionTarget": "concern",
+      "retentionGoal": "explain why it matters",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "beatType": "payoff",
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại Từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này sẽ được phát sóng trực tiếp trên YouTube, cho phép công chúng nghe toàn bộ diễn biến từ phòng xử án",
+      "spokenText": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+      "screenText": "Phía nó\ncuộc tranh?",
+      "altHeadlineOptions": [
+        "Phía nó\ncuộc tranh?",
+        "Điểm chốt\nnằm đây",
+        "Đòn cuối\nở đây"
+      ],
+      "emotionTarget": "impact",
+      "retentionGoal": "land the biggest point",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "beatType": "ending",
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm AI lớn được quản lý và vận hành trong tương lai",
+      "spokenText": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+      "screenText": "Kết quả\nvụ kiện",
+      "altHeadlineOptions": [
+        "Kết quả\nvụ kiện",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ],
+      "emotionTarget": "reflection",
+      "retentionGoal": "leave a memorable takeaway",
+      "duration": {
+        "estimatedDurationMs": 5987,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+        "articleSource": "theverge"
+      }
+    }
+  ],
+  "narrationRewrite": {
+    "changedSceneCount": 10,
+    "errorDelta": -4,
+    "warningDelta": -23,
+    "scoreDelta": 88
+  }
+}

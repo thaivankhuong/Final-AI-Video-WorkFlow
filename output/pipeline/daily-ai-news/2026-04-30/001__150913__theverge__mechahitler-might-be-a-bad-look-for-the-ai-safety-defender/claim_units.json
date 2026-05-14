@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "articleTitle": "Mechahitler might be a bad look for the AI safety defender.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Luật sư Savitt, phía nguyên đơn, không tấn công trực tiếp mà thận trọng đặt những câu hỏi nhắm đến uy tín của chính Musk trong lĩnh vực an toàn AI",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 93,
+      "tags": [
+        "business",
+        "legal",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 154,
+      "tags": [
+        "consequence",
+        "contrast",
+        "question",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Savitt hỏi thẳng: Nếu Musk lo ngại rằng động cơ lợi nhuận làm suy yếu sự an toàn của AI, thì điều đó có áp dụng cho chính xAI của ông hay không?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 127,
+      "tags": [
+        "business",
+        "question",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI, nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 142,
+      "tags": [
+        "contrast",
+        "question",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Cuộc chiến pháp lý này không chỉ là chuyện kinh doanh, mà còn định hình lại cách công chúng nhìn nhận vai trò của Musk trong cuộc đua AI toàn cầu",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 89,
+      "tags": [
+        "business",
+        "consequence",
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Savitt hỏi Musk rằng liệu việc truyền cho hệ thống AI những giá trị tốt đẹp có quan trọng không",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 81,
+      "tags": [
+        "question",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Musk không hoàn toàn thừa nhận, nói rằng hệ thống không nhất thiết sẽ hấp thụ những giá trị đó",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 82,
+      "tags": [
+        "admission",
+        "answer",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Nhưng Savitt không dừng lại ở đó",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.93,
+      "score": 48,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "thì điều đó có áp dụng cho chính xAI của ông hay không?",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 69,
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "tags": [
+        "contrast",
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Câu trả lời của Musk khá bất ngờ, ông thừa nhận đó là vấn đề chung, không chỉ riêng ai",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 72,
+      "tags": [
+        "admission",
+        "answer"
+      ]
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "mà còn định hình lại cách công chúng nhìn nhận vai trò của Musk trong cuộc đua AI toàn cầu",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 61,
+      "tags": [
+        "consequence"
+      ]
+    }
+  ]
+}

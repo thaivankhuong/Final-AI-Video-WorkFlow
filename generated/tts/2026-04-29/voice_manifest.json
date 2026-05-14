@@ -1,0 +1,32 @@
+{
+  "date": "2026-04-29",
+  "voice": "Vietnamese_kindhearted_girl",
+  "generatedAt": "2026-04-29T11:43:05.053782+00:00",
+  "segments": [
+    {
+      "id": "001",
+      "path": "generated/tts/2026-04-29/segment_001.mp3",
+      "status": "generated"
+    },
+    {
+      "id": "002",
+      "path": "generated/tts/2026-04-29/segment_002.mp3",
+      "status": "generated"
+    },
+    {
+      "id": "003",
+      "path": "generated/tts/2026-04-29/segment_003.mp3",
+      "status": "generated"
+    },
+    {
+      "id": "004",
+      "path": "generated/tts/2026-04-29/segment_004.mp3",
+      "status": "generated"
+    },
+    {
+      "id": "005",
+      "path": "generated/tts/2026-04-29/segment_005.mp3",
+      "status": "generated"
+    }
+  ]
+}

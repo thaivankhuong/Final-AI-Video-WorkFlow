@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneDurationMs": 4536,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Dữ liệu\nđộc hại?",
+        "bodyText": "Nếu dữ liệu huấn luyện dính nội dung phân biệt, xAI có chịu hậu quả không?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneDurationMs": 5508,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín an\ntoàn AI",
+        "bodyText": "Savitt không đánh thẳng vào pháp lý. Ông đánh vào uy tín an toàn AI của Musk.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneDurationMs": 6624,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI có\nngoại lệ?",
+        "bodyText": "Rồi câu hỏi được đẩy cao hơn: nếu lợi nhuận làm AI kém an toàn, vậy xAI có ngoại lệ không?",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneDurationMs": 8208,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Savitt khóa lập luận ở đây: Musk xây hình ảnh bảo vệ an toàn AI, nhưng chính xAI lại bị hỏi là có đi ngược lời đó không?",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneDurationMs": 6876,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Mâu thuẫn lộ ra rất rõ: hình ảnh người bảo vệ an toàn AI đang va thẳng vào cách xAI vận hành.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneDurationMs": 6192,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Luật Colorado\nvào cuộc",
+        "bodyText": "Đây không còn là ví dụ chung chung. Savitt nêu thẳng đạo luật chống phân biệt thuật toán ở Colorado.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneDurationMs": 4464,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Musk tự\nmở nút",
+        "bodyText": "Twist là Musk không gạt hẳn đi. Ông thừa nhận đây là vấn đề chung.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneDurationMs": 7200,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín Musk\nbị xét lại",
+        "bodyText": "Vì vậy câu chuyện này không còn là một vụ kiện đơn lẻ. Nó kéo cả uy tín và vai trò của Musk vào tâm điểm.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneDurationMs": 6948,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Điểm chốt là thế này: Musk xây thương hiệu an toàn AI, nhưng câu hỏi lớn nhất lại quay về chính xAI.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneDurationMs": 6120,
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín Musk\nbị xét lại",
+        "bodyText": "Sau cùng, thứ bị xét lại không chỉ là vụ kiện, mà là vai trò của Musk trong cuộc đua AI.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      }
+    }
+  ]
+}

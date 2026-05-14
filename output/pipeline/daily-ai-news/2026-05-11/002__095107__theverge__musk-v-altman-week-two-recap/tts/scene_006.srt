@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,142
+dù phán quyết cuối cùng thế nào, tuần thứ hai này đã để lại dấu chắc chắn trong hồ sơ pháp lý và trong cuộc thảo luận rộng hơn về tương lai của openai nói riêng và của ngành trí tuệ nhân tạo nói chung.

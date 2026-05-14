@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người. Một bước tiến đáng kể cho thấy AI đang dần trở thành một phần không thể thiếu trong công việc hằng ngày.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều này mở ra một",
+      "lines": [
+        "Điều này mở ra một"
+      ],
+      "startMs": 0,
+      "endMs": 856,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "tương lai mà AI không",
+      "lines": [
+        "tương lai mà AI không"
+      ],
+      "startMs": 856,
+      "endMs": 1896,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "còn đứng ngoài cuộc chơi nữa,",
+      "lines": [
+        "còn đứng ngoài cuộc chơi nữa,"
+      ],
+      "startMs": 1896,
+      "endMs": 3364,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mà thực sự nhập",
+      "lines": [
+        "mà thực sự nhập"
+      ],
+      "startMs": 3364,
+      "endMs": 4098,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 5,
+      "text": "vai vào không gian làm",
+      "lines": [
+        "vai vào không gian làm"
+      ],
+      "startMs": 4098,
+      "endMs": 5199,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "việc số của con người.",
+      "lines": [
+        "việc số của con người."
+      ],
+      "startMs": 5199,
+      "endMs": 6300,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Một bước tiến đáng kể",
+      "lines": [
+        "Một bước tiến đáng kể"
+      ],
+      "startMs": 6300,
+      "endMs": 7340,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "cho thấy AI đang dần trở",
+      "lines": [
+        "cho thấy AI đang dần trở"
+      ],
+      "startMs": 7340,
+      "endMs": 8502,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "thành một phần không thể thiếu",
+      "lines": [
+        "thành một phần không thể thiếu"
+      ],
+      "startMs": 8502,
+      "endMs": 10031,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 10,
+      "text": "trong công việc hằng ngày.",
+      "lines": [
+        "trong công việc hằng ngày."
+      ],
+      "startMs": 10031,
+      "endMs": 11378,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

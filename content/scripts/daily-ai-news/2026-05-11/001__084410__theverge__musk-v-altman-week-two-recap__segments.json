@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-11",
+  "article_title": "Musk v. Altman week two recap.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+  "source": "theverge",
+  "script_word_count": 334,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Tuần thứ hai của vụ kiện Elon Musk chống lại OpenAI và Sam Altman đã diễn ra như thế nào? Cùng nhìn lại những diễn biến đáng chú ý nhất. Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên.",
+      "start_word": 0,
+      "word_count": 50,
+      "estimated_duration_sec": 20.0
+    },
+    {
+      "index": 2,
+      "text": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại. Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman một lần nữa khẳng định rằng mọi quyết định đều nằm trong khuôn khổ pháp luật.",
+      "start_word": 50,
+      "word_count": 61,
+      "estimated_duration_sec": 24.4
+    },
+    {
+      "index": 3,
+      "text": "Diễn biến đáng chú ý nhất trong tuần này có lẽ là việc các bên đưa ra thêm bằng chứng và lập luận mới. Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại.",
+      "start_word": 111,
+      "word_count": 52,
+      "estimated_duration_sec": 20.8
+    },
+    {
+      "index": 4,
+      "text": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động, nhưng nhấn mạnh điều đó là cần thiết để duy trì sự cạnh tranh trong cuộc đua AI toàn cầu. Cuộc chiến pháp lý này không chỉ đơn thuần là tranh chấp giữa hai cá nhân.",
+      "start_word": 163,
+      "word_count": 49,
+      "estimated_duration_sec": 19.6
+    },
+    {
+      "index": 5,
+      "text": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất? Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới.",
+      "start_word": 212,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 6,
+      "text": "Hiện tại, vụ kiện vẫn đang tiếp tục và chưa có phán quyết cuối cùng. Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa.",
+      "start_word": 292,
+      "word_count": 42,
+      "estimated_duration_sec": 16.8
+    }
+  ]
+}

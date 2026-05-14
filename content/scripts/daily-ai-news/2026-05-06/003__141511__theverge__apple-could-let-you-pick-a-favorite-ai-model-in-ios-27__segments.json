@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-06",
+  "article_title": "Apple could let you pick a favorite AI model in iOS 27",
+  "article_url": "https://www.theverge.com/tech/924515/apple-intelligence-third-party-chatbot-extensions-ios-27",
+  "source": "theverge",
+  "script_word_count": 328,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề Apple could let you pick a favorite AI model in iOS 27.",
+      "start_word": 0,
+      "word_count": 35,
+      "estimated_duration_sec": 14.0
+    },
+    {
+      "index": 2,
+      "text": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+      "start_word": 35,
+      "word_count": 58,
+      "estimated_duration_sec": 23.2
+    },
+    {
+      "index": 3,
+      "text": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: ChatGPT won’t be the only third-party AI in iOS 27. Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng.",
+      "start_word": 93,
+      "word_count": 65,
+      "estimated_duration_sec": 26.0
+    },
+    {
+      "index": 4,
+      "text": "Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung. Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý.",
+      "start_word": 158,
+      "word_count": 53,
+      "estimated_duration_sec": 21.2
+    },
+    {
+      "index": 5,
+      "text": "Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống. Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới.",
+      "start_word": 211,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 6,
+      "text": "Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+      "start_word": 291,
+      "word_count": 37,
+      "estimated_duration_sec": 14.8
+    }
+  ]
+}

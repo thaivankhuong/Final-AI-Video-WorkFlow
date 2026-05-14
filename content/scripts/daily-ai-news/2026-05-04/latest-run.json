@@ -1,0 +1,16 @@
+{
+  "runStem": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too",
+  "selectedAt": "2026-05-04T18:05:47.639105+07:00",
+  "article": {
+    "title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+    "source": "theverge",
+    "score": 7.6
+  },
+  "files": {
+    "rawNews": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__raw-news.json",
+    "selectedArticle": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__selected-article.json",
+    "script": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__script.md",
+    "segments": "001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too__segments.json"
+  }
+}

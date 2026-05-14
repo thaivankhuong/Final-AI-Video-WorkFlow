@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất. xAI giờ đã là một phần không thể tách rời của SpaceX.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Dù cái tên SpaceXAI",
+      "lines": [
+        "Dù cái tên SpaceXAI"
+      ],
+      "startMs": 0,
+      "endMs": 1131,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "nghe có vẻ hơi lạ,",
+      "lines": [
+        "nghe có vẻ hơi lạ,"
+      ],
+      "startMs": 1131,
+      "endMs": 2120,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhưng nó thực sự",
+      "lines": [
+        "nhưng nó thực sự"
+      ],
+      "startMs": 2120,
+      "endMs": 3039,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "phản ánh đúng bản chất.",
+      "lines": [
+        "phản ánh đúng bản chất."
+      ],
+      "startMs": 3039,
+      "endMs": 4382,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "xAI giờ đã là một phần",
+      "lines": [
+        "xAI giờ đã là một phần"
+      ],
+      "startMs": 4382,
+      "endMs": 5583,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "không thể tách rời của SpaceX.",
+      "lines": [
+        "không thể tách rời của SpaceX."
+      ],
+      "startMs": 5583,
+      "endMs": 7349,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

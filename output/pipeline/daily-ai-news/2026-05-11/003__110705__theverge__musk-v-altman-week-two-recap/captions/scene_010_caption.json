@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đó là những gì đã xảy ra trong tuần hai của vụ kiện Musk kiện OpenAI. Cảm ơn bạn đã theo dõi, hẹn gặp lại trong bản tin tiếp theo.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đó là những gì đã",
+      "lines": [
+        "Đó là những gì đã"
+      ],
+      "startMs": 0,
+      "endMs": 832,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "xảy ra trong tuần hai",
+      "lines": [
+        "xảy ra trong tuần hai"
+      ],
+      "startMs": 832,
+      "endMs": 1921,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "của vụ kiện Musk kiện OpenAI.",
+      "lines": [
+        "của vụ kiện Musk kiện OpenAI."
+      ],
+      "startMs": 1921,
+      "endMs": 3458,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Cảm ơn bạn đã",
+      "lines": [
+        "Cảm ơn bạn đã"
+      ],
+      "startMs": 3458,
+      "endMs": 4098,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 5,
+      "text": "theo dõi, hẹn gặp lại",
+      "lines": [
+        "theo dõi, hẹn gặp lại"
+      ],
+      "startMs": 4098,
+      "endMs": 5187,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trong bản tin tiếp theo.",
+      "lines": [
+        "trong bản tin tiếp theo."
+      ],
+      "startMs": 5187,
+      "endMs": 6467,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

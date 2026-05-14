@@ -1,0 +1,88 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Các doanh nghiệp hiệu quả không cố thay thế con người bằng AI, mà tổ chức lại cách hai bên kết hợp với nhau để tạo ra giá trị gấp bội.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Các doanh nghiệp hiệu",
+      "lines": [
+        "Các doanh nghiệp hiệu"
+      ],
+      "startMs": 0,
+      "endMs": 1089,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "quả không cố thay",
+      "lines": [
+        "quả không cố thay"
+      ],
+      "startMs": 1089,
+      "endMs": 1936,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "thế con người bằng AI,",
+      "lines": [
+        "thế con người bằng AI,"
+      ],
+      "startMs": 1936,
+      "endMs": 3025,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mà tổ chức lại cách",
+      "lines": [
+        "mà tổ chức lại cách"
+      ],
+      "startMs": 3025,
+      "endMs": 3933,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "hai bên kết hợp với nhau",
+      "lines": [
+        "hai bên kết hợp với nhau"
+      ],
+      "startMs": 3933,
+      "endMs": 5083,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "để tạo ra giá trị gấp bội.",
+      "lines": [
+        "để tạo ra giá",
+        "trị gấp bội."
+      ],
+      "startMs": 5083,
+      "endMs": 6293,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

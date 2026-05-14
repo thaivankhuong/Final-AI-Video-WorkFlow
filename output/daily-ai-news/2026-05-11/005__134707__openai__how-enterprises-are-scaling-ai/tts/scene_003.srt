@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:08,143
+Nhiều doanh nghiệp chỉ dừng ở thử nghiệm nhỏ lẻ, nhưng một số khác đã vượt qua giai đoạn đó và xây dựng được hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian.

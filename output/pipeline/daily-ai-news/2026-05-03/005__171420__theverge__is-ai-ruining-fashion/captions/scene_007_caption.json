@@ -1,0 +1,51 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Quan trọng hơn, Nhưng",
+      "lines": [
+        "Quan trọng hơn, Nhưng"
+      ],
+      "startMs": 0,
+      "endMs": 1585,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "khi máy móc quyết định",
+      "lines": [
+        "khi máy móc quyết định"
+      ],
+      "startMs": 1585,
+      "endMs": 3170,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "điều gì là \"đúng\" để mặc.",
+      "lines": [
+        "điều gì là \"đúng\" để mặc."
+      ],
+      "startMs": 3170,
+      "endMs": 4932,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

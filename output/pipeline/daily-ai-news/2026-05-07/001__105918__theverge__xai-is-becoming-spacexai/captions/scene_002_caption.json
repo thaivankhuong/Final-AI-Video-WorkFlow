@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Sự thay đổi này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic. Đây là lần đầu tiên cái tên SpaceXAI xuất hiện chính thức trước công chúng.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Sự thay đổi này được",
+      "lines": [
+        "Sự thay đổi này được"
+      ],
+      "startMs": 0,
+      "endMs": 959,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "công bố vào giữa tuần,",
+      "lines": [
+        "công bố vào giữa tuần,"
+      ],
+      "startMs": 959,
+      "endMs": 2037,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "ngay trong thông báo",
+      "lines": [
+        "ngay trong thông báo"
+      ],
+      "startMs": 2037,
+      "endMs": 3055,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "về thỏa thuận hợp",
+      "lines": [
+        "về thỏa thuận hợp"
+      ],
+      "startMs": 3055,
+      "endMs": 3894,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "tác tính toán với Anthropic.",
+      "lines": [
+        "tác tính toán với Anthropic."
+      ],
+      "startMs": 3894,
+      "endMs": 5332,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Đây là lần đầu tiên",
+      "lines": [
+        "Đây là lần đầu tiên"
+      ],
+      "startMs": 5332,
+      "endMs": 6231,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 7,
+      "text": "cái tên SpaceXAI xuất hiện",
+      "lines": [
+        "cái tên SpaceXAI xuất hiện"
+      ],
+      "startMs": 6231,
+      "endMs": 7549,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 8,
+      "text": "chính thức trước công chúng.",
+      "lines": [
+        "chính thức trước công chúng."
+      ],
+      "startMs": 7549,
+      "endMs": 8986,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

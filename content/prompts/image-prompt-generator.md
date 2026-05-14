@@ -1,0 +1,1 @@
+Generate one visual prompt per narration segment. Emphasize AI, technology, news, and clean editorial visuals.

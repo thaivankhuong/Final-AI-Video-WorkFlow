@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Mechahitler might be a bad look for the AI safety defender.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": "nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ?",
+      "screenText": "rồi Savitt\ncâu tiếp?",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "rồi Savitt\ncâu tiếp?",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Luật sư Savitt, phía nguyên đơn, không tấn công trực tiếp mà thận trọng đặt những câu hỏi nhắm đến uy tín của chính Musk trong lĩnh vực an toàn AI",
+      "spokenText": "Bối cảnh của câu chuyện nằm ở đây: Luật sư Savitt, phía nguyên đơn, không tấn công trực tiếp mà thận trọng đặt những.",
+      "screenText": "Luật sư\nSavitt phía",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Luật sư\nSavitt phía",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI, nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+      "spokenText": "Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI?",
+      "screenText": "Câu Musk\nxây dựng?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Câu Musk\nxây dựng?",
+        "Áp lực tăng",
+        "Câu hỏi\ndồn lên"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Savitt hỏi thẳng: Nếu Musk lo ngại rằng động cơ lợi nhuận làm suy yếu sự an toàn của AI, thì điều đó có áp dụng cho chính xAI của ông hay không? Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Chi tiết cụ thể được đưa ra là Savitt hỏi thẳng: Nếu Musk lo ngại rằng động cơ lợi nhuận làm suy yếu sự.",
+      "screenText": "Savitt thẳng\nMusk lo?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Savitt thẳng\nMusk lo?",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+      "spokenText": "Mâu thuẫn lộ ra ở đúng chỗ này: Nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều.",
+      "screenText": "động thái\nthực tế?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_010"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "động thái\nthực tế?",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Musk không hoàn toàn thừa nhận, nói rằng hệ thống không nhất thiết sẽ hấp thụ những giá trị đó Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Chi tiết cụ thể được đưa ra là Musk không hoàn toàn thừa nhận, nói rằng hệ thống không nhất thiết sẽ hấp thụ.",
+      "screenText": "Musk hoàn\ntoàn thừa",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Musk hoàn\ntoàn thừa",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Câu trả lời của Musk khá bất ngờ, ông thừa nhận đó là vấn đề chung, không chỉ riêng ai Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Cú xoay của đoạn này là câu trả lời bắt đầu đổi chiều: Câu trả lời của Musk khá bất ngờ, ông thừa nhận đó là vấn đề chung.",
+      "screenText": "Câu trả\nlời Musk",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_011",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Câu trả\nlời Musk",
+        "Cú xoay\nxuất hiện",
+        "Câu trả lời\nđổi chiều"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Cuộc chiến pháp lý này không chỉ là chuyện kinh doanh, mà còn định hình lại cách công chúng nhìn nhận vai trò của Musk trong cuộc đua AI toàn cầu",
+      "spokenText": "Hệ quả đáng chú ý nhất là Cuộc chiến pháp lý này không chỉ là chuyện kinh doanh, mà còn định hình lại.",
+      "screenText": "Cuộc chiến\npháp lý",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Cuộc chiến\npháp lý",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI, nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố? Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Điểm chốt cuối cùng là Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI.",
+      "screenText": "Câu Musk\nxây dựng?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Câu Musk\nxây dựng?",
+        "Điểm chốt\nnằm đây",
+        "Đòn cuối\nở đây"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không?",
+      "spokenText": "Hệ quả đáng chú ý nhất là Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ.",
+      "screenText": "rồi Savitt\ncâu tiếp?",
+      "duration": {
+        "estimatedDurationMs": 5671,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "rồi Savitt\ncâu tiếp?",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-04-30T23:55:06.032221+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": null,
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 10109 (char 10108)"
+  }
+}

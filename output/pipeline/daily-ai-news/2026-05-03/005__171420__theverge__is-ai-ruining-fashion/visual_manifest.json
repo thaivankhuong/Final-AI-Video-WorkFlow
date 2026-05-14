@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneDurationMs": 7092,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Bạn bao\ngiờ nhận?",
+        "bodyText": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneDurationMs": 5652,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "lý do\nthuyết phục",
+        "bodyText": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneDurationMs": 2664,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "tất cả\nđều dựa?",
+        "bodyText": "Nhưng cùng một thuật toán, thì kết quả.",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneDurationMs": 7740,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Rất ít\nthương hiệu",
+        "bodyText": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneDurationMs": 7200,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "máy móc\nquyết định",
+        "bodyText": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneDurationMs": 7884,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Thay đội\nngũ nhà",
+        "bodyText": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneDurationMs": 4932,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "máy móc\nquyết định",
+        "bodyText": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneDurationMs": 6480,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Nó len\nlỏi vào",
+        "bodyText": "Vì vậy, Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneDurationMs": 9360,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "chính mâu\nthuẫn lớn",
+        "bodyText": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneDurationMs": 8496,
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "chính mâu\nthuẫn lớn",
+        "bodyText": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhiều doanh nghiệp chỉ dừng ở thử nghiệm nhỏ lẻ, nhưng một số khác đã vượt qua giai đoạn đó và xây dựng được hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhiều doanh nghiệp chỉ dừng",
+      "lines": [
+        "Nhiều doanh nghiệp chỉ dừng"
+      ],
+      "startMs": 0,
+      "endMs": 1374,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "ở thử nghiệm nhỏ lẻ,",
+      "lines": [
+        "ở thử nghiệm nhỏ lẻ,"
+      ],
+      "startMs": 1374,
+      "endMs": 2330,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhưng một số khác đã",
+      "lines": [
+        "nhưng một số khác đã"
+      ],
+      "startMs": 2330,
+      "endMs": 3286,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "vượt qua giai đoạn đó",
+      "lines": [
+        "vượt qua giai đoạn đó"
+      ],
+      "startMs": 3286,
+      "endMs": 4301,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và xây dựng được hệ",
+      "lines": [
+        "và xây dựng được hệ"
+      ],
+      "startMs": 4301,
+      "endMs": 5197,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "thống AI quy mô lớn,",
+      "lines": [
+        "thống AI quy mô lớn,"
+      ],
+      "startMs": 5197,
+      "endMs": 6153,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tạo ra giá trị ngày",
+      "lines": [
+        "tạo ra giá trị ngày"
+      ],
+      "startMs": 6153,
+      "endMs": 7049,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "càng lớn theo thời gian.",
+      "lines": [
+        "càng lớn theo thời gian."
+      ],
+      "startMs": 7049,
+      "endMs": 8243,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới. Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Từ góc độ thị trường,",
+      "lines": [
+        "Từ góc độ thị trường,"
+      ],
+      "startMs": 0,
+      "endMs": 1021,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "những phát hiện như vậy",
+      "lines": [
+        "những phát hiện như vậy"
+      ],
+      "startMs": 1021,
+      "endMs": 2162,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "cũng có thể ảnh hưởng",
+      "lines": [
+        "cũng có thể ảnh hưởng"
+      ],
+      "startMs": 2162,
+      "endMs": 3183,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đến cách các hãng như OpenAI,",
+      "lines": [
+        "đến cách các hãng như OpenAI,"
+      ],
+      "startMs": 3183,
+      "endMs": 4624,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Anthropic, Google hay nhiều công",
+      "lines": [
+        "Anthropic, Google hay nhiều công"
+      ],
+      "startMs": 4624,
+      "endMs": 6305,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 6,
+      "text": "ty khác tinh chỉnh chiến",
+      "lines": [
+        "ty khác tinh chỉnh chiến"
+      ],
+      "startMs": 6305,
+      "endMs": 7506,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 7,
+      "text": "lược sản phẩm của mình",
+      "lines": [
+        "lược sản phẩm của mình"
+      ],
+      "startMs": 7506,
+      "endMs": 8587,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trong thời gian tới.",
+      "lines": [
+        "trong thời gian tới."
+      ],
+      "startMs": 8587,
+      "endMs": 9608,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Tóm lại, đây là một",
+      "lines": [
+        "Tóm lại, đây là một"
+      ],
+      "startMs": 9608,
+      "endMs": 10509,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 10,
+      "text": "tin đáng theo dõi",
+      "lines": [
+        "tin đáng theo dõi"
+      ],
+      "startMs": 10509,
+      "endMs": 11350,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 11,
+      "text": "nếu bạn muốn hiểu nhanh",
+      "lines": [
+        "nếu bạn muốn hiểu nhanh"
+      ],
+      "startMs": 11350,
+      "endMs": 12491,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 12,
+      "text": "xu hướng AI mới nhất",
+      "lines": [
+        "xu hướng AI mới nhất"
+      ],
+      "startMs": 12491,
+      "endMs": 13452,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 13,
+      "text": "và lý do vì sao độ",
+      "lines": [
+        "và lý do vì sao độ"
+      ],
+      "startMs": 13452,
+      "endMs": 14233,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 14,
+      "text": "tin cậy đang trở thành một",
+      "lines": [
+        "tin cậy đang trở thành một"
+      ],
+      "startMs": 14233,
+      "endMs": 15494,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 15,
+      "text": "tiêu chí ngày càng quan trọng.",
+      "lines": [
+        "tiêu chí ngày càng quan trọng."
+      ],
+      "startMs": 15494,
+      "endMs": 16992,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

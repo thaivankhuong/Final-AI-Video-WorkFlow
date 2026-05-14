@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:04,695
+Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ.
+
+2
+00:00:04,860 --> 00:00:14,431
+OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó.

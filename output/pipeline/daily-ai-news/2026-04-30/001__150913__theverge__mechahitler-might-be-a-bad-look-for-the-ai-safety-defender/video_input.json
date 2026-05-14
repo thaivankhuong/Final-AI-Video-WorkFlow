@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-30T15:10:40.702526+07:00",
+  "run": {
+    "date": "2026-04-30",
+    "runStem": "001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "selectedAt": "2026-04-30T15:10:34.914094+07:00",
+    "latestRunPointer": "content/scripts/daily-ai-news/2026-04-30/latest-run.json"
+  },
+  "article": {
+    "title": "Mechahitler might be a bad look for the AI safety defender.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "source": "theverge",
+    "publishedAt": "2026-04-29T20:39:23+00:00",
+    "score": 9.3,
+    "summary": "Savitt hasn’t significantly raised the issue yet, but he’s started hinting at the idea that Musk’s safety-last approach at xAI might undercut his credibility. He asks Musk if it’s important to instill good values in AI systems, and after Musk agrees, asks if racist or sexist training materials could have a negative impact. Musk says systems wouldn’t necessarily absorb those values, and Savitt follows up to mention AI discrimination — and more specifically, an anti-algorithmic discrimination law "
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 305,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Trong phiên tòa đang diễn ra giữa Elon Musk và Sam Altman liên quan đến tương lai của OpenAI, một chi tiết đáng chú ý đang dần lộ diện. Luật sư Savitt, phía nguyên đơn, không tấn công trực tiếp mà thận trọng đặt những câu hỏi nhắm đến uy tín của chính Musk trong lĩnh vực an toàn AI. Savitt hỏi Musk rằng liệu việc truyền cho hệ thống AI những giá trị tốt đẹp có quan trọng không.",
+        "startWord": 0,
+        "wordCount": 80,
+        "estimatedDurationSec": 32.0
+      },
+      {
+        "index": 2,
+        "text": "Musk đồng ý ngay. Nhưng rồi Savitt đặt câu hỏi tiếp theo, cắt ngang sự tự tin ấy: Nếu dữ liệu huấn luyện chứa nội dung phân biệt chủng tộc hay giới tính, điều đó có thể gây tác động tiêu cực hay không? Musk không hoàn toàn thừa nhận, nói rằng hệ thống không nhất thiết sẽ hấp thụ những giá trị đó. Nhưng Savitt không dừng lại ở đó.",
+        "startWord": 80,
+        "wordCount": 71,
+        "estimatedDurationSec": 28.4
+      },
+      {
+        "index": 3,
+        "text": "Ông chỉ ra rằng có một đạo luật chống phân biệt đối xử qua thuật toán tại Colorado mà Musk và xAI đã liên tục phản đối. Và đây mới là điểm nhấn thực sự. Savitt hỏi thẳng: Nếu Musk lo ngại rằng động cơ lợi nhuận làm suy yếu sự an toàn của AI, thì điều đó có áp dụng cho chính xAI của ông hay không?",
+        "startWord": 151,
+        "wordCount": 68,
+        "estimatedDurationSec": 27.2
+      },
+      {
+        "index": 4,
+        "text": "Câu trả lời của Musk khá bất ngờ, ông thừa nhận đó là vấn đề chung, không chỉ riêng ai. Câu hỏi đặt ra là: Musk xây dựng hình ảnh người bảo vệ an toàn AI, nhưng liệu những động thái thực tế của xAI có đang đi ngược lại chính điều ông tuyên bố?",
+        "startWord": 219,
+        "wordCount": 55,
+        "estimatedDurationSec": 22.0
+      },
+      {
+        "index": 5,
+        "text": "Cuộc chiến pháp lý này không chỉ là chuyện kinh doanh, mà còn định hình lại cách công chúng nhìn nhận vai trò của Musk trong cuộc đua AI toàn cầu.",
+        "startWord": 274,
+        "wordCount": 31,
+        "estimatedDurationSec": 12.4
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content/scripts/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender__selected-article.json",
+    "segments": "content/scripts/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender__segments.json",
+    "scriptMd": "content/scripts/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender__script.md",
+    "rawNews": "content/scripts/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender__raw-news.json"
+  }
+}

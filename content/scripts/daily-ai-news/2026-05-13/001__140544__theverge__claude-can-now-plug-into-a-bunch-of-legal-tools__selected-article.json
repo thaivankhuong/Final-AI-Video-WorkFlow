@@ -1,0 +1,33 @@
+{
+  "title": "Claude can now plug into a bunch of legal tools.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/929059/claude-can-now-plug-into-a-bunch-of-legal-tools",
+  "source": "theverge",
+  "publishedAt": "2026-05-12T20:29:22+00:00",
+  "summary": "As the AI adoption in the legal field ramps up, Anthropic has announced that its AI chatbot can now connect to many of the apps used by lawyers, including DocuSign, Box, Thomson Reuters, Harvey, and more. “Claude reviews contracts, surfaces case law, and drafts across the tools your team already uses,” according to Anthropic",
+  "content": "As the AI adoption in the legal field ramps up, Anthropic has announced that its AI chatbot can now connect to many of the apps used by lawyers, including DocuSign, Box, Thomson Reuters, Harvey, and more. “Claude reviews contracts, surfaces case law, and drafts across the tools your team already uses,” according to Anthropic",
+  "raw": {
+    "title": "Claude can now plug into a bunch of legal tools.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/929059/claude-can-now-plug-into-a-bunch-of-legal-tools",
+    "published": "2026-05-12T20:29:22+00:00",
+    "summary": "As the AI adoption in the legal field ramps up, Anthropic has announced that its AI chatbot can now connect to many of the apps used by lawyers, including DocuSign, Box, Thomson Reuters, Harvey, and more. “Claude reviews contracts, surfaces case law, and drafts across the tools your team already uses,” according to Anthropic. [Media: https://youtu.be/7-1tNo8HAwk?si=qr-ZXPm7CVt7qhyu]",
+    "content": [
+      {
+        "value": "As the AI adoption in the legal field ramps up, Anthropic has announced that its AI chatbot can now connect to many of the apps used by lawyers, including DocuSign, Box, Thomson Reuters, Harvey, and more. “Claude reviews contracts, surfaces case law, and drafts across the tools your team already uses,” according to Anthropic .\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 9.5,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 1.0,
+    "ai_relevance": 1.5,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.077,
+    "same_story": false,
+    "matched_title": "OpenAI Campus Network: Student club interest form"
+  }
+}

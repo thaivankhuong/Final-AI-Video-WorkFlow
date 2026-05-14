@@ -1,0 +1,88 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% tưởng chừng ổn định ấy có thể tạo ra hàng trăm sai sót nghiêm trọng.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng khi mở rộng lên hàng nghìn,",
+      "lines": [
+        "Nhưng khi mở rộng",
+        "lên hàng nghìn,"
+      ],
+      "startMs": 0,
+      "endMs": 1762,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 33
+    },
+    {
+      "phraseIndex": 2,
+      "text": "hàng triệu tác vụ mỗi ngày,",
+      "lines": [
+        "hàng triệu tác vụ mỗi ngày,"
+      ],
+      "startMs": 1762,
+      "endMs": 3198,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "độ chính xác 90%",
+      "lines": [
+        "độ chính xác 90%"
+      ],
+      "startMs": 3198,
+      "endMs": 4046,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tưởng chừng ổn định ấy",
+      "lines": [
+        "tưởng chừng ổn định ấy"
+      ],
+      "startMs": 4046,
+      "endMs": 5221,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "có thể tạo ra hàng",
+      "lines": [
+        "có thể tạo ra hàng"
+      ],
+      "startMs": 5221,
+      "endMs": 6135,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trăm sai sót nghiêm trọng.",
+      "lines": [
+        "trăm sai sót nghiêm trọng."
+      ],
+      "startMs": 6135,
+      "endMs": 7570,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

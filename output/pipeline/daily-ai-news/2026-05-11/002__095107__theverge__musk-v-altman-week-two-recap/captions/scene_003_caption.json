@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "phía openai dĩ nhiên",
+      "lines": [
+        "phía openai dĩ nhiên"
+      ],
+      "startMs": 0,
+      "endMs": 1036,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "không chịu khuất phục,",
+      "lines": [
+        "không chịu khuất phục,"
+      ],
+      "startMs": 1036,
+      "endMs": 2194,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "với sam altman trực tiếp",
+      "lines": [
+        "với sam altman trực tiếp"
+      ],
+      "startMs": 2194,
+      "endMs": 3413,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "có mặt tại một số",
+      "lines": [
+        "có mặt tại một số"
+      ],
+      "startMs": 3413,
+      "endMs": 4205,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "phiên điều trần để bảo",
+      "lines": [
+        "phiên điều trần để bảo"
+      ],
+      "startMs": 4205,
+      "endMs": 5302,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "vệ quan điểm rằng tổ",
+      "lines": [
+        "vệ quan điểm rằng tổ"
+      ],
+      "startMs": 5302,
+      "endMs": 6277,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "chức này vẫn đang hành động",
+      "lines": [
+        "chức này vẫn đang hành động"
+      ],
+      "startMs": 6277,
+      "endMs": 7618,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 8,
+      "text": "vì lợi ích nhân loại,",
+      "lines": [
+        "vì lợi ích nhân loại,"
+      ],
+      "startMs": 7618,
+      "endMs": 8654,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 9,
+      "text": "dù cấu trúc tài",
+      "lines": [
+        "dù cấu trúc tài"
+      ],
+      "startMs": 8654,
+      "endMs": 9385,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 10,
+      "text": "chính đã thay đổi lớn.",
+      "lines": [
+        "chính đã thay đổi lớn."
+      ],
+      "startMs": 9385,
+      "endMs": 10484,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

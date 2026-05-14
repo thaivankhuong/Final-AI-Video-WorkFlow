@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "Cựu đồng sáng lập Ilya Sutskever đã gửi bản ghi nhớ 52 trang đến hội đồng quản trị OpenAI, cáo buộc Sam Altman nói dối và phá hoại nội bộ.",
+      "spokenText": "Có một bản ghi nhớ 52 trang được gửi thẳng đến hội đồng quản trị OpenAI. Tác giả? Cựu đồng sáng lập Ilya Sutskever. Nội dung? Những cáo buộc rất nặng về Sam Altman.",
+      "screenText": "Bản ghi nhớ\n52 trang",
+      "altHeadlineOptions": [
+        "Bản ghi nhớ\n52 trang",
+        "Ilya Sutskever\nlên tiếng",
+        "Cáo buộc nặng\ntừ đồng sáng lập"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Altman từng tuyên bố bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần qua hội đồng an toàn trước khi triển khai.",
+      "spokenText": "Altman từng nói rằng bộ phận pháp lý đã kết luận một mô hình AI mới không nhất thiết phải qua hội đồng an toàn trước khi ra mắt.",
+      "screenText": "Altman tuyên bố\nđiều gì",
+      "altHeadlineOptions": [
+        "Altman tuyên bố\nđiều gì",
+        "Lời của\nAltman",
+        "Bối cảnh\ncần biết"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "Murati đặt câu hỏi trực tiếp về tính trung thực của Altman khi đưa ra thông tin đó, tạo áp lực lên câu chuyện.",
+      "spokenText": "Vậy Murati đặt câu hỏi: liệu Altman có nói thật không? Câu hỏi tưởng đơn giản nhưng lại trở thành tâm điểm của mọi sự chú ý.",
+      "screenText": "Murati đặt\ncâu hỏi",
+      "altHeadlineOptions": [
+        "Murati đặt\ncâu hỏi",
+        "Sự thật\nlà gì",
+        "Áp lực\ntăng cao"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Bức tranh toàn cảnh cho thấy sự thiếu minh bạch trong lãnh đạo là vấn đề cấu trúc tại OpenAI, kèm chi tiết từ bản ghi nhớ của Ilya.",
+      "spokenText": "Đây không chỉ là một sai sót đơn lẻ. Đây là bức tranh rộng hơn về sự thiếu minh bạch trong lãnh đạo. Và Ilya Sutskever đã ghi lại điều đó rất chi tiết trong bản ghi nhớ 52 trang.",
+      "screenText": "Bức tranh\ntoàn cảnh",
+      "altHeadlineOptions": [
+        "Bức tranh\ntoàn cảnh",
+        "Vấn đề\nlớn hơn",
+        "Thiếu minh\nbạch"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Murati mô tả công việc của mình là vô cùng khó khăn trong tổ chức phức tạp này, kỳ vọng Altman lãnh đạo rõ ràng hơn.",
+      "spokenText": "Murati không giấu: công việc của cô rất khó khăn trong một tổ chức phức tạp. Cô kỳ vọng Altman dẫn dắt rõ ràng hơn, chứ không phải khiến mọi thứ thêm rối.",
+      "screenText": "Công việc\nkhó khăn",
+      "altHeadlineOptions": [
+        "Công việc\nkhó khăn",
+        "Murati lên\ntiếng",
+        "Kỳ vọng\nAltman"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Murati thẳng thắn thừa nhận hành vi của Altman đã khiến cô làm việc khó khăn hơn, đồng thời nhắc lại chi tiết từ bản ghi nhớ của Ilya.",
+      "spokenText": "Chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn. Murati nói thẳng điều này. Còn Ilya trong bản ghi nhớ 52 trang đã mô tả một mô hình hành vi nhất quán về việc nói dối và phá hoại nội bộ.",
+      "screenText": "Hành vi\nAltman",
+      "altHeadlineOptions": [
+        "Hành vi\nAltman",
+        "Lời thú\nnhận",
+        "Thêm chi\ntiết"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Murati xác nhận những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với lời của Sam Altman, tạo ra bước ngoặt quan trọng.",
+      "spokenText": "Và rồi Murati xác nhận một điều quan trọng: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Altman nói. Đây mới là phần nghiêm trọng.",
+      "screenText": "Jason Kwon\nkhông trùng",
+      "altHeadlineOptions": [
+        "Jason Kwon\nkhông trùng",
+        "Bước ngoặt\nquan trọng",
+        "Sự thật\nlộ ra"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Để đảm bảo an toàn, Murati đã chủ động đảm bảo mô hình vẫn phải đi qua hội đồng an toàn dù Altman nói khác.",
+      "spokenText": "Vì vậy, để đảm bảo an toàn, Murati đã chủ động yêu cầu mô hình đó vẫn phải qua hội đồng an toàn, bất chấp những gì Altman đã nói.",
+      "screenText": "Hội đồng\nan toàn",
+      "altHeadlineOptions": [
+        "Hội đồng\nan toàn",
+        "Quyết định\ncủa Murati",
+        "Đảm bảo\nan toàn"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Sự thiếu minh bạch trong lãnh đạo đã trở thành vấn đề cấu trúc tại OpenAI, ảnh hưởng đến quyết định an toàn và những người giữ vững tiêu chuẩn.",
+      "spokenText": "Vấn đề không nằm ở một sai lầm đơn lẻ. Đây là vấn đề cấu trúc trong lãnh đạo OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến những người đang cố gắng giữ vững tiêu chuẩn của tổ chức.",
+      "screenText": "Vấn đề\ncấu trúc",
+      "altHeadlineOptions": [
+        "Vấn đề\ncấu trúc",
+        "Lãnh đạo\nOpenAI",
+        "Điểm chốt\nquan trọng"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Cựu đồng sáng lập Ilya Sutskever đã nêu rõ trong bản ghi nhớ 52 trang gửi hội đồng quản trị, để lại câu hỏi lớn về tương lai của công ty.",
+      "spokenText": "Cựu đồng sáng lập Ilya Sutskever đã ghi lại tất cả trong bản ghi nhớ 52 trang gửi hội đồng quản trị. Câu chuyện này chắc chắn chưa kết thúc.",
+      "screenText": "Câu chuyện\nchưa kết thúc",
+      "altHeadlineOptions": [
+        "Câu chuyện\nchưa kết thúc",
+        "Điều còn\nđọng lại",
+        "OpenAI\nphía trước"
+      ]
+    }
+  ]
+}

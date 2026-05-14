@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:05,949
+Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.

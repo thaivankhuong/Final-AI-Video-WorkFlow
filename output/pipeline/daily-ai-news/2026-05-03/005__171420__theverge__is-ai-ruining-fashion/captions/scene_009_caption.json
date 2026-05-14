@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhìn rộng hơn, điểm",
+      "lines": [
+        "Nhìn rộng hơn, điểm"
+      ],
+      "startMs": 0,
+      "endMs": 1349,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "chốt là Và đây chính",
+      "lines": [
+        "chốt là Và đây chính"
+      ],
+      "startMs": 1349,
+      "endMs": 2698,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "là mâu thuẫn lớn hơn:",
+      "lines": [
+        "là mâu thuẫn lớn hơn:"
+      ],
+      "startMs": 2698,
+      "endMs": 4132,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thời trang vốn là một",
+      "lines": [
+        "thời trang vốn là một"
+      ],
+      "startMs": 4132,
+      "endMs": 5566,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "hình thức biểu đạt cá nhân,",
+      "lines": [
+        "hình thức biểu đạt cá nhân,"
+      ],
+      "startMs": 5566,
+      "endMs": 7421,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 6,
+      "text": "là, đồng thời nhưng khi máy.",
+      "lines": [
+        "là, đồng thời nhưng khi máy."
+      ],
+      "startMs": 7421,
+      "endMs": 9360,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

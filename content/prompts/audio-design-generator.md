@@ -1,0 +1,1 @@
+Select one background music mood, highlight SFX moments, and transition SFX cues while keeping TTS clear and dominant.

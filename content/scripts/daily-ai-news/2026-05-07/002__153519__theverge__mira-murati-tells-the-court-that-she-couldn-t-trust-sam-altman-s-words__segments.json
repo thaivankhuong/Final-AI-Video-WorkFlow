@@ -1,0 +1,59 @@
+{
+  "date": "2026-05-07",
+  "article_title": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+  "source": "theverge",
+  "script_word_count": 461,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Câu chuyện này bắt đầu từ một lời khai dưới oath. Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô. Không phải một lần, không phải kiểu hiểu nhầm, mà là nói dối trắng trợn. Cụ thể là như thế này.",
+      "start_word": 0,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    },
+    {
+      "index": 2,
+      "text": "Altman từng tuyên bố rằng bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần phải qua hội đồng an toàn trước khi triển khai. Murati đặt câu hỏi trực tiếp: liệu Altman có nói thật khi đưa ra thông tin đó không? Câu trả lời từ Murati chỉ một chữ: Không. Và đây mới là phần nghiêm trọng.",
+      "start_word": 64,
+      "word_count": 65,
+      "estimated_duration_sec": 26.0
+    },
+    {
+      "index": 3,
+      "text": "Sau khi nghe Altman nói, Murati đã chủ động kiểm tra lại với Jason Kwon, người giữ vai trò pháp lý của OpenAI. Kết quả cô nhận được là gì? Có sự \"lệch pha\" rõ ràng giữa những gì Kwon nói và những gì Altman nói. Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói.",
+      "start_word": 129,
+      "word_count": 66,
+      "estimated_duration_sec": 26.4
+    },
+    {
+      "index": 4,
+      "text": "Vì vậy, để đảm bảo an toàn, cô đã đảm bảo rằng mô hình đó vẫn phải đi qua hội đồng an toàn, dù Altman nói khác. Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn.",
+      "start_word": 195,
+      "word_count": 54,
+      "estimated_duration_sec": 21.6
+    },
+    {
+      "index": 5,
+      "text": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô. Nhưng câu chuyện không dừng ở Murati.",
+      "start_word": 249,
+      "word_count": 47,
+      "estimated_duration_sec": 18.8
+    },
+    {
+      "index": 6,
+      "text": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau.",
+      "start_word": 296,
+      "word_count": 91,
+      "estimated_duration_sec": 36.4
+    },
+    {
+      "index": 7,
+      "text": "Murati không phủ nhận, cô đồng ý với những mô tả đó. Vậy thì vấn đề ở đây không chỉ là một hiểu lầm đơn lẻ. Đây là một bức tranh cho thấy rằng sự thiếu minh bạch trong lãnh đạo đã trở thành một vấn đề cấu trúc tại OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến chính những người cố gắng giữ vững tiêu chuẩn của tổ chức.",
+      "start_word": 387,
+      "word_count": 74,
+      "estimated_duration_sec": 29.6
+    }
+  ]
+}

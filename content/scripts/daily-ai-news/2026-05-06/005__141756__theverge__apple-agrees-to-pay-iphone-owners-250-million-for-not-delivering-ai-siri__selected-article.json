@@ -1,0 +1,33 @@
+{
+  "title": "Apple agrees to pay iPhone owners $250 million for not delivering AI Siri",
+  "url": "https://www.theverge.com/tech/924706/apple-iphone-siri-intelligence-class-action-lawsuit-settlement",
+  "source": "theverge",
+  "publishedAt": "2026-05-05T21:18:23+00:00",
+  "summary": "iPhone 16 and iPhone 15 Pro owners could get some cash",
+  "content": "The proposed settlement in a class action lawsuit will get some cash back to people who bought the iPhone 16 lineup and the iPhone 15 Pro. The proposed settlement in a class action lawsuit will get some cash back to people who bought the iPhone 16 lineup and the iPhone 15 Pro. Apple has agreed to pay $250 million to settle a class action lawsuit that accused it of misleading customers about the availability of its Apple Intelligence features. The proposed settlement would apply to people in the US who purchased all models of the iPhone 16 and the iPhone 15 Pro between June 10th, 2024 and March 29th, 2025. People who submit qualifying claims can receive $25 for each eligible device, “which may decrease or increase up to $95 per device, depending on claim volume and other factors,” according to Clarkson Law Firm , the legal team behind the class action lawsuit. The settlement will resolve a 2025 lawsuit , alleging Apple’s advertisements created a “clear and reasonable consumer expectation” that Apple Intelligence features would be available with the launch of the iPhone 16. The lawsuit claimed Apple’s products “offered a significantly limited or entirely absent version of Apple Intelligence, misleading consumers about its actual utility and performance.” In a statement to The Verge , Apple spokesperson Marni Goldberg said the company “resolved this matter to stay focused on doing what we do best, delivering the most innovative products and services to our users.” You can read Apple’s full statement at the bottom of this article. Apple previewed a series of AI-powered features coming to its iPhones during its June 2024 Worldwide Developers Conference, including a more personalized Siri. But when the iPhone 16 launched in September, Apple labeled it as “built for Apple Intelligence,” as it lacked many of the capabilities it teased months earlier. Instead, Apple gradually rolled out its new AI features, including Image Playground, Genmoji, and a ChatGPT integration in Siri. The company also delayed the launch of its more personalized Siri , which is now expected to arrive later this year",
+  "raw": {
+    "title": "Apple agrees to pay iPhone owners $250 million for not delivering AI Siri",
+    "link": "https://www.theverge.com/tech/924706/apple-iphone-siri-intelligence-class-action-lawsuit-settlement",
+    "published": "2026-05-05T21:18:23+00:00",
+    "summary": "iPhone 16 and iPhone 15 Pro owners could get some cash.",
+    "content": [
+      {
+        "value": "The proposed settlement in a class action lawsuit will get some cash back to people who bought the iPhone 16 lineup and the iPhone 15 Pro.\n\nThe proposed settlement in a class action lawsuit will get some cash back to people who bought the iPhone 16 lineup and the iPhone 15 Pro.\n\nApple has agreed to pay $250 million to settle a class action lawsuit that accused it of misleading customers about the availability of its Apple Intelligence features. The proposed settlement would apply to people in the US who purchased all models of the iPhone 16 and the iPhone 15 Pro between June 10th, 2024 and March 29th, 2025.\n\nPeople who submit qualifying claims can receive $25 for each eligible device, “which may decrease or increase up to $95 per device, depending on claim volume and other factors,” according to Clarkson Law Firm , the legal team behind the class action lawsuit.\n\nThe settlement will resolve a 2025 lawsuit , alleging Apple’s advertisements created a “clear and reasonable consumer expectation” that Apple Intelligence features would be available with the launch of the iPhone 16. The lawsuit claimed Apple’s products “offered a significantly limited or entirely absent version of Apple Intelligence, misleading consumers about its actual utility and performance.”\n\nIn a statement to The Verge , Apple spokesperson Marni Goldberg said the company “resolved this matter to stay focused on doing what we do best, delivering the most innovative products and services to our users.” You can read Apple’s full statement at the bottom of this article.\n\nApple previewed a series of AI-powered features coming to its iPhones during its June 2024 Worldwide Developers Conference, including a more personalized Siri. But when the iPhone 16 launched in September, Apple labeled it as “built for Apple Intelligence,” as it lacked many of the capabilities it teased months earlier.\n\nInstead, Apple gradually rolled out its new AI features, including Image Playground, Genmoji, and a ChatGPT integration in Siri. The company also delayed the launch of its more personalized Siri , which is now expected to arrive later this year."
+      }
+    ]
+  },
+  "score": 7.6,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 0.0,
+    "ai_relevance": 0.6,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Apple could let you pick a favorite AI model in iOS 27"
+  }
+}

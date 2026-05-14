@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "vụ kiện\nthế chỉ?",
+        "bodyText": "Vụ kiện này không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon.",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Vụ kiện\nthế chỉ?",
+          "Câu hỏi lớn",
+          "Điểm nóng nhất"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "tòa án\ntiếp tục",
+        "bodyText": "Tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, phía Musk viện dẫn OpenAI đã từ bỏ sứ mệnh phi lợi nh…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tòa án\ntiếp tục",
+          "Bối cảnh chính",
+          "Chuyện đang\nxoay quanh"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "áp lực\ntăng cao",
+        "bodyText": "Sam Altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm OpenAI vẫn hành động vì lợi ích nh…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Áp lực\ntăng cao",
+          "Altman\nra mặt",
+          "Câu hỏi\ndồn lên"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "cáo buộc\ncốt lõi",
+        "bodyText": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, được đẩy lên mức cao hơn khi đội ngũ pháp lý của Musk công bố thê…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Cáo buộc\ncốt lõi",
+          "Bằng chứng\nmới",
+          "Điểm nặng\nnhất"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "ai kiểm soát\ncông nghệ?",
+        "bodyText": "Vấn đề sâu xa hơn là cuộc tranh luận về bản chất trí tuệ nhân tạo khi công nghệ định hình xã hội lại nằm tron…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Ai kiểm soát\ncông nghệ?",
+          "Mâu thuẫn\nlộ ra",
+          "Lý lẽ\nđang lệch"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "cuộc tranh\nluận sâu xa",
+        "bodyText": "Vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Cuộc tranh\nluận sâu xa",
+          "Chi tiết\ncụ thể",
+          "Vấn đề\nthực sự"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "timeline_flow",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "tuần thứ\nhai căng thẳng",
+        "bodyText": "Tuần thứ hai của vụ kiện đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết.",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Tuần thứ\nhai căng thẳng",
+          "Cú xoay\nxuất hiện",
+          "Diễn biến\nmới nhất"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "phép thử\ncho ngành AI",
+        "bodyText": "Vụ kiện này không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon, mà còn là phép thử…",
+        "visualRole": [
+          "implication_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Phép thử\ncho ngành AI",
+          "Vì sao chuyện\nnày lớn",
+          "Hệ quả\nbắt đầu lộ"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "altman ra\nmặt bảo vệ",
+        "bodyText": "Sam Altman trực tiếp bảo vệ quan điểm OpenAI vẫn hành động vì lợi ích nhân loại trong khi tòa tiếp tục xét xử…",
+        "visualRole": [
+          "payoff_card"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Altman ra\nmặt bảo vệ",
+          "Điểm chốt\nnằm đây",
+          "Điều cần\nnhớ"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "dấu chắc\nchắn trong hồ sơ",
+        "bodyText": "Tuần thứ hai đã để lại dấu chắc chắn trong hồ sơ pháp lý và trong cuộc thảo luận rộng hơn về tương lai của Op…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Dấu chắc\nchắn trong hồ sơ",
+          "Điều còn\nđọng lại",
+          "Câu chuyện\nchưa dừng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-03T23:25:26.291147+07:00",
+  "run": {
+    "date": "2026-05-03",
+    "runStem": "005__171420__theverge__is-ai-ruining-fashion",
+    "selectedAt": "2026-05-03T17:16:28.251325+07:00",
+    "latestRunPointer": "content/scripts/daily-ai-news/2026-05-03/latest-run.json"
+  },
+  "article": {
+    "title": "Is AI ruining… fashion?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+    "source": "theverge",
+    "publishedAt": "2026-05-01T17:14:18+00:00",
+    "score": 6.6,
+    "summary": "There are compelling reasons to believe that slop is no longer just limited to the internet. From AI design tools to trend scraping and fast fashion… This video makes a compelling argument that AI plays a role in why so few fashion brands have unique identities anymore"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 387,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các thương hiệu khác nhau ngày càng trông giống nhau? Cảm giác như thể mọi thương hiệu đang lấy cảm hứng từ cùng một nguồn. Đó không phải trùng hợp ngẫu nhiên, và nó đang trở nên tồi tệ hơn mỗi ngày.",
+        "startWord": 0,
+        "wordCount": 59,
+        "estimatedDurationSec": 23.6
+      },
+      {
+        "index": 2,
+        "text": "Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch là nội dung rác – không còn bị giới hạn trên không gian mạng nữa. Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về những gì đang diễn ra trong tủ quần áo của chính bạn. Vấn đề bắt đầu từ những công cụ thiết kế AI.",
+        "startWord": 59,
+        "wordCount": 78,
+        "estimatedDurationSec": 31.2
+      },
+      {
+        "index": 3,
+        "text": "Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ nhân tạo để tạo ra hàng loạt mẫu thiết kế chỉ trong vài phút. Kết hợp với công nghệ \"trend scraping\" – tức thu thập và phân tích xu hướng từ khắp mạng xã hội – các thuật toán sẽ cho ra những gì được dự đoán là \"hot nhất\".",
+        "startWord": 137,
+        "wordCount": 70,
+        "estimatedDurationSec": 28.0
+      },
+      {
+        "index": 4,
+        "text": "Fast fashion, với tốc độ sản xuất cần nhanh hơn bao giờ hết, là mảnh đất màu mỡ cho mô hình này phát triển mạnh. Khi tất cả đều dựa trên cùng một nguồn dữ liệu, cùng một thuật toán, thì kết quả tất yếu là sự đồng nhất đáng lo ngại.",
+        "startWord": 207,
+        "wordCount": 52,
+        "estimatedDurationSec": 20.8
+      },
+      {
+        "index": 5,
+        "text": "Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình. Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa.",
+        "startWord": 259,
+        "wordCount": 59,
+        "estimatedDurationSec": 23.6
+      },
+      {
+        "index": 6,
+        "text": "Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu là phong cách, đâu chỉ là sản phẩm của thuật toán. Nói cách khác, AI không chỉ thay đổi cách thời trang được tạo ra, mà còn đang định hình lại chính ý nghĩa của việc mặc đẹp. Và đó là điều đáng lo ngại hơn nhiều người tưởng.",
+        "startWord": 318,
+        "wordCount": 69,
+        "estimatedDurationSec": 27.6
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content/scripts/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion__selected-article.json",
+    "segments": "content/scripts/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion__segments.json",
+    "scriptMd": "content/scripts/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion__script.md",
+    "rawNews": "content/scripts/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion__raw-news.json"
+  }
+}

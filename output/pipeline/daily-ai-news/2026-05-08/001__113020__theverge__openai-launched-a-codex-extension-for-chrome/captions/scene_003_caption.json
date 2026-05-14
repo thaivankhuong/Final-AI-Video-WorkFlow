@@ -1,0 +1,149 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng giờ đây mọi thứ đã khác. Codex có thể trực tiếp truy cập và thao tác ngay bên trong các trang web và ứng dụng bạn đã đăng nhập sẵn. Nó hoạt động trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải bản sao giả lập bên ngoài.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng giờ đây mọi thứ đã khác.",
+      "lines": [
+        "Nhưng giờ đây",
+        "mọi thứ đã khác."
+      ],
+      "startMs": 0,
+      "endMs": 1462,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Codex có thể trực tiếp truy cập",
+      "lines": [
+        "Codex có thể trực",
+        "tiếp truy cập"
+      ],
+      "startMs": 1462,
+      "endMs": 2985,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và thao tác ngay bên",
+      "lines": [
+        "và thao tác ngay bên"
+      ],
+      "startMs": 2985,
+      "endMs": 3960,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong các trang web và ứng",
+      "lines": [
+        "trong các trang web và ứng"
+      ],
+      "startMs": 3960,
+      "endMs": 5239,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "dụng bạn đã đăng nhập sẵn.",
+      "lines": [
+        "dụng bạn đã đăng nhập sẵn."
+      ],
+      "startMs": 5239,
+      "endMs": 6518,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Nó hoạt động trong môi",
+      "lines": [
+        "Nó hoạt động trong môi"
+      ],
+      "startMs": 6518,
+      "endMs": 7615,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "trường thật của bạn,",
+      "lines": [
+        "trường thật của bạn,"
+      ],
+      "startMs": 7615,
+      "endMs": 8651,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 8,
+      "text": "với đầy đủ quyền truy cập",
+      "lines": [
+        "với đầy đủ quyền truy cập"
+      ],
+      "startMs": 8651,
+      "endMs": 9869,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "và dữ liệu hiện có,",
+      "lines": [
+        "và dữ liệu hiện có,"
+      ],
+      "startMs": 9869,
+      "endMs": 10783,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 10,
+      "text": "chứ không phải bản",
+      "lines": [
+        "chứ không phải bản"
+      ],
+      "startMs": 10783,
+      "endMs": 11697,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 11,
+      "text": "sao giả lập bên ngoài.",
+      "lines": [
+        "sao giả lập bên ngoài."
+      ],
+      "startMs": 11697,
+      "endMs": 12794,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

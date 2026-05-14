@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-12T09:45:10.976073+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_001.srt",
+      "durationMs": 8882,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch. Nhân viên cần biết AI hoạt động ra sao, và quan trọng hơn, AI có thể sai ở đâu."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_002.srt",
+      "durationMs": 8569,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng. Đây là những gì những doanh nghiệp dẫn đầu đều thống nhất."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_003.srt",
+      "durationMs": 8243,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhiều doanh nghiệp chỉ dừng ở thử nghiệm nhỏ lẻ, nhưng một số khác đã vượt qua giai đoạn đó và xây dựng được hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_004.srt",
+      "durationMs": 11331,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Bốn trụ cột này bổ trợ lẫn nhau, tạo ra cái gọi là hiệu ứng kép. Niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_005.srt",
+      "durationMs": 7570,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% tưởng chừng ổn định ấy có thể tạo ra hàng trăm sai sót nghiêm trọng."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_006.srt",
+      "durationMs": 6293,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Các doanh nghiệp hiệu quả không cố thay thế con người bằng AI, mà tổ chức lại cách hai bên kết hợp với nhau để tạo ra giá trị gấp bội."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_007.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_007.srt",
+      "durationMs": 10019,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Không có khung quản trị, AI sẽ nhanh chóng trở thành mớ hỗn độn không ai kiểm soát. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_008.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_008.srt",
+      "durationMs": 8209,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để con người và AI phối hợp nhịp nhàng với nhau."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_009.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_009.srt",
+      "durationMs": 14400,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy mở rộng phạm vi ứng dụng. Đó chính là cách hiệu ứng kép hình thành, và cũng là lý do khoảng cách giữa doanh nghiệp dẫn đầu và đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_010.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_010.srt",
+      "durationMs": 19404,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhìn lại, bài học ở đây không nằm ở công nghệ. AI đã có sẵn, đã mạnh mẽ, và ngày càng rẻ. Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên. Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn."
+    }
+  ]
+}

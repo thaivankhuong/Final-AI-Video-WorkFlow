@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 132000,
+  "coreConflict": {
+    "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+    "contradiction": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+    "payoff": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn"
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "vụ kiện này vì thế không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng silicon, mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "vụ kiện này vì thế không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng silicon, mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_003"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_002",
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        6
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, và nó đã được đẩy lên mức cao hơn khi đội ngũ pháp lý của musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_008"
+      ],
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, và nó đã được đẩy lên mức cao hơn khi đội ngũ pháp lý của musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ",
+        "openLoop": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_004",
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1,
+        4
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo nói chung",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_010",
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo nói chung",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "tuần thứ hai của vụ kiện giữa elon musk và openai đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_009"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "tuần thứ hai của vụ kiện giữa elon musk và openai đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết",
+        "openLoop": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "openLoop": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_003",
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1,
+        3
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "openLoop": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": "mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng"
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "openLoop": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_003"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "openLoop": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn"
+      },
+      "outputState": {
+        "setup": "tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác",
+        "latestClaim": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "openLoop": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn",
+        "contradiction": "khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại",
+        "payoff": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn"
+      },
+      "targetDurationMs": 6000
+    }
+  ]
+}

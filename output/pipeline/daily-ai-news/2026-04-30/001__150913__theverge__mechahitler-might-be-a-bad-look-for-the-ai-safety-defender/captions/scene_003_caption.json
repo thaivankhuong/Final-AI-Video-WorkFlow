@@ -1,0 +1,64 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Rồi câu hỏi được đẩy cao hơn: nếu lợi nhuận làm AI kém an toàn, vậy xAI có ngoại lệ không?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Rồi câu hỏi được đẩy cao hơn:",
+      "lines": [
+        "Rồi câu hỏi được",
+        "đẩy cao hơn:"
+      ],
+      "startMs": 0,
+      "endMs": 2176,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 2,
+      "text": "nếu lợi nhuận làm",
+      "lines": [
+        "nếu lợi nhuận làm"
+      ],
+      "startMs": 2176,
+      "endMs": 3501,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "AI kém an toàn,",
+      "lines": [
+        "AI kém an toàn,"
+      ],
+      "startMs": 3501,
+      "endMs": 4637,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 4,
+      "text": "vậy xAI có ngoại lệ không?",
+      "lines": [
+        "vậy xAI có ngoại lệ không?"
+      ],
+      "startMs": 4637,
+      "endMs": 6624,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

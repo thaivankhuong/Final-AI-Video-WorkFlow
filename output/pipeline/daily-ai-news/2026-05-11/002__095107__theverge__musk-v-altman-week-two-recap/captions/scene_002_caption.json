@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, và nó đã được đẩy lên mức cao hơn khi đội ngũ pháp lý của musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đây là cáo buộc cốt",
+      "lines": [
+        "Đây là cáo buộc cốt"
+      ],
+      "startMs": 0,
+      "endMs": 935,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "lõi xuyên suốt vụ kiện,",
+      "lines": [
+        "lõi xuyên suốt vụ kiện,"
+      ],
+      "startMs": 935,
+      "endMs": 2119,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và nó đã được",
+      "lines": [
+        "và nó đã được"
+      ],
+      "startMs": 2119,
+      "endMs": 2742,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đẩy lên mức cao hơn",
+      "lines": [
+        "đẩy lên mức cao hơn"
+      ],
+      "startMs": 2742,
+      "endMs": 3677,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "khi đội ngũ pháp",
+      "lines": [
+        "khi đội ngũ pháp"
+      ],
+      "startMs": 3677,
+      "endMs": 4487,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 6,
+      "text": "lý của musk công bố",
+      "lines": [
+        "lý của musk công bố"
+      ],
+      "startMs": 4487,
+      "endMs": 5422,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 7,
+      "text": "thêm bằng chứng về các",
+      "lines": [
+        "thêm bằng chứng về các"
+      ],
+      "startMs": 5422,
+      "endMs": 6544,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "cuộc trao đổi nội bộ.",
+      "lines": [
+        "cuộc trao đổi nội bộ."
+      ],
+      "startMs": 6544,
+      "endMs": 7605,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

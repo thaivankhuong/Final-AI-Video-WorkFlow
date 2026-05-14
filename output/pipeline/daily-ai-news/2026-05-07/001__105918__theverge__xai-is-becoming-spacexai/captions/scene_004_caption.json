@@ -1,0 +1,112 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Động thái này có lý khi nhìn vào bối cảnh: SpaceX đã chính thức thâu tóm xAI. Và Elon Musk đang cho thấy ông đặt cược rất lớn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Động thái này có lý",
+      "lines": [
+        "Động thái này có lý"
+      ],
+      "startMs": 0,
+      "endMs": 1074,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "khi nhìn vào bối cảnh:",
+      "lines": [
+        "khi nhìn vào bối cảnh:"
+      ],
+      "startMs": 1074,
+      "endMs": 2362,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "SpaceX đã chính thức thâu tóm xAI.",
+      "lines": [
+        "SpaceX đã chính",
+        "thức thâu tóm xAI."
+      ],
+      "startMs": 2362,
+      "endMs": 4366,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 34
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Và Elon Musk đang",
+      "lines": [
+        "Và Elon Musk đang"
+      ],
+      "startMs": 4366,
+      "endMs": 5368,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "cho thấy ông đặt cược",
+      "lines": [
+        "cho thấy ông đặt cược"
+      ],
+      "startMs": 5368,
+      "endMs": 6585,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "rất lớn vào việc tích",
+      "lines": [
+        "rất lớn vào việc tích"
+      ],
+      "startMs": 6585,
+      "endMs": 7802,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "hợp AI trực tiếp vào",
+      "lines": [
+        "hợp AI trực tiếp vào"
+      ],
+      "startMs": 7802,
+      "endMs": 8947,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 8,
+      "text": "các hoạt động của SpaceX.",
+      "lines": [
+        "các hoạt động của SpaceX."
+      ],
+      "startMs": 8947,
+      "endMs": 10449,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "articleTitle": "OpenAI launched a Codex extension for Chrome.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Họ vừa ra mắt một tiện ích mở rộng Codex dành riêng cho trình duyệt Chrome, và điều này nghe thì có vẻ bình thường, nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 171,
+      "tags": [
+        "contrast",
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Họ vừa ra mắt một tiện ích mở rộng Codex dành riêng cho trình duyệt Chrome, và điều này nghe thì có vẻ bình thường, nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Trước đây, khi bạn muốn dùng AI để hỗ trợ một tác vụ trên trình duyệt, bạn thường phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang một công cụ bên ngoài rồi lại dán kết quả trở lại",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 144,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Trước đây, khi bạn muốn dùng AI để hỗ trợ một tác vụ trên trình duyệt, bạn thường phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang một công cụ bên ngoài rồi lại dán kết quả trở lại"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Nghĩa là nó hoạt động ngay trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải một bản sao giả lập bên ngoài",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 121,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nghĩa là nó hoạt động ngay trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải một bản sao giả lập bên ngoài"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần bạn rời bất kỳ tab nào",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 138,
+      "tags": [
+        "legal"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần bạn rời bất kỳ tab nào"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 103,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Nhưng chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 124,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Nhưng chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 75,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "OpenAI vừa khiến giới công nghệ một lần nữa phải ngước nhìn. Họ vừa ra mắt một tiện ích mở rộng Codex dành riêng cho trình duyệt Chrome, và điều này nghe thì có vẻ bình thường, nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Nhưng với tiện ích Codex trên Chrome, mọi thứ đã khác hẳn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 82,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Nhưng với tiện ích Codex trên Chrome, mọi thứ đã khác hẳn"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Nhưng với tiện ích Codex trên Chrome",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.79,
+      "score": 34,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "clause",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Trước đây, khi bạn muốn dùng AI để hỗ trợ một tác vụ trên trình duyệt, bạn thường phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang một công cụ bên ngoài rồi lại dán kết quả trở lại. Quy trình đó vừa tốn thời gian, vừa gián đoạn dòng suy nghĩ. Nhưng với tiện ích Codex trên Chrome, mọi thứ đã khác hẳn"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "với đầy đủ quyền truy cập và dữ liệu hiện có",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.84,
+      "score": 39,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Theo mô tả trên Chrome Web Store, Codex giờ đây có thể trực tiếp truy cập và thao tác bên trong các trang web và ứng dụng mà bạn đã đăng nhập sẵn. Nghĩa là nó hoạt động ngay trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải một bản sao giả lập bên ngoài. Điểm đặc biệt là tính năng nhóm tab theo từng tác vụ cụ thể"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Codex sẽ hoạt động trong một nhóm tab riêng biệt, giúp bạn vẫn giữ được các tab đang sử dụng mà không bị gián đoạn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 94,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Codex sẽ hoạt động trong một nhóm tab riêng biệt, giúp bạn vẫn giữ được các tab đang sử dụng mà không bị gián đoạn"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 91,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome"
+    }
+  ]
+}

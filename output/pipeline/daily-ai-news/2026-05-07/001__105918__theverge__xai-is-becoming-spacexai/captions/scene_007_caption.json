@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều quan trọng là tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI của mình. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều quan trọng là tất",
+      "lines": [
+        "Điều quan trọng là tất"
+      ],
+      "startMs": 0,
+      "endMs": 1129,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "cả cho thấy Elon",
+      "lines": [
+        "cả cho thấy Elon"
+      ],
+      "startMs": 1129,
+      "endMs": 1945,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Musk không hề từ bỏ",
+      "lines": [
+        "Musk không hề từ bỏ"
+      ],
+      "startMs": 1945,
+      "endMs": 2886,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tham vọng AI của mình.",
+      "lines": [
+        "tham vọng AI của mình."
+      ],
+      "startMs": 2886,
+      "endMs": 4015,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Ông không chỉ giữ lại mà",
+      "lines": [
+        "Ông không chỉ giữ lại mà"
+      ],
+      "startMs": 4015,
+      "endMs": 5207,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "còn đang mở rộng quy mô",
+      "lines": [
+        "còn đang mở rộng quy mô"
+      ],
+      "startMs": 5207,
+      "endMs": 6336,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và tầm ảnh hưởng của nó",
+      "lines": [
+        "và tầm ảnh hưởng của nó"
+      ],
+      "startMs": 6336,
+      "endMs": 7465,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 8,
+      "text": "một cách có chủ đích.",
+      "lines": [
+        "một cách có chủ đích."
+      ],
+      "startMs": 7465,
+      "endMs": 8533,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

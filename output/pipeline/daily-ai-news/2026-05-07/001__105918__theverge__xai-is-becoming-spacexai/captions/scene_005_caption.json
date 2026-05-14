@@ -1,0 +1,88 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Trước đây, AI chỉ là một mảnh ghép trong hệ sinh thái của Musk. Giờ thì mọi thứ đã thay đổi. AI giờ đã được đặt ở vị trí trung tâm hơn nhiều.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Trước đây, AI chỉ",
+      "lines": [
+        "Trước đây, AI chỉ"
+      ],
+      "startMs": 0,
+      "endMs": 986,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "là một mảnh ghép",
+      "lines": [
+        "là một mảnh ghép"
+      ],
+      "startMs": 986,
+      "endMs": 1901,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong hệ sinh thái của Musk.",
+      "lines": [
+        "trong hệ sinh thái của Musk."
+      ],
+      "startMs": 1901,
+      "endMs": 3520,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Giờ thì mọi thứ đã thay đổi.",
+      "lines": [
+        "Giờ thì mọi thứ",
+        "đã thay đổi."
+      ],
+      "startMs": 3520,
+      "endMs": 5069,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 5,
+      "text": "AI giờ đã được đặt ở",
+      "lines": [
+        "AI giờ đã được đặt ở"
+      ],
+      "startMs": 5069,
+      "endMs": 6125,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "vị trí trung tâm hơn nhiều.",
+      "lines": [
+        "vị trí trung tâm hơn nhiều."
+      ],
+      "startMs": 6125,
+      "endMs": 7674,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

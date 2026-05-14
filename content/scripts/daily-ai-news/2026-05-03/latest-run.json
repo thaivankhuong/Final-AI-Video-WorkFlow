@@ -1,0 +1,16 @@
+{
+  "runStem": "005__171420__theverge__is-ai-ruining-fashion",
+  "selectedAt": "2026-05-03T17:16:28.251325+07:00",
+  "article": {
+    "title": "Is AI ruining… fashion?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+    "source": "theverge",
+    "score": 6.6
+  },
+  "files": {
+    "rawNews": "005__171420__theverge__is-ai-ruining-fashion__raw-news.json",
+    "selectedArticle": "005__171420__theverge__is-ai-ruining-fashion__selected-article.json",
+    "script": "005__171420__theverge__is-ai-ruining-fashion__script.md",
+    "segments": "005__171420__theverge__is-ai-ruining-fashion__segments.json"
+  }
+}

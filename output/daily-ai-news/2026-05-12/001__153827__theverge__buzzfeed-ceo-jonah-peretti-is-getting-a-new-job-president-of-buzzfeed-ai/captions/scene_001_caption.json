@@ -1,0 +1,195 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn toàn khác. Ông không còn là CEO nữa. Thay vào đó, ông sẽ đảm nhận vị trí mới mang tên President of BuzzFeed AI — Tổng thống phụ trách Trí tuệ nhân tạo. Sự thay đổi này xảy ra trong bối cảnh BuzzFeed đang trải qua một cuộc chuyển giao lớn về quyền sở hữu.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Thế là Jonah Peretti,",
+      "lines": [
+        "Thế là Jonah Peretti,"
+      ],
+      "startMs": 0,
+      "endMs": 1194,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "người từng gắn bó với BuzzFeed",
+      "lines": [
+        "người từng gắn bó với BuzzFeed"
+      ],
+      "startMs": 1194,
+      "endMs": 2853,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 3,
+      "text": "từ những ngày đầu tiên,",
+      "lines": [
+        "từ những ngày đầu tiên,"
+      ],
+      "startMs": 2853,
+      "endMs": 4114,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "sẽ chuyển sang một",
+      "lines": [
+        "sẽ chuyển sang một"
+      ],
+      "startMs": 4114,
+      "endMs": 5109,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 5,
+      "text": "vai trò hoàn toàn khác.",
+      "lines": [
+        "vai trò hoàn toàn khác."
+      ],
+      "startMs": 5109,
+      "endMs": 6370,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Ông không còn là CEO nữa.",
+      "lines": [
+        "Ông không còn là CEO nữa."
+      ],
+      "startMs": 6370,
+      "endMs": 7697,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Thay vào đó, ông sẽ",
+      "lines": [
+        "Thay vào đó, ông sẽ"
+      ],
+      "startMs": 7697,
+      "endMs": 8692,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "đảm nhận vị trí mới",
+      "lines": [
+        "đảm nhận vị trí mới"
+      ],
+      "startMs": 8692,
+      "endMs": 9687,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 9,
+      "text": "mang tên President of BuzzFeed",
+      "lines": [
+        "mang tên President of BuzzFeed"
+      ],
+      "startMs": 9687,
+      "endMs": 11412,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 10,
+      "text": "AI — Tổng thống phụ",
+      "lines": [
+        "AI — Tổng thống phụ"
+      ],
+      "startMs": 11412,
+      "endMs": 12407,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 11,
+      "text": "trách Trí tuệ nhân tạo.",
+      "lines": [
+        "trách Trí tuệ nhân tạo."
+      ],
+      "startMs": 12407,
+      "endMs": 13668,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 12,
+      "text": "Sự thay đổi này xảy ra",
+      "lines": [
+        "Sự thay đổi này xảy ra"
+      ],
+      "startMs": 13668,
+      "endMs": 14796,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 13,
+      "text": "trong bối cảnh BuzzFeed đang",
+      "lines": [
+        "trong bối cảnh BuzzFeed đang"
+      ],
+      "startMs": 14796,
+      "endMs": 16389,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 14,
+      "text": "trải qua một cuộc chuyển",
+      "lines": [
+        "trải qua một cuộc chuyển"
+      ],
+      "startMs": 16389,
+      "endMs": 17716,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 15,
+      "text": "giao lớn về quyền sở hữu.",
+      "lines": [
+        "giao lớn về quyền sở hữu."
+      ],
+      "startMs": 17716,
+      "endMs": 19044,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

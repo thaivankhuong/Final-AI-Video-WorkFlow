@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nếu bạn đang theo dõi sát vụ kiện giữa Musk và OpenAI, chắc hẳn tuần vừa qua bạn đã thấy không ít diễn biến đáng chú ý. Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nếu bạn đang theo dõi sát",
+      "lines": [
+        "Nếu bạn đang theo dõi sát"
+      ],
+      "startMs": 0,
+      "endMs": 1305,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 2,
+      "text": "vụ kiện giữa Musk và OpenAI,",
+      "lines": [
+        "vụ kiện giữa Musk và OpenAI,"
+      ],
+      "startMs": 1305,
+      "endMs": 2805,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 3,
+      "text": "chắc hẳn tuần vừa qua",
+      "lines": [
+        "chắc hẳn tuần vừa qua"
+      ],
+      "startMs": 2805,
+      "endMs": 3914,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "bạn đã thấy không ít",
+      "lines": [
+        "bạn đã thấy không ít"
+      ],
+      "startMs": 3914,
+      "endMs": 4958,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "diễn biến đáng chú ý.",
+      "lines": [
+        "diễn biến đáng chú ý."
+      ],
+      "startMs": 4958,
+      "endMs": 6067,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Đây là tuần thứ",
+      "lines": [
+        "Đây là tuần thứ"
+      ],
+      "startMs": 6067,
+      "endMs": 6850,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 7,
+      "text": "hai kể từ khi vụ",
+      "lines": [
+        "hai kể từ khi vụ"
+      ],
+      "startMs": 6850,
+      "endMs": 7633,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "việc được đưa ra tòa.",
+      "lines": [
+        "việc được đưa ra tòa."
+      ],
+      "startMs": 7633,
+      "endMs": 8742,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

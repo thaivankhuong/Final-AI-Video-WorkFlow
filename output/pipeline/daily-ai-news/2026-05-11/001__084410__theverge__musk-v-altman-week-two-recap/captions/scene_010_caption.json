@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Hiện tại vụ kiện vẫn đang tiếp diễn và chưa có phán quyết cuối cùng. Nhưng những gì đã xảy ra trong tuần này chắc chắn sẽ ảnh hưởng sâu sắc đến cách mà chúng ta nhìn nhận về tương lai của trí tuệ nhân tạo.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Hiện tại vụ kiện vẫn",
+      "lines": [
+        "Hiện tại vụ kiện vẫn"
+      ],
+      "startMs": 0,
+      "endMs": 895,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đang tiếp diễn và chưa",
+      "lines": [
+        "đang tiếp diễn và chưa"
+      ],
+      "startMs": 895,
+      "endMs": 1902,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "có phán quyết cuối cùng.",
+      "lines": [
+        "có phán quyết cuối cùng."
+      ],
+      "startMs": 1902,
+      "endMs": 3021,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Nhưng những gì đã xảy ra",
+      "lines": [
+        "Nhưng những gì đã xảy ra"
+      ],
+      "startMs": 3021,
+      "endMs": 4084,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trong tuần này chắc chắn",
+      "lines": [
+        "trong tuần này chắc chắn"
+      ],
+      "startMs": 4084,
+      "endMs": 5203,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "sẽ ảnh hưởng sâu sắc",
+      "lines": [
+        "sẽ ảnh hưởng sâu sắc"
+      ],
+      "startMs": 5203,
+      "endMs": 6098,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "đến cách mà chúng ta",
+      "lines": [
+        "đến cách mà chúng ta"
+      ],
+      "startMs": 6098,
+      "endMs": 6993,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 8,
+      "text": "nhìn nhận về tương lai",
+      "lines": [
+        "nhìn nhận về tương lai"
+      ],
+      "startMs": 6993,
+      "endMs": 8000,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "của trí tuệ nhân tạo.",
+      "lines": [
+        "của trí tuệ nhân tạo."
+      ],
+      "startMs": 8000,
+      "endMs": 8951,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

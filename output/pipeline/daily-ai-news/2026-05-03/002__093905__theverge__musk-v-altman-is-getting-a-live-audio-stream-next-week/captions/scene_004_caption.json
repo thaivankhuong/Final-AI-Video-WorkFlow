@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đáng chú ý, phiên",
+      "lines": [
+        "Đáng chú ý, phiên"
+      ],
+      "startMs": 0,
+      "endMs": 1382,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "tòa sẽ diễn ra",
+      "lines": [
+        "tòa sẽ diễn ra"
+      ],
+      "startMs": 1382,
+      "endMs": 2468,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong khung giờ từ 11",
+      "lines": [
+        "trong khung giờ từ 11"
+      ],
+      "startMs": 2468,
+      "endMs": 4146,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "giờ sáng đến 5 giờ chiều.",
+      "lines": [
+        "giờ sáng đến 5 giờ chiều."
+      ],
+      "startMs": 4146,
+      "endMs": 6120,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

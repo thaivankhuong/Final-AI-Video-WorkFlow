@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-04T18:07:40.890432+07:00",
+  "voice": "Vietnamese_kindhearted_girl",
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_001.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_001.srt",
+      "durationMs": 7560,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%?"
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_002.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_002.srt",
+      "durationMs": 6048,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_003.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_003.srt",
+      "durationMs": 12204,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng áp lực bắt đầu tăng khi áp lực bắt đầu tăng khi công ty inception point ai đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi, câu hỏi ban đầu càng khó né tránh hơn."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_004.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_004.srt",
+      "durationMs": 16272,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý hơn là tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do, còn chi tiết khóa lại là theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_005.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_005.srt",
+      "durationMs": 6876,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng vấn đề nằm ở chỗ vấn đề nằm ở chỗ cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_006.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_006.srt",
+      "durationMs": 14796,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý hơn là đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ, còn chi tiết khóa lại là theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_007.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_007.srt",
+      "durationMs": 13572,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Quan trọng hơn tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu, khiến toàn bộ câu chuyện đổi hướng sang theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_008.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_008.srt",
+      "durationMs": 7164,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Vì thế và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_009.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_009.srt",
+      "durationMs": 16668,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Từ đó mới thấy từ đó mới thấy theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%, nên điều còn lại không chỉ là có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_010.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-04/001__180342__theverge__it-s-not-just-music-ai-is-threatening-to-overtake-human-podcasters-too/tts/scene_010.srt",
+      "durationMs": 10296,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cuối cùng cuối cùng theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%."
+    }
+  ]
+}

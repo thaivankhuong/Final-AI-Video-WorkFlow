@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-12T15:40:22.483521+07:00",
+  "run": {
+    "date": "2026-05-12",
+    "runStem": "001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+    "selectedAt": "2026-05-12T15:40:22.379917+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-12\\latest-run.json"
+  },
+  "article": {
+    "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+    "source": "theverge",
+    "publishedAt": "2026-05-11T23:38:54+00:00",
+    "score": 9.6,
+    "summary": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed, and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release. [Link: BuzzFeed, Inc. Announces Proposed Majority Stake Investment by Byron Allen’s Family Office | https://investors.buzz"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 295,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn toàn khác. Ông không còn là CEO nữa. Thay vào đó, ông sẽ đảm nhận vị trí mới mang tên President of BuzzFeed AI — Tổng thống phụ trách Trí tuệ nhân tạo. Sự thay đổi này xảy ra trong bối cảnh BuzzFeed đang trải qua một cuộc chuyển giao lớn về quyền sở hữu.",
+        "startWord": 0,
+        "wordCount": 77,
+        "estimatedDurationSec": 30.8
+      },
+      {
+        "index": 2,
+        "text": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed. Byron Allen từ đây sẽ giữ vai trò Chủ tịch và CEO của tập đoàn truyền thông này. Còn Jonah Peretti sẽ chuyển hướng sang lĩnh vực mà ông cho rằng sẽ định hình lại tương lai của truyền thông.",
+        "startWord": 77,
+        "wordCount": 63,
+        "estimatedDurationSec": 25.2
+      },
+      {
+        "index": 3,
+        "text": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo, đổi mới sản phẩm, và phát triển những định dạng truyền thông hoàn toàn mới dựa trên công nghệ. Điều này cho thấy BuzzFeed đang đặt cược rất lớn vào trí tuệ nhân tạo như động lực phát triển chiến lược.",
+        "startWord": 140,
+        "wordCount": 63,
+        "estimatedDurationSec": 25.2
+      },
+      {
+        "index": 4,
+        "text": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một quyết định thực dụng, vừa là một thông điệp rõ ràng rằng trí tuệ nhân tạo không còn là xu hướng phụ mà đã trở thành trụ cột chiến lược của truyền thông hiện đại.",
+        "startWord": 203,
+        "wordCount": 60,
+        "estimatedDurationSec": 24.0
+      },
+      {
+        "index": 5,
+        "text": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo bạo hơn trong cuộc đua truyền thông số.",
+        "startWord": 263,
+        "wordCount": 32,
+        "estimatedDurationSec": 12.8
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai__raw-news.json"
+  }
+}

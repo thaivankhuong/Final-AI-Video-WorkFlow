@@ -1,0 +1,3976 @@
+{
+  "version": 2,
+  "templateId": "DailyAiNewsDynamicV4",
+  "videoId": "daily-ai-news-2026-05-08-002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+  "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+  "language": "vi-VN",
+  "format": "9:16",
+  "totalDurationMs": 84572,
+  "article": {
+    "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+    "url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "source": "theverge",
+    "publishedAt": "2026-05-07T23:59:05+00:00",
+    "score": 8.6,
+    "summary": "Google says it’s now rolling out a feature for its Help me write tool that lets it generate emails personalized to your tone and style. Depending on your prompt, Help me write can also pull in relevant context from Google Drive and Gmail. [Image: https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/Improvements-To-Help-Me-Write-in-Gmail-6523.png?quality=90&strip=all]"
+  },
+  "renderPlan": {
+    "version": 2,
+    "video": {
+      "totalDurationMs": 84572,
+      "initialOffsetMs": 1500,
+      "endingPadMs": 1000
+    },
+    "scenes": [
+      {
+        "sceneId": "scene_001",
+        "sceneType": "hook",
+        "startMs": 1500,
+        "endMs": 15816,
+        "voiceDurationMs": 13716,
+        "pauseAfterMs": 600,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_001",
+            "sourceSceneId": "scene_001",
+            "pageType": "hook_blast",
+            "startMs": 1500,
+            "durationMs": 13716,
+            "endMs": 15216,
+            "durationHintMs": 13716,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "signal_cut",
+            "transition": {
+              "hint": "signal_cut",
+              "preset": "overlay_flash",
+              "durationMs": 420,
+              "startOffsetMs": 13296
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 13116
+              },
+              "exitPrep": {
+                "startOffsetMs": 13116,
+                "endOffsetMs": 13716
+              }
+            },
+            "normalizedText": {
+              "headline": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+              "subheadline": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+              "supportingPoints": [
+                "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "headline_hook"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_001_caption_01",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 1500,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_02",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 2746,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_03",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 3992,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_04",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 5238,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_05",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 6484,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_06",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 7730,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_07",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 8976,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_08",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 10222,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_09",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 11468,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_10",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 12714,
+                "durationMs": 1246
+              },
+              {
+                "groupId": "page_001_caption_11",
+                "sceneId": "scene_001",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 13960,
+                "durationMs": 1256
+              }
+            ],
+            "audioCues": [
+              {
+                "cueId": "page_001_sfx_01",
+                "type": "semantic_sfx",
+                "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "atMs": 1750,
+                "volumeDb": -12,
+                "reason": "scene emphasis"
+              }
+            ],
+            "mediaStrategy": "kinetic_typography",
+            "mediaAsset": {
+              "mode": "kinetic_typography",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_hook_blast",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_002",
+        "sceneType": "news",
+        "startMs": 15816,
+        "endMs": 31544,
+        "voiceDurationMs": 15228,
+        "pauseAfterMs": 500,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_002",
+            "sourceSceneId": "scene_002",
+            "pageType": "explainer_stack",
+            "startMs": 15816,
+            "durationMs": 15228,
+            "endMs": 31044,
+            "durationHintMs": 15228,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe",
+            "transition": {
+              "hint": "signal_wipe",
+              "preset": "wipe",
+              "durationMs": 420,
+              "startOffsetMs": 14808
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 500
+              },
+              "primaryReveal": {
+                "startOffsetMs": 500,
+                "endOffsetMs": 1400
+              },
+              "supportBeat": {
+                "startOffsetMs": 1400,
+                "endOffsetMs": 2100
+              },
+              "meaningBeat": {
+                "startOffsetMs": 2100,
+                "endOffsetMs": 14628
+              },
+              "exitPrep": {
+                "startOffsetMs": 14628,
+                "endOffsetMs": 15228
+              }
+            },
+            "normalizedText": {
+              "headline": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+              "subheadline": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+              "supportingPoints": [
+                "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "news_context"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_002_caption_01",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 15816,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_02",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 16987,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_03",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 18158,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_04",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 19329,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_05",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 20500,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_06",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 21671,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_07",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 22842,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_08",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 24013,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_09",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 25184,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_10",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 26355,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_11",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 27526,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_12",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 28697,
+                "durationMs": 1171
+              },
+              {
+                "groupId": "page_002_caption_13",
+                "sceneId": "scene_002",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 29868,
+                "durationMs": 1176
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "icon_stack",
+            "mediaAsset": {
+              "mode": "icon_stack",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_explainer_stack",
+              "motionPreset": "medium"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_003",
+        "sceneType": "explain",
+        "startMs": 31544,
+        "endMs": 48308,
+        "voiceDurationMs": 16164,
+        "pauseAfterMs": 600,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_003",
+            "sourceSceneId": "scene_003",
+            "pageType": "timeline_flow",
+            "startMs": 31544,
+            "durationMs": 16164,
+            "endMs": 47708,
+            "durationHintMs": 16164,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "medium",
+            "transitionHint": "timeline_sweep",
+            "transition": {
+              "hint": "timeline_sweep",
+              "preset": "wipe",
+              "durationMs": 420,
+              "startOffsetMs": 15744
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 500
+              },
+              "primaryReveal": {
+                "startOffsetMs": 500,
+                "endOffsetMs": 1400
+              },
+              "supportBeat": {
+                "startOffsetMs": 1400,
+                "endOffsetMs": 2100
+              },
+              "meaningBeat": {
+                "startOffsetMs": 2100,
+                "endOffsetMs": 15564
+              },
+              "exitPrep": {
+                "startOffsetMs": 15564,
+                "endOffsetMs": 16164
+              }
+            },
+            "normalizedText": {
+              "headline": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+              "subheadline": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+              "supportingPoints": [
+                "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "explainer_card"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_003_caption_01",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 31544,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_02",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 32621,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_03",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 33698,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_04",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 34775,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_05",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 35852,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_06",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 36929,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_07",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 38006,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_08",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 39083,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_09",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 40160,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_10",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 41237,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_11",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 42314,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_12",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 43391,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_13",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 44468,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_14",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 13,
+                "startMs": 45545,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_003_caption_15",
+                "sceneId": "scene_003",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 14,
+                "startMs": 46622,
+                "durationMs": 1086
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "timeline_card",
+            "mediaAsset": {
+              "mode": "timeline_card",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_timeline_flow",
+              "motionPreset": "medium"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_004",
+        "sceneType": "explain",
+        "startMs": 48308,
+        "endMs": 64208,
+        "voiceDurationMs": 15300,
+        "pauseAfterMs": 600,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_004",
+            "sourceSceneId": "scene_004",
+            "pageType": "comparison_split",
+            "startMs": 48308,
+            "durationMs": 15300,
+            "endMs": 63608,
+            "durationHintMs": 15300,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "match_cut",
+            "transition": {
+              "hint": "match_cut",
+              "preset": "slide",
+              "durationMs": 420,
+              "startOffsetMs": 14880
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 14700
+              },
+              "exitPrep": {
+                "startOffsetMs": 14700,
+                "endOffsetMs": 15300
+              }
+            },
+            "normalizedText": {
+              "headline": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+              "subheadline": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+              "supportingPoints": [
+                "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "explainer_card"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_004_caption_01",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 48308,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_02",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 49400,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_03",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 50492,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_04",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 51584,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_05",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 52676,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_06",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 53768,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_07",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 54860,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_08",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 55952,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_09",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 57044,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_10",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 58136,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_11",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 59228,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_12",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 11,
+                "startMs": 60320,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_13",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 12,
+                "startMs": 61412,
+                "durationMs": 1092
+              },
+              {
+                "groupId": "page_004_caption_14",
+                "sceneId": "scene_004",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 13,
+                "startMs": 62504,
+                "durationMs": 1104
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "split_compare",
+            "mediaAsset": {
+              "mode": "split_compare",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_comparison_split",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_005",
+        "sceneType": "important",
+        "startMs": 64208,
+        "endMs": 76405,
+        "voiceDurationMs": 11447,
+        "pauseAfterMs": 750,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_005",
+            "sourceSceneId": "scene_005",
+            "pageType": "impact_matrix",
+            "startMs": 64208,
+            "durationMs": 11447,
+            "endMs": 75655,
+            "durationHintMs": 11447,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch",
+            "transition": {
+              "hint": "hold_then_punch",
+              "preset": "fade",
+              "durationMs": 420,
+              "startOffsetMs": 11027
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 10847
+              },
+              "exitPrep": {
+                "startOffsetMs": 10847,
+                "endOffsetMs": 11447
+              }
+            },
+            "normalizedText": {
+              "headline": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+              "subheadline": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+              "supportingPoints": [
+                "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "key_takeaway"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_005_caption_01",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 64208,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_02",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 65248,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_03",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 66288,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_04",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 67328,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_05",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 68368,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_06",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 69408,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_07",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 6,
+                "startMs": 70448,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_08",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 7,
+                "startMs": 71488,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_09",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 8,
+                "startMs": 72528,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_10",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 9,
+                "startMs": 73568,
+                "durationMs": 1040
+              },
+              {
+                "groupId": "page_005_caption_11",
+                "sceneId": "scene_005",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 10,
+                "startMs": 74608,
+                "durationMs": 1047
+              }
+            ],
+            "audioCues": [
+              {
+                "cueId": "page_005_sfx_01",
+                "type": "semantic_sfx",
+                "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "atMs": 64458,
+                "volumeDb": -12,
+                "reason": "scene emphasis"
+              }
+            ],
+            "mediaStrategy": "matrix_grid",
+            "mediaAsset": {
+              "mode": "matrix_grid",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_impact_matrix",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      },
+      {
+        "sceneId": "scene_006",
+        "sceneType": "summary",
+        "startMs": 76405,
+        "endMs": 83572,
+        "voiceDurationMs": 6467,
+        "pauseAfterMs": 700,
+        "pageCount": 1,
+        "pages": [
+          {
+            "pageId": "page_006",
+            "sourceSceneId": "scene_006",
+            "pageType": "takeaway_punch",
+            "startMs": 76405,
+            "durationMs": 6467,
+            "endMs": 82872,
+            "durationHintMs": 6467,
+            "timingWeight": 1.0,
+            "narrativeRole": null,
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch",
+            "transition": {
+              "hint": "hold_then_punch",
+              "preset": "fade",
+              "durationMs": 420,
+              "startOffsetMs": 6047
+            },
+            "beats": {
+              "activation": {
+                "startOffsetMs": 0,
+                "endOffsetMs": 400
+              },
+              "primaryReveal": {
+                "startOffsetMs": 400,
+                "endOffsetMs": 1210
+              },
+              "supportBeat": {
+                "startOffsetMs": 1210,
+                "endOffsetMs": 1910
+              },
+              "meaningBeat": {
+                "startOffsetMs": 1910,
+                "endOffsetMs": 5867
+              },
+              "exitPrep": {
+                "startOffsetMs": 5867,
+                "endOffsetMs": 6467
+              }
+            },
+            "normalizedText": {
+              "headline": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+              "subheadline": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+              "supportingPoints": [
+                "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "visualEmphasis": [
+                "summary_wrapup"
+              ],
+              "captionMode": "phrase_v1"
+            },
+            "captionGroups": [
+              {
+                "groupId": "page_006_caption_01",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 0,
+                "startMs": 76405,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_006_caption_02",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 1,
+                "startMs": 77482,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_006_caption_03",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 2,
+                "startMs": 78559,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_006_caption_04",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 3,
+                "startMs": 79636,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_006_caption_05",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 4,
+                "startMs": 80713,
+                "durationMs": 1077
+              },
+              {
+                "groupId": "page_006_caption_06",
+                "sceneId": "scene_006",
+                "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+                "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+                "mode": "phrase_v1",
+                "phraseIndex": 5,
+                "startMs": 81790,
+                "durationMs": 1082
+              }
+            ],
+            "audioCues": [],
+            "mediaStrategy": "takeaway_card",
+            "mediaAsset": {
+              "mode": "takeaway_card",
+              "resolved": "pending"
+            },
+            "factSourceRefs": [],
+            "theme": {
+              "backgroundStyle": "theme_takeaway_punch",
+              "motionPreset": "high"
+            }
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "pageId": "page_001",
+        "sourceSceneId": "scene_001",
+        "pageType": "hook_blast",
+        "startMs": 1500,
+        "durationMs": 13716,
+        "endMs": 15216,
+        "durationHintMs": 13716,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut",
+        "transition": {
+          "hint": "signal_cut",
+          "preset": "overlay_flash",
+          "durationMs": 420,
+          "startOffsetMs": 13296
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 13116
+          },
+          "exitPrep": {
+            "startOffsetMs": 13116,
+            "endOffsetMs": 13716
+          }
+        },
+        "normalizedText": {
+          "headline": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+          "subheadline": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+          "supportingPoints": [
+            "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "headline_hook"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_001_caption_01",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 1500,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_02",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 2746,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_03",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 3992,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_04",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 5238,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_05",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 6484,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_06",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 7730,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_07",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 8976,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_08",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 10222,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_09",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 11468,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_10",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 12714,
+            "durationMs": 1246
+          },
+          {
+            "groupId": "page_001_caption_11",
+            "sceneId": "scene_001",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 13960,
+            "durationMs": 1256
+          }
+        ],
+        "audioCues": [
+          {
+            "cueId": "page_001_sfx_01",
+            "type": "semantic_sfx",
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "mediaStrategy": "kinetic_typography",
+        "mediaAsset": {
+          "mode": "kinetic_typography",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_hook_blast",
+          "motionPreset": "high"
+        }
+      },
+      {
+        "pageId": "page_002",
+        "sourceSceneId": "scene_002",
+        "pageType": "explainer_stack",
+        "startMs": 15816,
+        "durationMs": 15228,
+        "endMs": 31044,
+        "durationHintMs": 15228,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe",
+        "transition": {
+          "hint": "signal_wipe",
+          "preset": "wipe",
+          "durationMs": 420,
+          "startOffsetMs": 14808
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 500
+          },
+          "primaryReveal": {
+            "startOffsetMs": 500,
+            "endOffsetMs": 1400
+          },
+          "supportBeat": {
+            "startOffsetMs": 1400,
+            "endOffsetMs": 2100
+          },
+          "meaningBeat": {
+            "startOffsetMs": 2100,
+            "endOffsetMs": 14628
+          },
+          "exitPrep": {
+            "startOffsetMs": 14628,
+            "endOffsetMs": 15228
+          }
+        },
+        "normalizedText": {
+          "headline": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+          "subheadline": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+          "supportingPoints": [
+            "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "news_context"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_002_caption_01",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 15816,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_02",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 16987,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_03",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 18158,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_04",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 19329,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_05",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 20500,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_06",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 21671,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_07",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 22842,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_08",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 24013,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_09",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 25184,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_10",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 26355,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_11",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 27526,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_12",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 28697,
+            "durationMs": 1171
+          },
+          {
+            "groupId": "page_002_caption_13",
+            "sceneId": "scene_002",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 29868,
+            "durationMs": 1176
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "icon_stack",
+        "mediaAsset": {
+          "mode": "icon_stack",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_explainer_stack",
+          "motionPreset": "medium"
+        }
+      },
+      {
+        "pageId": "page_003",
+        "sourceSceneId": "scene_003",
+        "pageType": "timeline_flow",
+        "startMs": 31544,
+        "durationMs": 16164,
+        "endMs": 47708,
+        "durationHintMs": 16164,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep",
+        "transition": {
+          "hint": "timeline_sweep",
+          "preset": "wipe",
+          "durationMs": 420,
+          "startOffsetMs": 15744
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 500
+          },
+          "primaryReveal": {
+            "startOffsetMs": 500,
+            "endOffsetMs": 1400
+          },
+          "supportBeat": {
+            "startOffsetMs": 1400,
+            "endOffsetMs": 2100
+          },
+          "meaningBeat": {
+            "startOffsetMs": 2100,
+            "endOffsetMs": 15564
+          },
+          "exitPrep": {
+            "startOffsetMs": 15564,
+            "endOffsetMs": 16164
+          }
+        },
+        "normalizedText": {
+          "headline": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+          "subheadline": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+          "supportingPoints": [
+            "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "explainer_card"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_003_caption_01",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 31544,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_02",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 32621,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_03",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 33698,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_04",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 34775,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_05",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 35852,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_06",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 36929,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_07",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 38006,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_08",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 39083,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_09",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 40160,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_10",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 41237,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_11",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 42314,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_12",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 43391,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_13",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 44468,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_14",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 13,
+            "startMs": 45545,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_003_caption_15",
+            "sceneId": "scene_003",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 14,
+            "startMs": 46622,
+            "durationMs": 1086
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "timeline_card",
+        "mediaAsset": {
+          "mode": "timeline_card",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_timeline_flow",
+          "motionPreset": "medium"
+        }
+      },
+      {
+        "pageId": "page_004",
+        "sourceSceneId": "scene_004",
+        "pageType": "comparison_split",
+        "startMs": 48308,
+        "durationMs": 15300,
+        "endMs": 63608,
+        "durationHintMs": 15300,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "match_cut",
+        "transition": {
+          "hint": "match_cut",
+          "preset": "slide",
+          "durationMs": 420,
+          "startOffsetMs": 14880
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 14700
+          },
+          "exitPrep": {
+            "startOffsetMs": 14700,
+            "endOffsetMs": 15300
+          }
+        },
+        "normalizedText": {
+          "headline": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+          "subheadline": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+          "supportingPoints": [
+            "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "explainer_card"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_004_caption_01",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 48308,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_02",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 49400,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_03",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 50492,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_04",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 51584,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_05",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 52676,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_06",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 53768,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_07",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 54860,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_08",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 55952,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_09",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 57044,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_10",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 58136,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_11",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 59228,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_12",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 11,
+            "startMs": 60320,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_13",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 12,
+            "startMs": 61412,
+            "durationMs": 1092
+          },
+          {
+            "groupId": "page_004_caption_14",
+            "sceneId": "scene_004",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 13,
+            "startMs": 62504,
+            "durationMs": 1104
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "split_compare",
+        "mediaAsset": {
+          "mode": "split_compare",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_comparison_split",
+          "motionPreset": "high"
+        }
+      },
+      {
+        "pageId": "page_005",
+        "sourceSceneId": "scene_005",
+        "pageType": "impact_matrix",
+        "startMs": 64208,
+        "durationMs": 11447,
+        "endMs": 75655,
+        "durationHintMs": 11447,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch",
+        "transition": {
+          "hint": "hold_then_punch",
+          "preset": "fade",
+          "durationMs": 420,
+          "startOffsetMs": 11027
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 10847
+          },
+          "exitPrep": {
+            "startOffsetMs": 10847,
+            "endOffsetMs": 11447
+          }
+        },
+        "normalizedText": {
+          "headline": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+          "subheadline": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+          "supportingPoints": [
+            "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "key_takeaway"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_005_caption_01",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 64208,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_02",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 65248,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_03",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 66288,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_04",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 67328,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_05",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 68368,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_06",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 69408,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_07",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 6,
+            "startMs": 70448,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_08",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 7,
+            "startMs": 71488,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_09",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 8,
+            "startMs": 72528,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_10",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 9,
+            "startMs": 73568,
+            "durationMs": 1040
+          },
+          {
+            "groupId": "page_005_caption_11",
+            "sceneId": "scene_005",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 10,
+            "startMs": 74608,
+            "durationMs": 1047
+          }
+        ],
+        "audioCues": [
+          {
+            "cueId": "page_005_sfx_01",
+            "type": "semantic_sfx",
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 64458,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "mediaStrategy": "matrix_grid",
+        "mediaAsset": {
+          "mode": "matrix_grid",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_impact_matrix",
+          "motionPreset": "high"
+        }
+      },
+      {
+        "pageId": "page_006",
+        "sourceSceneId": "scene_006",
+        "pageType": "takeaway_punch",
+        "startMs": 76405,
+        "durationMs": 6467,
+        "endMs": 82872,
+        "durationHintMs": 6467,
+        "timingWeight": 1.0,
+        "narrativeRole": null,
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch",
+        "transition": {
+          "hint": "hold_then_punch",
+          "preset": "fade",
+          "durationMs": 420,
+          "startOffsetMs": 6047
+        },
+        "beats": {
+          "activation": {
+            "startOffsetMs": 0,
+            "endOffsetMs": 400
+          },
+          "primaryReveal": {
+            "startOffsetMs": 400,
+            "endOffsetMs": 1210
+          },
+          "supportBeat": {
+            "startOffsetMs": 1210,
+            "endOffsetMs": 1910
+          },
+          "meaningBeat": {
+            "startOffsetMs": 1910,
+            "endOffsetMs": 5867
+          },
+          "exitPrep": {
+            "startOffsetMs": 5867,
+            "endOffsetMs": 6467
+          }
+        },
+        "normalizedText": {
+          "headline": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+          "subheadline": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+          "supportingPoints": [
+            "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "visualEmphasis": [
+            "summary_wrapup"
+          ],
+          "captionMode": "phrase_v1"
+        },
+        "captionGroups": [
+          {
+            "groupId": "page_006_caption_01",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 0,
+            "startMs": 76405,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_006_caption_02",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 1,
+            "startMs": 77482,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_006_caption_03",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 2,
+            "startMs": 78559,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_006_caption_04",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 3,
+            "startMs": 79636,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_006_caption_05",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 4,
+            "startMs": 80713,
+            "durationMs": 1077
+          },
+          {
+            "groupId": "page_006_caption_06",
+            "sceneId": "scene_006",
+            "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+            "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+            "mode": "phrase_v1",
+            "phraseIndex": 5,
+            "startMs": 81790,
+            "durationMs": 1082
+          }
+        ],
+        "audioCues": [],
+        "mediaStrategy": "takeaway_card",
+        "mediaAsset": {
+          "mode": "takeaway_card",
+          "resolved": "pending"
+        },
+        "factSourceRefs": [],
+        "theme": {
+          "backgroundStyle": "theme_takeaway_punch",
+          "motionPreset": "high"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    },
+    "segments": [
+      {
+        "sceneId": "scene_001",
+        "sceneType": "hook",
+        "startMs": 1500,
+        "endMs": 15816,
+        "spokenText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.",
+        "screenText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừ...",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+          "durationMs": 13716
+        },
+        "pauseAfterMs": 600,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 11
+        },
+        "visual": {
+          "component": "HookBlastPage",
+          "backgroundStyle": "gradient_hook_fire",
+          "animationPreset": "shock_zoom",
+          "headlineText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+          "bodyText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+          "visualRole": [
+            "headline_hook"
+          ],
+          "importance": "high",
+          "supportingPoints": [
+            "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "signal_cut"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_001",
+            "sourceSceneId": "scene_001",
+            "pageType": "hook_blast",
+            "durationMs": 13716,
+            "visual": {
+              "component": "HookBlastPage",
+              "backgroundStyle": "gradient_hook_fire",
+              "animationPreset": "shock_zoom",
+              "headlineText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+              "bodyText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+              "visualRole": [
+                "headline_hook"
+              ],
+              "importance": "high",
+              "supportingPoints": [
+                "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "signal_cut"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [
+              {
+                "id": "sfx_highlight_happy_bells_bright_3s_001",
+                "group": "sfx",
+                "category": "highlight",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "title": "Happy bells notification",
+                "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+                "best_for": [
+                  "key_fact",
+                  "success_popup",
+                  "light_highlight"
+                ],
+                "avoid_for": [
+                  "sad_story",
+                  "spiritual_scene"
+                ],
+                "mood": [
+                  "bright",
+                  "happy",
+                  "clean"
+                ],
+                "energy": "medium",
+                "duration_ms": 3025,
+                "loopable": false,
+                "recommended_volume_db": -12,
+                "source_name": "Mixkit",
+                "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+                "license": "Mixkit Sound Effects Free License",
+                "attribution_required": false,
+                "downloaded_at": "2026-04-30",
+                "verified_at": "2026-04-30",
+                "tags": [
+                  "highlight",
+                  "bells",
+                  "success"
+                ],
+                "compatible_scene_types": [
+                  "key_fact",
+                  "success_popup"
+                ],
+                "status": "approved"
+              }
+            ],
+            "ambience": []
+          },
+          "highlightSfx": [
+            {
+              "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "atMs": 1750,
+              "volumeDb": -12,
+              "reason": "scene emphasis"
+            }
+          ],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_002",
+        "sceneType": "news",
+        "startMs": 15816,
+        "endMs": 31544,
+        "spokenText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất. Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.",
+        "screenText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạ...",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+          "durationMs": 15228
+        },
+        "pauseAfterMs": 500,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 13
+        },
+        "visual": {
+          "component": "ExplainerStackPage",
+          "backgroundStyle": "gradient_explainer_grid",
+          "animationPreset": "stack_reveal",
+          "headlineText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+          "bodyText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+          "visualRole": [
+            "news_context"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "medium",
+          "transitionHint": "signal_wipe"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_002",
+            "sourceSceneId": "scene_002",
+            "pageType": "explainer_stack",
+            "durationMs": 15228,
+            "visual": {
+              "component": "ExplainerStackPage",
+              "backgroundStyle": "gradient_explainer_grid",
+              "animationPreset": "stack_reveal",
+              "headlineText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+              "bodyText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+              "visualRole": [
+                "news_context"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "medium",
+              "transitionHint": "signal_wipe"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_003",
+        "sceneType": "explain",
+        "startMs": 31544,
+        "endMs": 48308,
+        "spokenText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn, thay vì bạn phải tự mò lại thông tin rời rạc. Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.",
+        "screenText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu...",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+          "durationMs": 16164
+        },
+        "pauseAfterMs": 600,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 15
+        },
+        "visual": {
+          "component": "TimelineFlowPage",
+          "backgroundStyle": "gradient_timeline_blue",
+          "animationPreset": "timeline_sweep",
+          "headlineText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+          "bodyText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+          "visualRole": [
+            "explainer_card"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "medium",
+          "transitionHint": "timeline_sweep"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_003",
+            "sourceSceneId": "scene_003",
+            "pageType": "timeline_flow",
+            "durationMs": 16164,
+            "visual": {
+              "component": "TimelineFlowPage",
+              "backgroundStyle": "gradient_timeline_blue",
+              "animationPreset": "timeline_sweep",
+              "headlineText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+              "bodyText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+              "visualRole": [
+                "explainer_card"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "medium",
+              "transitionHint": "timeline_sweep"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_004",
+        "sceneType": "explain",
+        "startMs": 48308,
+        "endMs": 64208,
+        "spokenText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa, mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.",
+        "screenText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu....",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+          "durationMs": 15300
+        },
+        "pauseAfterMs": 600,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 14
+        },
+        "visual": {
+          "component": "ComparisonSplitPage",
+          "backgroundStyle": "gradient_conflict_split",
+          "animationPreset": "split_reveal",
+          "headlineText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+          "bodyText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+          "visualRole": [
+            "explainer_card"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "match_cut"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_004",
+            "sourceSceneId": "scene_004",
+            "pageType": "comparison_split",
+            "durationMs": 15300,
+            "visual": {
+              "component": "ComparisonSplitPage",
+              "backgroundStyle": "gradient_conflict_split",
+              "animationPreset": "split_reveal",
+              "headlineText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+              "bodyText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+              "visualRole": [
+                "explainer_card"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "match_cut"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_005",
+        "sceneType": "important",
+        "startMs": 64208,
+        "endMs": 76405,
+        "spokenText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?",
+        "screenText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu A...",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+          "durationMs": 11447
+        },
+        "pauseAfterMs": 750,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 11
+        },
+        "visual": {
+          "component": "ImpactMatrixPage",
+          "backgroundStyle": "gradient_impact_alert",
+          "animationPreset": "impact_flash",
+          "headlineText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+          "bodyText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+          "visualRole": [
+            "key_takeaway"
+          ],
+          "importance": "high",
+          "supportingPoints": [
+            "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "hold_then_punch"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_005",
+            "sourceSceneId": "scene_005",
+            "pageType": "impact_matrix",
+            "durationMs": 11447,
+            "visual": {
+              "component": "ImpactMatrixPage",
+              "backgroundStyle": "gradient_impact_alert",
+              "animationPreset": "impact_flash",
+              "headlineText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+              "bodyText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+              "visualRole": [
+                "key_takeaway"
+              ],
+              "importance": "high",
+              "supportingPoints": [
+                "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "hold_then_punch"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [
+              {
+                "id": "sfx_highlight_happy_bells_bright_3s_001",
+                "group": "sfx",
+                "category": "highlight",
+                "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+                "title": "Happy bells notification",
+                "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+                "best_for": [
+                  "key_fact",
+                  "success_popup",
+                  "light_highlight"
+                ],
+                "avoid_for": [
+                  "sad_story",
+                  "spiritual_scene"
+                ],
+                "mood": [
+                  "bright",
+                  "happy",
+                  "clean"
+                ],
+                "energy": "medium",
+                "duration_ms": 3025,
+                "loopable": false,
+                "recommended_volume_db": -12,
+                "source_name": "Mixkit",
+                "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+                "license": "Mixkit Sound Effects Free License",
+                "attribution_required": false,
+                "downloaded_at": "2026-04-30",
+                "verified_at": "2026-04-30",
+                "tags": [
+                  "highlight",
+                  "bells",
+                  "success"
+                ],
+                "compatible_scene_types": [
+                  "key_fact",
+                  "success_popup"
+                ],
+                "status": "approved"
+              }
+            ],
+            "ambience": []
+          },
+          "highlightSfx": [
+            {
+              "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "atMs": 64458,
+              "volumeDb": -12,
+              "reason": "scene emphasis"
+            }
+          ],
+          "ambience": []
+        }
+      },
+      {
+        "sceneId": "scene_006",
+        "sceneType": "summary",
+        "startMs": 76405,
+        "endMs": 83572,
+        "spokenText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.",
+        "screenText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc...",
+        "voice": {
+          "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.mp3",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+          "durationMs": 6467
+        },
+        "pauseAfterMs": 700,
+        "captions": {
+          "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+          "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+          "mode": "phrase_v1",
+          "phraseCount": 6
+        },
+        "visual": {
+          "component": "TakeawayPunchPage",
+          "backgroundStyle": "gradient_summary_gold",
+          "animationPreset": "resolve_glow",
+          "headlineText": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+          "bodyText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+          "visualRole": [
+            "summary_wrapup"
+          ],
+          "importance": "medium",
+          "supportingPoints": [
+            "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+          ],
+          "keyStat": "",
+          "quoteText": "",
+          "motionEnergy": "high",
+          "transitionHint": "hold_then_punch"
+        },
+        "pageVisuals": [
+          {
+            "pageId": "page_006",
+            "sourceSceneId": "scene_006",
+            "pageType": "takeaway_punch",
+            "durationMs": 6467,
+            "visual": {
+              "component": "TakeawayPunchPage",
+              "backgroundStyle": "gradient_summary_gold",
+              "animationPreset": "resolve_glow",
+              "headlineText": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+              "bodyText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+              "visualRole": [
+                "summary_wrapup"
+              ],
+              "importance": "medium",
+              "supportingPoints": [
+                "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+              ],
+              "keyStat": "",
+              "quoteText": "",
+              "motionEnergy": "high",
+              "transitionHint": "hold_then_punch"
+            }
+          }
+        ],
+        "audio": {
+          "sceneSelection": {
+            "backgroundMusic": {
+              "id": "bgm_news_curiosity_clean_100s_001",
+              "group": "bgm",
+              "category": "news",
+              "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+              "title": "Curiosity",
+              "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+              "best_for": [
+                "daily_ai_news",
+                "tech_explainer",
+                "news_segment"
+              ],
+              "avoid_for": [
+                "meditation_reflection",
+                "sad_story"
+              ],
+              "mood": [
+                "clean",
+                "curious",
+                "modern"
+              ],
+              "energy": "medium",
+              "duration_ms": 100180,
+              "loopable": true,
+              "recommended_volume_db": -22,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+              "license": "Mixkit Stock Music Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "news",
+                "tech",
+                "clean"
+              ],
+              "compatible_scene_types": [
+                "daily_ai_news",
+                "tech_explainer"
+              ],
+              "status": "approved",
+              "duck_under_voice_db": -24
+            },
+            "highlightSfx": [],
+            "ambience": []
+          },
+          "highlightSfx": [],
+          "ambience": []
+        }
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 15816,
+      "spokenText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.",
+      "screenText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừ...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+        "durationMs": 13716
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_001_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 11
+      },
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+        "bodyText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_001",
+          "sourceSceneId": "scene_001",
+          "pageType": "hook_blast",
+          "durationMs": 13716,
+          "visual": {
+            "component": "HookBlastPage",
+            "backgroundStyle": "gradient_hook_fire",
+            "animationPreset": "shock_zoom",
+            "headlineText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn…",
+            "bodyText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năn…",
+            "visualRole": [
+              "headline_hook"
+            ],
+            "importance": "high",
+            "supportingPoints": [
+              "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thả…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "signal_cut"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 15816,
+      "endMs": 31544,
+      "spokenText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất. Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.",
+      "screenText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạ...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+        "durationMs": 15228
+      },
+      "pauseAfterMs": 500,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_002_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 13
+      },
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+        "bodyText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_002",
+          "sourceSceneId": "scene_002",
+          "pageType": "explainer_stack",
+          "durationMs": 15228,
+          "visual": {
+            "component": "ExplainerStackPage",
+            "backgroundStyle": "gradient_explainer_grid",
+            "animationPreset": "stack_reveal",
+            "headlineText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ…",
+            "bodyText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ n…",
+            "visualRole": [
+              "news_context"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "medium",
+            "transitionHint": "signal_wipe"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 31544,
+      "endMs": 48308,
+      "spokenText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn, thay vì bạn phải tự mò lại thông tin rời rạc. Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.",
+      "screenText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+        "durationMs": 16164
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_003_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 15
+      },
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+        "bodyText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_003",
+          "sourceSceneId": "scene_003",
+          "pageType": "timeline_flow",
+          "durationMs": 16164,
+          "visual": {
+            "component": "TimelineFlowPage",
+            "backgroundStyle": "gradient_timeline_blue",
+            "animationPreset": "timeline_sweep",
+            "headlineText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể,…",
+            "bodyText": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Driv…",
+            "visualRole": [
+              "explainer_card"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ t…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "medium",
+            "transitionHint": "timeline_sweep"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "explain",
+      "startMs": 48308,
+      "endMs": 64208,
+      "spokenText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa, mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.",
+      "screenText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu....",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+        "durationMs": 15300
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_004_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 14
+      },
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+        "bodyText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_004",
+          "sourceSceneId": "scene_004",
+          "pageType": "comparison_split",
+          "durationMs": 15300,
+          "visual": {
+            "component": "ComparisonSplitPage",
+            "backgroundStyle": "gradient_conflict_split",
+            "animationPreset": "split_reveal",
+            "headlineText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi…",
+            "bodyText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cá…",
+            "visualRole": [
+              "explainer_card"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội du…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "match_cut"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "important",
+      "startMs": 64208,
+      "endMs": 76405,
+      "spokenText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?",
+      "screenText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu A...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+        "durationMs": 11447
+      },
+      "pauseAfterMs": 750,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_005_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 11
+      },
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+        "bodyText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_005",
+          "sourceSceneId": "scene_005",
+          "pageType": "impact_matrix",
+          "durationMs": 11447,
+          "visual": {
+            "component": "ImpactMatrixPage",
+            "backgroundStyle": "gradient_impact_alert",
+            "animationPreset": "impact_flash",
+            "headlineText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản…",
+            "bodyText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt…",
+            "visualRole": [
+              "key_takeaway"
+            ],
+            "importance": "high",
+            "supportingPoints": [
+              "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc tron…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 64458,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneType": "summary",
+      "startMs": 76405,
+      "endMs": 83572,
+      "spokenText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.",
+      "screenText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+        "durationMs": 6467
+      },
+      "pauseAfterMs": 700,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\captions\\scene_006_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_006.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+        "bodyText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      },
+      "pageVisuals": [
+        {
+          "pageId": "page_006",
+          "sourceSceneId": "scene_006",
+          "pageType": "takeaway_punch",
+          "durationMs": 6467,
+          "visual": {
+            "component": "TakeawayPunchPage",
+            "backgroundStyle": "gradient_summary_gold",
+            "animationPreset": "resolve_glow",
+            "headlineText": "Đây là ranh giới mà cả người dùng lẫn các công ty c…",
+            "bodyText": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn…",
+            "visualRole": [
+              "summary_wrapup"
+            ],
+            "importance": "medium",
+            "supportingPoints": [
+              "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ…"
+            ],
+            "keyStat": "",
+            "quoteText": "",
+            "motionEnergy": "high",
+            "transitionHint": "hold_then_punch"
+          }
+        }
+      ],
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output\\videos\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\final.mp4",
+    "metadataPath": "output\\videos\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\metadata.json"
+  }
+}

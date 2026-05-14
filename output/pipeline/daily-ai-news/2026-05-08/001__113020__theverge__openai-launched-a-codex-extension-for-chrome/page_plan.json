@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "planner": {
+    "type": "page_plan_fallback",
+    "source": "heuristic_scene_mapping"
+  },
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationHintMs": 5000,
+      "timingWeight": 1.0,
+      "headline": "OpenAI ra Codex",
+      "subheadline": "OpenAI vừa ra mắt tiện ích mở rộng Codex cho Chrome, đánh dấu bước tiến đáng chú ý trong cách AI hỗ trợ công…",
+      "supportingPoints": [
+        "OpenAI ra Codex",
+        "Tiện ích mới cho Chrome",
+        "Bước tiến AI lớn"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "headline_hook",
+        "curiosity_gap"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "signal_cut",
+      "mediaStrategy": "kinetic_typography",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Trước đây rắc rối",
+      "subheadline": "Dùng AI hỗ trợ trên trình duyệt trước đây đòi hỏi chuyển qua lại giữa các cửa sổ, sao chép dữ liệu rồi dán kế…",
+      "supportingPoints": [
+        "Chuyển cửa sổ liên tục",
+        "Sao chép dữ liệu thủ công",
+        "Gián đoạn dòng suy nghĩ"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "news_context",
+        "clarity"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_002",
+          "label": "claim_002"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Vào môi trường thật",
+      "subheadline": "Codex trực tiếp truy cập và thao tác bên trong các trang web đã đăng nhập, hoạt động với đầy đủ quyền và dữ l…",
+      "supportingPoints": [
+        "Truy cập trực tiếp trang web",
+        "Đầy đủ quyền truy cập",
+        "Không phải bản sao giả lập"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "explainer_card",
+        "tension_build"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "match_cut",
+      "mediaStrategy": "split_compare",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_003",
+          "label": "claim_003"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Nhóm tab riêng biệt",
+      "subheadline": "Codex hoạt động trong nhóm tab riêng biệt theo tác vụ, giúp đọc email, soạn Google Docs, quản lý Sheets cùng…",
+      "supportingPoints": [
+        "Hoạt động nhóm tab riêng",
+        "Nhiều app cùng lúc",
+        "Không gián đoạn tab"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "evidence_card",
+        "credibility"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_004",
+          "label": "claim_004"
+        },
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Quyền riêng tư bị đe dọa",
+      "subheadline": "Tính năng này đặt ra câu hỏi lớn về quyền riêng tư khi AI có thể đi sâu vào tài khoản cá nhân và công việc củ…",
+      "supportingPoints": [
+        "Câu hỏi về quyền riêng tư",
+        "AI vào sâu tài khoản",
+        "Giới hạn truy cập mờ"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "key_takeaway",
+        "conflict"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "match_cut",
+      "mediaStrategy": "split_compare",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_006",
+          "label": "claim_006"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Cần cài thêm plugin",
+      "subheadline": "Để Codex trên Chrome hoạt động, người dùng cần cài đặt thêm plugin dành cho Codex trên trình duyệt.",
+      "supportingPoints": [
+        "Plugin bắt buộc phải cài",
+        "Codex tương tác trực tiếp trình duyệt",
+        "Bước cài đặt cần thiết"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "evidence_card",
+        "proof"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_012",
+          "label": "claim_012"
+        },
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "AI nhập vai thật sự",
+      "subheadline": "Điều này mở ra tương lai AI không còn đứng ngoài cuộc chơi mà thực sự nhập vai vào không gian làm việc số của…",
+      "supportingPoints": [
+        "AI thực sự nhập vai",
+        "Không còn đứng ngoài",
+        "Phần không thể thiếu"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "key_takeaway",
+        "surprise"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "matrix_grid",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_005",
+          "label": "claim_005"
+        },
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Nhiều tác vụ cùng lúc",
+      "subheadline": "Thiết kế nhóm tab theo tác vụ giúp giữ các tab đang dùng không bị gián đoạn, xử lý nhiều công việc trong cùng…",
+      "supportingPoints": [
+        "Giữ tab không gián đoạn",
+        "Xử lý nhiều việc cùng lúc",
+        "Không cần chuyển đổi liên tục"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "implication_card",
+        "meaning"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_011",
+          "label": "claim_011"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "takeaway_punch",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "AI thành cộng sự thật",
+      "subheadline": "Tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là công cụ hỏi đá…",
+      "supportingPoints": [
+        "AI thành cộng sự thật",
+        "Thay đổi cách làm việc",
+        "Không còn chỉ hỏi đáp"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "payoff_card",
+        "impact"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "takeaway_card",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "claim",
+          "refId": "claim_006",
+          "label": "claim_006"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Codex chính thức ra mắt",
+      "subheadline": "OpenAI đưa Codex lên Chrome, tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trong không gian l…",
+      "supportingPoints": [
+        "Codex chính thức ra mắt",
+        "OpenAI đổ bộ Chrome",
+        "AI nhập không gian số"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "summary_wrapup",
+        "reflection"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "takeaway_card",
+      "factSourceRefs": [
+        {
+          "type": "claim",
+          "refId": "claim_001",
+          "label": "claim_001"
+        },
+        {
+          "type": "context",
+          "refId": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+          "label": "theverge"
+        }
+      ]
+    }
+  ]
+}

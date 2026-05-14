@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "articleTitle": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+  "sourceArticleUrl": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 113,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 170,
+      "tags": [
+        "research",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now \"the primary driver of our revenue and earnings growth,\" according to CEO Lisa Su",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 117,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now \"the primary driver of our revenue and earnings growth,\" according to CEO Lisa Su"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 132,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 131,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 130,
+      "tags": [
+        "consequence",
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "statement",
+      "sourceText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 111,
+      "tags": [
+        "contrast",
+        "question",
+        "research",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 65,
+      "tags": [
+        "contrast",
+        "question",
+        "research",
+        "safety"
+      ],
+      "unitType": "clause",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 126,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Hôm nay có một tin AI nổi bật đến từ The Verge",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 71,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Hôm nay có một tin AI nổi bật đến từ The Verge"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 90,
+      "tags": [
+        "research"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 91,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new"
+    }
+  ]
+}

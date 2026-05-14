@@ -1,0 +1,64 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điểm chốt là thế này: Musk xây thương hiệu an toàn AI, nhưng câu hỏi lớn nhất lại quay về chính xAI.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điểm chốt là thế này:",
+      "lines": [
+        "Điểm chốt là thế này:"
+      ],
+      "startMs": 0,
+      "endMs": 1495,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Musk xây thương hiệu an toàn AI,",
+      "lines": [
+        "Musk xây thương",
+        "hiệu an toàn AI,"
+      ],
+      "startMs": 1495,
+      "endMs": 3782,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhưng câu hỏi lớn nhất",
+      "lines": [
+        "nhưng câu hỏi lớn nhất"
+      ],
+      "startMs": 3782,
+      "endMs": 5365,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "lại quay về chính xAI.",
+      "lines": [
+        "lại quay về chính xAI."
+      ],
+      "startMs": 5365,
+      "endMs": 6948,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

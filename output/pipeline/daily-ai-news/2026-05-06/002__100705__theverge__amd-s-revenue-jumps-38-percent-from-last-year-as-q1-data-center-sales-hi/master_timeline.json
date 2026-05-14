@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "video": {
+    "videoId": "daily-ai-news-2026-05-06-002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi",
+    "runStem": "002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi",
+    "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+    "format": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "language": "vi-VN",
+    "totalDurationMs": 92058
+  },
+  "article": {
+    "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+    "url": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+    "source": "theverge",
+    "publishedAt": "2026-05-06T00:04:59+00:00",
+    "score": 9.7,
+    "summary": "Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE), to help close the performance gap with GPUs. Its client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles. [Link: AMD Reports First Quarter 2026 Financial Results | https"
+  },
+  "globalAudio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 13327,
+      "spokenText": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion..",
+      "screenText": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất tron...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.srt",
+        "durationMs": 11227
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_001_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 7
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất tron...",
+        "bodyText": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion..",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 13327,
+      "endMs": 25948,
+      "spokenText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+      "screenText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thốn...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.srt",
+        "durationMs": 12121
+      },
+      "pauseAfterMs": 500,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_002_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 11
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thốn...",
+        "bodyText": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 25948,
+      "endMs": 43828,
+      "spokenText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....",
+      "screenText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data cent...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.srt",
+        "durationMs": 17280
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_003_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 10
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data cent...",
+        "bodyText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "explain",
+      "startMs": 43828,
+      "endMs": 59836,
+      "spokenText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng. Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung.",
+      "screenText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu ch...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.srt",
+        "durationMs": 15408
+      },
+      "pauseAfterMs": 600,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_004_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 13
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu ch...",
+        "bodyText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng. Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung.",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "important",
+      "startMs": 59836,
+      "endMs": 73366,
+      "spokenText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.",
+      "screenText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.srt",
+        "durationMs": 12780
+      },
+      "pauseAfterMs": 750,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_005_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 13
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn...",
+        "bodyText": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 60086,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneType": "summary",
+      "startMs": 73366,
+      "endMs": 91058,
+      "spokenText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới. Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+      "screenText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách...",
+      "voice": {
+        "file": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.mp3",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.srt",
+        "durationMs": 16992
+      },
+      "pauseAfterMs": 700,
+      "captions": {
+        "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\captions\\scene_006_caption.json",
+        "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_006.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 15
+      },
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách...",
+        "bodyText": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới. Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output\\videos\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\final.mp4",
+    "metadataPath": "output\\videos\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\metadata.json"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+  "url": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+  "source": "theverge",
+  "publishedAt": "2026-05-06T00:04:59+00:00",
+  "summary": "Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE), to help close the performance gap with GPUs. Its client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles. [Link: AMD Reports First Quarter 2026 Financial Results | https",
+  "content": "Chip race: Microsoft, Meta, Google, and Nvidia battle it out for AI chip supremacy Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su . AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE) , to help close the performance gap with GPUs. Its client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles. [ Advanced Micro Devices, Inc. ]",
+  "raw": {
+    "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+    "link": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+    "published": "2026-05-06T00:04:59+00:00",
+    "summary": "Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE), to help close the performance gap with GPUs. Its client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles. [Link: AMD Reports First Quarter 2026 Financial Results | https://ir.amd.com/news-events/press-releases/detail/1284/amd-reports-first-quarter-2026-financial-results | Advanced Micro Devices, Inc.]",
+    "content": [
+      {
+        "value": "Chip race: Microsoft, Meta, Google, and Nvidia battle it out for AI chip supremacy\n\nData center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su . AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new instruction set, AI Compute Extensions (ACE) , to help close the performance gap with GPUs.\n\nIts client and gaming revenue grew 23 percent to $3.6 billion despite lower “semi-custom revenue” for devices like game consoles.\n\n[ Advanced Micro Devices, Inc. ]\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 9.7,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.5,
+    "ai_relevance": 1.2,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.0,
+    "same_story": false,
+    "matched_title": null
+  }
+}

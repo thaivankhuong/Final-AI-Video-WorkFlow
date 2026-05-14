@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều gì đang thực sự",
+      "lines": [
+        "Điều gì đang thực sự"
+      ],
+      "startMs": 0,
+      "endMs": 1146,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "diễn ra quanh chuyện này:",
+      "lines": [
+        "diễn ra quanh chuyện này:"
+      ],
+      "startMs": 1146,
+      "endMs": 2650,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Bạn có bao giờ nhận",
+      "lines": [
+        "Bạn có bao giờ nhận"
+      ],
+      "startMs": 2650,
+      "endMs": 3725,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "ra rằng những chiếc áo,",
+      "lines": [
+        "ra rằng những chiếc áo,"
+      ],
+      "startMs": 3725,
+      "endMs": 5086,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "những đôi giày hay",
+      "lines": [
+        "những đôi giày hay"
+      ],
+      "startMs": 5086,
+      "endMs": 6161,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "túi xách từ các?",
+      "lines": [
+        "túi xách từ các?"
+      ],
+      "startMs": 6161,
+      "endMs": 7092,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

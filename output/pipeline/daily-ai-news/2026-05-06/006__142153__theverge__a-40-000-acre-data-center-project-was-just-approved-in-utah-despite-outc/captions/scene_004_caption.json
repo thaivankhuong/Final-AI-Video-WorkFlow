@@ -1,0 +1,207 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Họ lo ngại không",
+      "lines": [
+        "Họ lo ngại không"
+      ],
+      "startMs": 0,
+      "endMs": 319,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "phải về việc có một",
+      "lines": [
+        "phải về việc có một"
+      ],
+      "startMs": 319,
+      "endMs": 687,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trung tâm dữ liệu lớn,",
+      "lines": [
+        "trung tâm dữ liệu lớn,"
+      ],
+      "startMs": 687,
+      "endMs": 1129,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mà về tác động thực sự",
+      "lines": [
+        "mà về tác động thực sự"
+      ],
+      "startMs": 1129,
+      "endMs": 1546,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "khi một cơ sở",
+      "lines": [
+        "khi một cơ sở"
+      ],
+      "startMs": 1546,
+      "endMs": 1791,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 6,
+      "text": "duy nhất tiêu thụ",
+      "lines": [
+        "duy nhất tiêu thụ"
+      ],
+      "startMs": 1791,
+      "endMs": 2134,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 7,
+      "text": "nhiều điện hơn cả bang.",
+      "lines": [
+        "nhiều điện hơn cả bang."
+      ],
+      "startMs": 2134,
+      "endMs": 2600,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 8,
+      "text": "Đó là câu hỏi về",
+      "lines": [
+        "Đó là câu hỏi về"
+      ],
+      "startMs": 2600,
+      "endMs": 2894,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 9,
+      "text": "nguồn năng lượng từ đâu,",
+      "lines": [
+        "nguồn năng lượng từ đâu,"
+      ],
+      "startMs": 2894,
+      "endMs": 3385,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 10,
+      "text": "hệ thống điện có",
+      "lines": [
+        "hệ thống điện có"
+      ],
+      "startMs": 3385,
+      "endMs": 3704,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 11,
+      "text": "đáp ứng nổi không,",
+      "lines": [
+        "đáp ứng nổi không,"
+      ],
+      "startMs": 3704,
+      "endMs": 4072,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 12,
+      "text": "và quan trọng hơn,",
+      "lines": [
+        "và quan trọng hơn,"
+      ],
+      "startMs": 4072,
+      "endMs": 4440,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 13,
+      "text": "điều gì sẽ xảy",
+      "lines": [
+        "điều gì sẽ xảy"
+      ],
+      "startMs": 4440,
+      "endMs": 4710,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 14,
+      "text": "ra với hóa đơn",
+      "lines": [
+        "ra với hóa đơn"
+      ],
+      "startMs": 4710,
+      "endMs": 4980,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 15,
+      "text": "tiền điện của người dân",
+      "lines": [
+        "tiền điện của người dân"
+      ],
+      "startMs": 4980,
+      "endMs": 5446,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 16,
+      "text": "khi nhu cầu tăng vọt.",
+      "lines": [
+        "khi nhu cầu tăng vọt."
+      ],
+      "startMs": 5446,
+      "endMs": 5863,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

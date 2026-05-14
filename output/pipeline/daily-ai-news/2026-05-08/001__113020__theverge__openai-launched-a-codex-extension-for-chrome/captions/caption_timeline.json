@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "mode": "phrase_v1",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_001_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_001.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 9
+    },
+    {
+      "sceneId": "scene_002",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_002_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_002.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 10
+    },
+    {
+      "sceneId": "scene_003",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_003_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_003.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 11
+    },
+    {
+      "sceneId": "scene_004",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_004_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_004.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 11
+    },
+    {
+      "sceneId": "scene_005",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_005_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_005.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_006",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_006_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_006.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 8
+    },
+    {
+      "sceneId": "scene_007",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_007_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_007.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 10
+    },
+    {
+      "sceneId": "scene_008",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_008_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_008.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 10
+    },
+    {
+      "sceneId": "scene_009",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_009_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_009.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 9
+    },
+    {
+      "sceneId": "scene_010",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\captions\\scene_010_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_010.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 9
+    }
+  ]
+}

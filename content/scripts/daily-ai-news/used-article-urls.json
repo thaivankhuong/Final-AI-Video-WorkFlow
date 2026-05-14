@@ -1,0 +1,210 @@
+[
+  {
+    "runDate": "2026-04-29",
+    "selectedAt": "2026-04-29T23:09:08.737100+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920479/tumbler-ridge-chagpt-openai-lawsuit",
+    "title": "Tumbler Ridge families sue OpenAI for not alerting police to the suspect’s ChatGPT activity",
+    "source": "theverge",
+    "score": 10.7
+  },
+  {
+    "runDate": "2026-04-29",
+    "selectedAt": "2026-04-29T23:17:00.833403+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920341/friendly-chatbots-make-more-mistakes",
+    "title": "Friendly chatbots make more mistakes.",
+    "source": "theverge",
+    "score": 11.3
+  },
+  {
+    "runDate": "2026-04-29",
+    "selectedAt": "2026-04-29T23:18:33.285051+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920609/more-discussion-of-who-would-own-openai",
+    "title": "More discussion of who would own OpenAI.",
+    "source": "theverge",
+    "score": 9.9
+  },
+  {
+    "runDate": "2026-04-30",
+    "selectedAt": "2026-04-30T15:09:59.058109+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "title": "Mechahitler might be a bad look for the AI safety defender.",
+    "source": "theverge",
+    "score": 9.3
+  },
+  {
+    "runDate": "2026-05-03",
+    "selectedAt": "2026-05-03T09:24:13.702155+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922550/openai-tesla-receipts-and-other-musk-v-altman-documents",
+    "title": "OpenAI Tesla receipts and other Musk v. Altman documents.",
+    "source": "theverge",
+    "score": 7.8
+  },
+  {
+    "runDate": "2026-05-03",
+    "selectedAt": "2026-05-03T09:40:19.804150+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+    "title": "Musk v. Altman is getting a live audio stream next week.",
+    "source": "theverge",
+    "score": 9.9
+  },
+  {
+    "runDate": "2026-05-03",
+    "selectedAt": "2026-05-03T10:08:12.761730+07:00",
+    "url": "https://www.anthropic.com/news/claude-for-creative-work",
+    "title": "Claude for Creative Work",
+    "source": "anthropic",
+    "score": 5.7
+  },
+  {
+    "runDate": "2026-05-03",
+    "selectedAt": "2026-05-03T10:19:12.573374+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922113/pentagon-ai-classified-openai-google-nvidia",
+    "title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic",
+    "source": "theverge",
+    "score": 8.2
+  },
+  {
+    "runDate": "2026-05-03",
+    "selectedAt": "2026-05-03T17:15:11.721746+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+    "title": "Is AI ruining… fashion?",
+    "source": "theverge",
+    "score": 6.6
+  },
+  {
+    "runDate": "2026-05-04",
+    "selectedAt": "2026-05-04T18:04:50.929758+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+    "title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+    "source": "theverge",
+    "score": 7.6
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T09:32:03.740037+07:00",
+    "url": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+    "title": "Meta is working on an OpenClaw-like AI agent for regular people.",
+    "source": "theverge",
+    "score": 9.8
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T10:07:38.263881+07:00",
+    "url": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+    "title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+    "source": "theverge",
+    "score": 9.7
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T14:15:57.087583+07:00",
+    "url": "https://www.theverge.com/tech/924515/apple-intelligence-third-party-chatbot-extensions-ios-27",
+    "title": "Apple could let you pick a favorite AI model in iOS 27",
+    "source": "theverge",
+    "score": 9.0
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T14:17:22.394433+07:00",
+    "url": "https://www.theverge.com/tech/924755/google-home-gemini-3-1-upgrade",
+    "title": "Google Home’s Gemini AI can handle more complicated requests",
+    "source": "theverge",
+    "score": 8.2
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T14:19:52.649887+07:00",
+    "url": "https://www.theverge.com/tech/924706/apple-iphone-siri-intelligence-class-action-lawsuit-settlement",
+    "title": "Apple agrees to pay iPhone owners $250 million for not delivering AI Siri",
+    "source": "theverge",
+    "score": 7.6
+  },
+  {
+    "runDate": "2026-05-06",
+    "selectedAt": "2026-05-06T14:22:58.807211+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+    "title": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+    "source": "theverge",
+    "score": 7.0
+  },
+  {
+    "runDate": "2026-05-07",
+    "selectedAt": "2026-05-07T11:00:18.131826+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+    "title": "xAI is becoming SpaceXAI.",
+    "source": "theverge",
+    "score": 8.9
+  },
+  {
+    "runDate": "2026-05-07",
+    "selectedAt": "2026-05-07T15:36:09.072292+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+    "title": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+    "source": "theverge",
+    "score": 8.2
+  },
+  {
+    "runDate": "2026-05-08",
+    "selectedAt": "2026-05-08T11:30:48.099901+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+    "title": "OpenAI launched a Codex extension for Chrome.",
+    "source": "theverge",
+    "score": 8.8
+  },
+  {
+    "runDate": "2026-05-08",
+    "selectedAt": "2026-05-08T11:49:34.563434+07:00",
+    "url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+    "source": "theverge",
+    "score": 8.6
+  },
+  {
+    "runDate": "2026-05-11",
+    "selectedAt": "2026-05-11T08:45:01.108094+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+    "title": "Musk v. Altman week two recap.",
+    "source": "theverge",
+    "score": 5.6
+  },
+  {
+    "runDate": "2026-05-11",
+    "selectedAt": "2026-05-11T13:13:15.508534+07:00",
+    "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+    "title": "OpenAI Campus Network: Student club interest form",
+    "source": "openai",
+    "score": 7.3
+  },
+  {
+    "runDate": "2026-05-11",
+    "selectedAt": "2026-05-11T13:47:41.059664+07:00",
+    "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+    "title": "How enterprises are scaling AI",
+    "source": "openai",
+    "score": 7.0
+  },
+  {
+    "runDate": "2026-05-12",
+    "selectedAt": "2026-05-12T15:39:15.075328+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+    "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+    "source": "theverge",
+    "score": 9.6
+  },
+  {
+    "runDate": "2026-05-12",
+    "selectedAt": "2026-05-12T16:38:40.330028+07:00",
+    "url": "https://example.com/manual-openai",
+    "title": "Manual OpenAI article",
+    "source": "openai",
+    "score": 100
+  },
+  {
+    "runDate": "2026-05-13",
+    "selectedAt": "2026-05-13T14:06:16.236742+07:00",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/929059/claude-can-now-plug-into-a-bunch-of-legal-tools",
+    "title": "Claude can now plug into a bunch of legal tools.",
+    "source": "theverge",
+    "score": 9.5
+  }
+]

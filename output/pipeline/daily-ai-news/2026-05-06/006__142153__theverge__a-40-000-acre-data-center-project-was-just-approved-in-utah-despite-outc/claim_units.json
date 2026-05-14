@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "articleTitle": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 131,
+      "tags": [
+        "question",
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence"
+      ],
+      "relationType": "question",
+      "sourceText": "Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 124,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 113,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 128,
+      "tags": [
+        "consequence",
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "implication"
+      ],
+      "relationType": "question",
+      "sourceText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 145,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 63,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 89,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.89,
+      "score": 44,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 82,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.9,
+      "score": 45,
+      "tags": [
+        "general"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.98,
+      "score": 116,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community",
+      "sourceKind": "title",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.98,
+      "score": 90,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community"
+    }
+  ]
+}

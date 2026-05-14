@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo, đổi mới sản phẩm, và phát triển những định dạng truyền thông hoàn toàn mới dựa trên công nghệ. Điều này cho thấy BuzzFeed đang đặt cược rất lớn vào trí tuệ nhân tạo như động lực phát triển chiến lược.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Theo thông báo chính thức,",
+      "lines": [
+        "Theo thông báo chính thức,"
+      ],
+      "startMs": 0,
+      "endMs": 1241,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Peretti sẽ tập trung",
+      "lines": [
+        "Peretti sẽ tập trung"
+      ],
+      "startMs": 1241,
+      "endMs": 2200,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "vào ba mảng trọng tâm:",
+      "lines": [
+        "vào ba mảng trọng tâm:"
+      ],
+      "startMs": 2200,
+      "endMs": 3215,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nghiên cứu ứng dụng",
+      "lines": [
+        "nghiên cứu ứng dụng"
+      ],
+      "startMs": 3215,
+      "endMs": 4117,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trí tuệ nhân tạo,",
+      "lines": [
+        "trí tuệ nhân tạo,"
+      ],
+      "startMs": 4117,
+      "endMs": 4907,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đổi mới sản phẩm,",
+      "lines": [
+        "đổi mới sản phẩm,"
+      ],
+      "startMs": 4907,
+      "endMs": 5697,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và phát triển những định",
+      "lines": [
+        "và phát triển những định"
+      ],
+      "startMs": 5697,
+      "endMs": 6825,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "dạng truyền thông hoàn toàn",
+      "lines": [
+        "dạng truyền thông hoàn toàn"
+      ],
+      "startMs": 6825,
+      "endMs": 8122,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 9,
+      "text": "mới dựa trên công nghệ.",
+      "lines": [
+        "mới dựa trên công nghệ."
+      ],
+      "startMs": 8122,
+      "endMs": 9194,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 10,
+      "text": "Điều này cho thấy BuzzFeed",
+      "lines": [
+        "Điều này cho thấy BuzzFeed"
+      ],
+      "startMs": 9194,
+      "endMs": 10435,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 11,
+      "text": "đang đặt cược rất lớn vào",
+      "lines": [
+        "đang đặt cược rất lớn vào"
+      ],
+      "startMs": 10435,
+      "endMs": 11563,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "trí tuệ nhân tạo như động",
+      "lines": [
+        "trí tuệ nhân tạo như động"
+      ],
+      "startMs": 11563,
+      "endMs": 12691,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 13,
+      "text": "lực phát triển chiến lược.",
+      "lines": [
+        "lực phát triển chiến lược."
+      ],
+      "startMs": 12691,
+      "endMs": 13932,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-07T11:09:39.051567+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_001.srt",
+      "durationMs": 9311,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "XAI giờ đã không còn là xAI nữa. Công ty này đã chính thức đổi tên thành SpaceXAI, và đây mới là lần đầu tiên cái tên đó xuất hiện trên một tài liệu chính thức."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_002.srt",
+      "durationMs": 8986,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Sự thay đổi này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic. Đây là lần đầu tiên cái tên SpaceXAI xuất hiện chính thức trước công chúng."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_003.srt",
+      "durationMs": 10054,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Elon Musk đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty riêng biệt nữa. Tất cả sẽ được sáp nhập vào SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_004.srt",
+      "durationMs": 10449,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Động thái này có lý khi nhìn vào bối cảnh: SpaceX đã chính thức thâu tóm xAI. Và Elon Musk đang cho thấy ông đặt cược rất lớn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_005.srt",
+      "durationMs": 7674,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Trước đây, AI chỉ là một mảnh ghép trong hệ sinh thái của Musk. Giờ thì mọi thứ đã thay đổi. AI giờ đã được đặt ở vị trí trung tâm hơn nhiều."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_006.srt",
+      "durationMs": 7349,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất. xAI giờ đã là một phần không thể tách rời của SpaceX."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_007.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_007.srt",
+      "durationMs": 8533,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Điều quan trọng là tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI của mình. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_008.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_008.srt",
+      "durationMs": 6211,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộng từ phía Musk."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_009.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_009.srt",
+      "durationMs": 8348,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nói chung, thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi khổng lồ. Ai cũng đang đặt cược mạnh vào lĩnh vực này."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_010.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_010.srt",
+      "durationMs": 7279,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Đó là lý do câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác biệt từ giờ trở đi."
+    }
+  ]
+}

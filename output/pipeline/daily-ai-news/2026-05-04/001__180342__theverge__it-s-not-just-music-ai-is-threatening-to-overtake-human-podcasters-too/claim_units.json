@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "articleTitle": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Bạn có bao giờ tự hỏi rằng podcast mình đang nghe có thật sự do con người tạo ra không?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 105,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Bạn có bao giờ tự hỏi rằng podcast mình đang nghe có thật sự do con người tạo ra không?"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 218,
+      "tags": [
+        "product",
+        "question",
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence"
+      ],
+      "relationType": "question",
+      "sourceText": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 143,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 106,
+      "tags": [
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 119,
+      "tags": [
+        "product",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 120,
+      "tags": [
+        "consequence"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "statement",
+      "sourceText": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        7
+      ],
+      "confidence": 0.98,
+      "score": 163,
+      "tags": [
+        "question",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence"
+      ],
+      "relationType": "question",
+      "sourceText": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.87,
+      "score": 42,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 85,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Hệ quả của xu hướng này thì vô cùng nghiêm trọng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 74,
+      "tags": [
+        "consequence"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "statement",
+      "sourceText": "Hệ quả của xu hướng này thì vô cùng nghiêm trọng"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Câu trả lời có thể khiến bạn bất ngờ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 55,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Câu trả lời có thể khiến bạn bất ngờ"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 119,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ"
+    }
+  ]
+}

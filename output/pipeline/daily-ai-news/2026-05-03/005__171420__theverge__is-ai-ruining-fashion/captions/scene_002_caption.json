@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cụ thể, Có những lý",
+      "lines": [
+        "Cụ thể, Có những lý"
+      ],
+      "startMs": 0,
+      "endMs": 1161,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "do thuyết phục để tin",
+      "lines": [
+        "do thuyết phục để tin"
+      ],
+      "startMs": 1161,
+      "endMs": 2477,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "rằng thứ mà giới công nghệ",
+      "lines": [
+        "rằng thứ mà giới công nghệ"
+      ],
+      "startMs": 2477,
+      "endMs": 4103,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "gọi là \"slop\" – tạm dịch.",
+      "lines": [
+        "gọi là \"slop\" – tạm dịch."
+      ],
+      "startMs": 4103,
+      "endMs": 5652,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

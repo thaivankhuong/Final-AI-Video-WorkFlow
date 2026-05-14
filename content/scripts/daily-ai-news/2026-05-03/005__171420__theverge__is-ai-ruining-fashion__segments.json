@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-03",
+  "article_title": "Is AI ruining… fashion?",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+  "source": "theverge",
+  "script_word_count": 387,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các thương hiệu khác nhau ngày càng trông giống nhau? Cảm giác như thể mọi thương hiệu đang lấy cảm hứng từ cùng một nguồn. Đó không phải trùng hợp ngẫu nhiên, và nó đang trở nên tồi tệ hơn mỗi ngày.",
+      "start_word": 0,
+      "word_count": 59,
+      "estimated_duration_sec": 23.6
+    },
+    {
+      "index": 2,
+      "text": "Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch là nội dung rác – không còn bị giới hạn trên không gian mạng nữa. Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về những gì đang diễn ra trong tủ quần áo của chính bạn. Vấn đề bắt đầu từ những công cụ thiết kế AI.",
+      "start_word": 59,
+      "word_count": 78,
+      "estimated_duration_sec": 31.2
+    },
+    {
+      "index": 3,
+      "text": "Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ nhân tạo để tạo ra hàng loạt mẫu thiết kế chỉ trong vài phút. Kết hợp với công nghệ \"trend scraping\" – tức thu thập và phân tích xu hướng từ khắp mạng xã hội – các thuật toán sẽ cho ra những gì được dự đoán là \"hot nhất\".",
+      "start_word": 137,
+      "word_count": 70,
+      "estimated_duration_sec": 28.0
+    },
+    {
+      "index": 4,
+      "text": "Fast fashion, với tốc độ sản xuất cần nhanh hơn bao giờ hết, là mảnh đất màu mỡ cho mô hình này phát triển mạnh. Khi tất cả đều dựa trên cùng một nguồn dữ liệu, cùng một thuật toán, thì kết quả tất yếu là sự đồng nhất đáng lo ngại.",
+      "start_word": 207,
+      "word_count": 52,
+      "estimated_duration_sec": 20.8
+    },
+    {
+      "index": 5,
+      "text": "Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình. Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa.",
+      "start_word": 259,
+      "word_count": 59,
+      "estimated_duration_sec": 23.6
+    },
+    {
+      "index": 6,
+      "text": "Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu là phong cách, đâu chỉ là sản phẩm của thuật toán. Nói cách khác, AI không chỉ thay đổi cách thời trang được tạo ra, mà còn đang định hình lại chính ý nghĩa của việc mặc đẹp. Và đó là điều đáng lo ngại hơn nhiều người tưởng.",
+      "start_word": 318,
+      "word_count": 69,
+      "estimated_duration_sec": 27.6
+    }
+  ]
+}

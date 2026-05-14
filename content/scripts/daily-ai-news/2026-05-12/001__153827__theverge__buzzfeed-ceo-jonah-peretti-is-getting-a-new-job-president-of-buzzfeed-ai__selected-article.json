@@ -1,0 +1,33 @@
+{
+  "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+  "source": "theverge",
+  "publishedAt": "2026-05-11T23:38:54+00:00",
+  "summary": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed, and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release. [Link: BuzzFeed, Inc. Announces Proposed Majority Stake Investment by Byron Allen’s Family Office | https://investors.buzz",
+  "content": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed , and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release . [ BuzzFeed ]",
+  "raw": {
+    "title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+    "published": "2026-05-11T23:38:54+00:00",
+    "summary": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed, and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release. [Link: BuzzFeed, Inc. Announces Proposed Majority Stake Investment by Byron Allen’s Family Office | https://investors.buzzfeed.com/news-releases/news-release-details/buzzfeed-inc-announces-proposed-majority-stake-investment-byron | BuzzFeed]",
+    "content": [
+      {
+        "value": "Byron Allen’s family office is taking a majority stake in the embattled BuzzFeed , and Allen will become BuzzFeed’s chairman and CEO while Peretti will transition to the new AI-focused role. In the role, Peretti will “bring his strategic focus to applied AI research, product innovation, and the development of new technology-driven media formats,” according to a press release .\n\n[ BuzzFeed ]\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 9.6,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 2.0,
+    "ai_relevance": 0.6,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "xAI is becoming SpaceXAI."
+  }
+}

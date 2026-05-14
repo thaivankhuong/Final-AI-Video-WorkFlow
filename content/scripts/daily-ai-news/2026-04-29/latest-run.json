@@ -1,0 +1,16 @@
+{
+  "runStem": "002__231724__theverge__more-discussion-of-who-would-own-openai",
+  "selectedAt": "2026-04-29T23:18:53.255294+07:00",
+  "article": {
+    "title": "More discussion of who would own OpenAI.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920609/more-discussion-of-who-would-own-openai",
+    "source": "theverge",
+    "score": 9.9
+  },
+  "files": {
+    "rawNews": "002__231724__theverge__more-discussion-of-who-would-own-openai__raw-news.json",
+    "selectedArticle": "002__231724__theverge__more-discussion-of-who-would-own-openai__selected-article.json",
+    "script": "002__231724__theverge__more-discussion-of-who-would-own-openai__script.md",
+    "segments": "002__231724__theverge__more-discussion-of-who-would-own-openai__segments.json"
+  }
+}

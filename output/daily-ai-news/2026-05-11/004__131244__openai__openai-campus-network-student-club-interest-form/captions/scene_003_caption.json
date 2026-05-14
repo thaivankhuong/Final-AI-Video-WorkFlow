@@ -1,0 +1,183 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàng đồng hành xây dựng hệ sinh thái AI ngay từ trong khuôn viên trường. Đó là lý do vì sao họ phát hành biểu mẫu đăng ký quan tâm – để sàng lọc và hỗ trợ những nhóm thực sự nghiêm túc.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "OpenAI không chỉ mở",
+      "lines": [
+        "OpenAI không chỉ mở"
+      ],
+      "startMs": 0,
+      "endMs": 1080,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "cửa cho ai muốn,",
+      "lines": [
+        "cửa cho ai muốn,"
+      ],
+      "startMs": 1080,
+      "endMs": 1958,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 3,
+      "text": "mà họ đang tìm kiếm",
+      "lines": [
+        "mà họ đang tìm kiếm"
+      ],
+      "startMs": 1958,
+      "endMs": 2970,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "những câu lạc bộ có",
+      "lines": [
+        "những câu lạc bộ có"
+      ],
+      "startMs": 2970,
+      "endMs": 3982,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "tổ chức, có tầm nhìn,",
+      "lines": [
+        "tổ chức, có tầm nhìn,"
+      ],
+      "startMs": 3982,
+      "endMs": 5130,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "và sẵn sàng đồng hành",
+      "lines": [
+        "và sẵn sàng đồng hành"
+      ],
+      "startMs": 5130,
+      "endMs": 6278,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "xây dựng hệ sinh thái AI",
+      "lines": [
+        "xây dựng hệ sinh thái AI"
+      ],
+      "startMs": 6278,
+      "endMs": 7560,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "ngay từ trong khuôn viên trường.",
+      "lines": [
+        "ngay từ trong khuôn viên trường."
+      ],
+      "startMs": 7560,
+      "endMs": 9382,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Đó là lý do",
+      "lines": [
+        "Đó là lý do"
+      ],
+      "startMs": 9382,
+      "endMs": 9922,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 11
+    },
+    {
+      "phraseIndex": 10,
+      "text": "vì sao họ phát hành",
+      "lines": [
+        "vì sao họ phát hành"
+      ],
+      "startMs": 9922,
+      "endMs": 10934,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 11,
+      "text": "biểu mẫu đăng ký quan",
+      "lines": [
+        "biểu mẫu đăng ký quan"
+      ],
+      "startMs": 10934,
+      "endMs": 12082,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 12,
+      "text": "tâm – để sàng lọc",
+      "lines": [
+        "tâm – để sàng lọc"
+      ],
+      "startMs": 12082,
+      "endMs": 12960,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 13,
+      "text": "và hỗ trợ những",
+      "lines": [
+        "và hỗ trợ những"
+      ],
+      "startMs": 12960,
+      "endMs": 13770,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 14,
+      "text": "nhóm thực sự nghiêm túc.",
+      "lines": [
+        "nhóm thực sự nghiêm túc."
+      ],
+      "startMs": 13770,
+      "endMs": 15120,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

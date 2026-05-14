@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T08:54:12.705633+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+      "durationMs": 6966,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI đã khép lại, nhưng những gì diễn ra trong tuần này lại khiến cả ngành công nghệ phải nhìn lại một cách nghiêm túc."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+      "durationMs": 6502,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Phía Musk vẫn giữ nguyên lập trường, cáo buộc OpenAI đã từ bỏ sứ mệnh phi lợi nhuận mà tổ chức này được xây dựng lên từ đầu."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+      "durationMs": 5898,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman lại một lần nữa khẳng định rằng mọi quyết định đều hoàn toàn hợp pháp."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+      "durationMs": 7535,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Động thái đáng chú ý nhất trong tuần là việc phía nguyên đơn công bố các email nội bộ, được cho là cho thấy OpenAI đã chuyển hướng chiến lược sang tìm kiếm lợi nhuận thương mại."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+      "durationMs": 7036,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Phía bị đơn không phủ nhận sự chuyển đổi này, nhưng nhấn mạnh rằng đây là điều cần thiết để duy trì sức cạnh tranh trong cuộc đua AI trên phạm vi toàn cầu."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+      "durationMs": 7279,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhưng cuộc chiến này không chỉ dừng lại ở tranh chấp cá nhân. Nó đặt ra một câu hỏi lớn hơn rất nhiều: tương lai của cả ngành trí tuệ nhân tạo sẽ ra sao."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.srt",
+      "durationMs": 7396,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Cụ thể hơn, liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô lại là điều kiện tiên quyết để phát triển công nghệ tốt nhất."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.srt",
+      "durationMs": 6502,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho vấn đề này có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.srt",
+      "durationMs": 5933,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhìn lại tuần thứ hai, có thể thấy rõ mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa án."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.srt",
+      "durationMs": 8951,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Hiện tại vụ kiện vẫn đang tiếp diễn và chưa có phán quyết cuối cùng. Nhưng những gì đã xảy ra trong tuần này chắc chắn sẽ ảnh hưởng sâu sắc đến cách mà chúng ta nhìn nhận về tương lai của trí tuệ nhân tạo."
+    }
+  ]
+}

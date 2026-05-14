@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "score": 88,
+  "errors": [],
+  "warnings": [
+    {
+      "ruleId": "duration.readability-mismatch",
+      "severity": "warning",
+      "scope": "scene",
+      "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+      "sceneId": "scene_009",
+      "details": {
+        "wordCount": 31
+      }
+    },
+    {
+      "ruleId": "duration.readability-mismatch",
+      "severity": "warning",
+      "scope": "scene",
+      "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+      "sceneId": "scene_010",
+      "details": {
+        "wordCount": 30
+      }
+    },
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_008",
+      "nextSceneId": "scene_009"
+    }
+  ],
+  "sceneChecks": [
+    {
+      "ruleId": "duration.readability-mismatch",
+      "severity": "warning",
+      "scope": "scene",
+      "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+      "sceneId": "scene_009",
+      "details": {
+        "wordCount": 31
+      }
+    },
+    {
+      "ruleId": "duration.readability-mismatch",
+      "severity": "warning",
+      "scope": "scene",
+      "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+      "sceneId": "scene_010",
+      "details": {
+        "wordCount": 30
+      }
+    }
+  ],
+  "adjacencyChecks": [
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_008",
+      "nextSceneId": "scene_009"
+    }
+  ],
+  "globalChecks": [],
+  "summary": {
+    "sceneCount": 10,
+    "errorCount": 0,
+    "warningCount": 3
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-12",
+  "article_title": "Manual OpenAI article",
+  "article_url": "https://example.com/manual-openai",
+  "source": "openai",
+  "script_word_count": 4,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Line one.",
+      "start_word": 0,
+      "word_count": 2,
+      "estimated_duration_sec": 1.2
+    },
+    {
+      "index": 2,
+      "text": "Line two.",
+      "start_word": 2,
+      "word_count": 2,
+      "estimated_duration_sec": 1.2
+    }
+  ]
+}

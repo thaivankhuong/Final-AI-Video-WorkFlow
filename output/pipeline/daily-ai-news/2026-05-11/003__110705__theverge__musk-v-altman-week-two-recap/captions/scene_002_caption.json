@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Chào mừng bạn quay lại với bản tin tuần này. Đây là tuần thứ hai kể từ khi vụ kiện giữa Elon Musk và OpenAI được đưa ra tòa, và diễn biến vẫn đang rất gay gắt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Chào mừng bạn quay lại",
+      "lines": [
+        "Chào mừng bạn quay lại"
+      ],
+      "startMs": 0,
+      "endMs": 1176,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "với bản tin tuần này.",
+      "lines": [
+        "với bản tin tuần này."
+      ],
+      "startMs": 1176,
+      "endMs": 2286,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Đây là tuần thứ",
+      "lines": [
+        "Đây là tuần thứ"
+      ],
+      "startMs": 2286,
+      "endMs": 3070,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 4,
+      "text": "hai kể từ khi vụ",
+      "lines": [
+        "hai kể từ khi vụ"
+      ],
+      "startMs": 3070,
+      "endMs": 3854,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 5,
+      "text": "kiện giữa Elon Musk",
+      "lines": [
+        "kiện giữa Elon Musk"
+      ],
+      "startMs": 3854,
+      "endMs": 4899,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "và OpenAI được đưa ra tòa,",
+      "lines": [
+        "và OpenAI được đưa ra tòa,"
+      ],
+      "startMs": 4899,
+      "endMs": 6271,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và diễn biến vẫn",
+      "lines": [
+        "và diễn biến vẫn"
+      ],
+      "startMs": 6271,
+      "endMs": 7120,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "đang rất gay gắt.",
+      "lines": [
+        "đang rất gay gắt."
+      ],
+      "startMs": 7120,
+      "endMs": 8034,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

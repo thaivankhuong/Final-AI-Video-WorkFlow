@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 184400,
+  "coreConflict": {
+    "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+    "contradiction": "Nhưng câu chuyện không dừng ở Murati",
+    "payoff": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói"
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Altman từng tuyên bố rằng bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần phải qua hội đồng an toàn trước khi triển khai",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_008"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Altman từng tuyên bố rằng bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần phải qua hội đồng an toàn trước khi triển khai",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Murati đặt câu hỏi trực tiếp: liệu Altman có nói thật khi đưa ra thông tin đó không?",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_007",
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6,
+        7
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Murati đặt câu hỏi trực tiếp: liệu Altman có nói thật khi đưa ra thông tin đó không?",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Đây là một bức tranh cho thấy rằng sự thiếu minh bạch trong lãnh đạo đã trở thành một vấn đề cấu trúc tại OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến chính những người cố gắng giữ vững tiêu chuẩn của tổ chức",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Đây là một bức tranh cho thấy rằng sự thiếu minh bạch trong lãnh đạo đã trở thành một vấn đề cấu trúc tại OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến chính những người cố gắng giữ vững tiêu chuẩn của tổ chức",
+        "openLoop": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_004",
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        4,
+        6
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_003",
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        3,
+        6
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận: chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_010"
+      ],
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói",
+        "openLoop": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận",
+        "openLoop": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_006",
+        "claim_007"
+      ],
+      "sourceSegmentIndexes": [
+        6,
+        7
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận",
+        "openLoop": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": "Điều này dẫn đến một hệ quả mà Murati thẳng thắn thừa nhận"
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "openLoop": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "openLoop": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau"
+      },
+      "outputState": {
+        "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+        "latestClaim": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "openLoop": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau",
+        "contradiction": "Cô mô tả công việc của mình là \"vô cùng khó khăn\" trong một tổ chức phức tạp, và cô kỳ vọng Altman lãnh đạo rõ ràng hơn, thay vì phá hoại khả năng hoàn thành nhiệm vụ của cô",
+        "payoff": "Cựu đồng sáng lập Ilya Sutskever cũng đã nêu rõ trong một bản ghi nhớ 52 trang gửi hội đồng quản trị rằng Altman thể hiện \"một mô hình hành vi nhất quán về việc nói dối, phá hoại các giám đốc điều hành, và xúi giục họ chống lại nhau.\" Cựu thành viên hội đồng quản trị Helen Toner cũng xác nhận rằng các giám đốc điều hành đã cung cấp cho hội đồng bằng chứng về việc Altman nói dối và thao túng trong nhiều tình huống khác nhau"
+      },
+      "targetDurationMs": 6000
+    }
+  ]
+}

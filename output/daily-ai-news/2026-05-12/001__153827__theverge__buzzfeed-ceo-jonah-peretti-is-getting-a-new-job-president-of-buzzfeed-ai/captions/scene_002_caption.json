@@ -1,0 +1,159 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-12\\001__153827__theverge__buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed. Byron Allen từ đây sẽ giữ vai trò Chủ tịch và CEO của tập đoàn truyền thông này. Còn Jonah Peretti sẽ chuyển hướng sang lĩnh vực mà ông cho rằng sẽ định hình lại tương lai của truyền thông.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Byron Allen, thông qua công ty",
+      "lines": [
+        "Byron Allen, thông qua công ty"
+      ],
+      "startMs": 0,
+      "endMs": 1580,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đầu tư gia đình của mình,",
+      "lines": [
+        "đầu tư gia đình của mình,"
+      ],
+      "startMs": 1580,
+      "endMs": 2844,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đã chính thức mua lại",
+      "lines": [
+        "đã chính thức mua lại"
+      ],
+      "startMs": 2844,
+      "endMs": 3918,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "phần lớn cổ phần của BuzzFeed.",
+      "lines": [
+        "phần lớn cổ phần của BuzzFeed."
+      ],
+      "startMs": 3918,
+      "endMs": 5498,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Byron Allen từ đây sẽ",
+      "lines": [
+        "Byron Allen từ đây sẽ"
+      ],
+      "startMs": 5498,
+      "endMs": 6572,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "giữ vai trò Chủ tịch",
+      "lines": [
+        "giữ vai trò Chủ tịch"
+      ],
+      "startMs": 6572,
+      "endMs": 7583,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và CEO của tập",
+      "lines": [
+        "và CEO của tập"
+      ],
+      "startMs": 7583,
+      "endMs": 8278,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 8,
+      "text": "đoàn truyền thông này.",
+      "lines": [
+        "đoàn truyền thông này."
+      ],
+      "startMs": 8278,
+      "endMs": 9479,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Còn Jonah Peretti sẽ chuyển",
+      "lines": [
+        "Còn Jonah Peretti sẽ chuyển"
+      ],
+      "startMs": 9479,
+      "endMs": 10932,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 10,
+      "text": "hướng sang lĩnh vực mà",
+      "lines": [
+        "hướng sang lĩnh vực mà"
+      ],
+      "startMs": 10932,
+      "endMs": 12069,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 11,
+      "text": "ông cho rằng sẽ định hình",
+      "lines": [
+        "ông cho rằng sẽ định hình"
+      ],
+      "startMs": 12069,
+      "endMs": 13333,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "lại tương lai của truyền thông.",
+      "lines": [
+        "lại tương lai của truyền thông."
+      ],
+      "startMs": 13333,
+      "endMs": 14976,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

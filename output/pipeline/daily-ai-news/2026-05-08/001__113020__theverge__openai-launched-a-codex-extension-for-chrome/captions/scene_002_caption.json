@@ -1,0 +1,136 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Trước đây, muốn dùng AI để hỗ trợ tác vụ trên trình duyệt, bạn phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang công cụ bên ngoài rồi dán kết quả trở lại. Quy trình đó vừa tốn thời gian, vừa gián đoạn dòng suy nghĩ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Trước đây, muốn dùng AI",
+      "lines": [
+        "Trước đây, muốn dùng AI"
+      ],
+      "startMs": 0,
+      "endMs": 1224,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "để hỗ trợ tác",
+      "lines": [
+        "để hỗ trợ tác"
+      ],
+      "startMs": 1224,
+      "endMs": 1868,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 3,
+      "text": "vụ trên trình duyệt,",
+      "lines": [
+        "vụ trên trình duyệt,"
+      ],
+      "startMs": 1868,
+      "endMs": 2963,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "bạn phải chuyển qua chuyển",
+      "lines": [
+        "bạn phải chuyển qua chuyển"
+      ],
+      "startMs": 2963,
+      "endMs": 4380,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "lại giữa các cửa sổ,",
+      "lines": [
+        "lại giữa các cửa sổ,"
+      ],
+      "startMs": 4380,
+      "endMs": 5411,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "sao chép dữ liệu",
+      "lines": [
+        "sao chép dữ liệu"
+      ],
+      "startMs": 5411,
+      "endMs": 6249,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 7,
+      "text": "sang công cụ bên ngoài",
+      "lines": [
+        "sang công cụ bên ngoài"
+      ],
+      "startMs": 6249,
+      "endMs": 7409,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "rồi dán kết quả trở lại.",
+      "lines": [
+        "rồi dán kết quả trở lại."
+      ],
+      "startMs": 7409,
+      "endMs": 8633,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Quy trình đó vừa tốn thời gian,",
+      "lines": [
+        "Quy trình đó vừa",
+        "tốn thời gian,"
+      ],
+      "startMs": 8633,
+      "endMs": 10244,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 10,
+      "text": "vừa gián đoạn dòng suy nghĩ.",
+      "lines": [
+        "vừa gián đoạn dòng suy nghĩ."
+      ],
+      "startMs": 10244,
+      "endMs": 11726,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

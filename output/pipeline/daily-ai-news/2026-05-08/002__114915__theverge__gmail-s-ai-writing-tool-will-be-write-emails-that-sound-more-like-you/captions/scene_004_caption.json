@@ -1,0 +1,183 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa, mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Trước đây, các trợ lý",
+      "lines": [
+        "Trước đây, các trợ lý"
+      ],
+      "startMs": 0,
+      "endMs": 1049,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "viết email chỉ đơn thuần gợi",
+      "lines": [
+        "viết email chỉ đơn thuần gợi"
+      ],
+      "startMs": 1049,
+      "endMs": 2468,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 3,
+      "text": "ý nội dung theo khuôn mẫu.",
+      "lines": [
+        "ý nội dung theo khuôn mẫu."
+      ],
+      "startMs": 2468,
+      "endMs": 3764,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Nhưng với khả năng học",
+      "lines": [
+        "Nhưng với khả năng học"
+      ],
+      "startMs": 3764,
+      "endMs": 4874,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "phong cách người dùng và kết",
+      "lines": [
+        "phong cách người dùng và kết"
+      ],
+      "startMs": 4874,
+      "endMs": 6293,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 6,
+      "text": "hợp ngữ cảnh thực tế,",
+      "lines": [
+        "hợp ngữ cảnh thực tế,"
+      ],
+      "startMs": 6293,
+      "endMs": 7342,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Help me write không",
+      "lines": [
+        "Help me write không"
+      ],
+      "startMs": 7342,
+      "endMs": 8329,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "còn là một công cụ",
+      "lines": [
+        "còn là một công cụ"
+      ],
+      "startMs": 8329,
+      "endMs": 9193,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "hỗ trợ đơn thuần nữa,",
+      "lines": [
+        "hỗ trợ đơn thuần nữa,"
+      ],
+      "startMs": 9193,
+      "endMs": 10242,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 10,
+      "text": "mà thực sự trở",
+      "lines": [
+        "mà thực sự trở"
+      ],
+      "startMs": 10242,
+      "endMs": 10921,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 11,
+      "text": "thành một bản sao kỹ",
+      "lines": [
+        "thành một bản sao kỹ"
+      ],
+      "startMs": 10921,
+      "endMs": 11908,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 12,
+      "text": "thuật số giúp bạn duy",
+      "lines": [
+        "thuật số giúp bạn duy"
+      ],
+      "startMs": 11908,
+      "endMs": 12957,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 13,
+      "text": "trì giọng văn nhất quán",
+      "lines": [
+        "trì giọng văn nhất quán"
+      ],
+      "startMs": 12957,
+      "endMs": 14129,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 14,
+      "text": "trong mọi email gửi đi.",
+      "lines": [
+        "trong mọi email gửi đi."
+      ],
+      "startMs": 14129,
+      "endMs": 15300,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

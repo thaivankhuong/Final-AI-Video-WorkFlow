@@ -1,0 +1,837 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Câu trả lời có thể khiến bạn bất ngờ",
+    "contradiction": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả",
+    "payoff": "Hệ quả của xu hướng này thì vô cùng nghiêm trọng"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%.",
+      "spokenText": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%?",
+      "screenText": "dữ từ\nnền tảng?",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "dữ từ\nnền tảng?",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong.",
+      "spokenText": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại.",
+      "screenText": "lẽ lúc\nchúng ta?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          7
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "lẽ lúc\nchúng ta?",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi.",
+      "spokenText": "Nhưng áp lực bắt đầu tăng khi áp lực bắt đầu tăng khi công ty inception point ai đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi, câu hỏi ban đầu càng khó né tránh hơn.",
+      "screenText": "Công ty\nInception Point",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Công ty\nInception Point",
+        "Áp lực tăng",
+        "Câu hỏi\ndồn lên"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do. Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua.",
+      "spokenText": "Đáng chú ý hơn là tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do, còn chi tiết khóa lại là theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày.",
+      "screenText": "Tổng cộng\nchín ngày",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tổng cộng\nchín ngày",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả.",
+      "spokenText": "Nhưng vấn đề nằm ở chỗ vấn đề nằm ở chỗ cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả.",
+      "screenText": "Cơ chế\nhoạt động",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Cơ chế\nhoạt động",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ. Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua.",
+      "spokenText": "Đáng chú ý hơn là đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ, còn chi tiết khóa lại là theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày.",
+      "screenText": "Đầu tiên\nngười nghe",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Đầu tiên\nngười nghe",
+        "Chi tiết\ncụ thể",
+        "Bằng chứng\nnằm đây"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu.",
+      "spokenText": "Quan trọng hơn tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu, khiến toàn bộ câu chuyện đổi hướng sang theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày.",
+      "screenText": "Tiếp nhà\nsáng tạo",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_012",
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tiếp nhà\nsáng tạo",
+        "Cú xoay\nxuất hiện",
+        "Câu trả lời\nđổi chiều"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn.",
+      "spokenText": "Vì thế và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn.",
+      "screenText": "quan trọng\nhơn cả",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "quan trọng\nhơn cả",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%. Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con.",
+      "spokenText": "Từ đó mới thấy từ đó mới thấy theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%, nên điều còn lại không chỉ là có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật.",
+      "screenText": "dữ từ\nnền tảng?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002",
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          7
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "dữ từ\nnền tảng?",
+        "Điểm chốt\nnằm đây",
+        "Đòn cuối\nở đây"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%.",
+      "spokenText": "Cuối cùng cuối cùng theo dữ liệu từ nền tảng podcast index được bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39%.",
+      "screenText": "dữ từ\nnền tảng?",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "dữ từ\nnền tảng?",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-04T18:07:26.999277+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": null,
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Expecting ',' delimiter: line 1 column 11016 (char 11015)",
+    "warnings": [
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=68 errors=0 warnings=8",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative sentence.too-many-clauses: scene_004 - spokenText contains more than two sentence chunks.",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=68 errors=0 warnings=8",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_004 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative sentence.too-many-clauses: scene_004 - spokenText contains more than two sentence chunks."
+    ]
+  }
+}

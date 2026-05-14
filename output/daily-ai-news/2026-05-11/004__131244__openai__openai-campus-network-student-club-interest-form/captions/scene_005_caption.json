@@ -1,0 +1,195 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đường, từng phòng lab, từng cuộc thi sinh viên – mà không cần tốn chi phí quảng cáo truyền thống. Đây là chiến lược xây dựng tản mạn đầy tham vọng, và nếu thành công, nó sẽ định hình cách mà thế hệ tiếp theo tiếp xúc với AI từ rất sớm.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Khi hàng trăm câu",
+      "lines": [
+        "Khi hàng trăm câu"
+      ],
+      "startMs": 0,
+      "endMs": 858,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "lạc bộ trên nhiều",
+      "lines": [
+        "lạc bộ trên nhiều"
+      ],
+      "startMs": 858,
+      "endMs": 1716,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "quốc gia cùng tham gia,",
+      "lines": [
+        "quốc gia cùng tham gia,"
+      ],
+      "startMs": 1716,
+      "endMs": 2880,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "ảnh hưởng của OpenAI",
+      "lines": [
+        "ảnh hưởng của OpenAI"
+      ],
+      "startMs": 2880,
+      "endMs": 3921,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "sẽ len lỏi vào từng",
+      "lines": [
+        "sẽ len lỏi vào từng"
+      ],
+      "startMs": 3921,
+      "endMs": 4840,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "giảng đường, từng phòng lab,",
+      "lines": [
+        "giảng đường, từng phòng lab,"
+      ],
+      "startMs": 4840,
+      "endMs": 6310,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 7,
+      "text": "từng cuộc thi sinh viên",
+      "lines": [
+        "từng cuộc thi sinh viên"
+      ],
+      "startMs": 6310,
+      "endMs": 7474,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 8,
+      "text": "– mà không cần tốn",
+      "lines": [
+        "– mà không cần tốn"
+      ],
+      "startMs": 7474,
+      "endMs": 8332,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "chi phí quảng cáo truyền thống.",
+      "lines": [
+        "chi phí quảng cáo truyền thống."
+      ],
+      "startMs": 8332,
+      "endMs": 9925,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 10,
+      "text": "Đây là chiến lược xây",
+      "lines": [
+        "Đây là chiến lược xây"
+      ],
+      "startMs": 9925,
+      "endMs": 10966,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 11,
+      "text": "dựng tản mạn đầy tham vọng,",
+      "lines": [
+        "dựng tản mạn đầy tham vọng,"
+      ],
+      "startMs": 10966,
+      "endMs": 12314,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 12,
+      "text": "và nếu thành công,",
+      "lines": [
+        "và nếu thành công,"
+      ],
+      "startMs": 12314,
+      "endMs": 13233,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 13,
+      "text": "nó sẽ định hình cách",
+      "lines": [
+        "nó sẽ định hình cách"
+      ],
+      "startMs": 13233,
+      "endMs": 14213,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 14,
+      "text": "mà thế hệ tiếp theo tiếp",
+      "lines": [
+        "mà thế hệ tiếp theo tiếp"
+      ],
+      "startMs": 14213,
+      "endMs": 15377,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 15,
+      "text": "xúc với AI từ rất sớm.",
+      "lines": [
+        "xúc với AI từ rất sớm."
+      ],
+      "startMs": 15377,
+      "endMs": 16416,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-03T23:27:29.205189+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.srt",
+      "durationMs": 7092,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?"
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.srt",
+      "durationMs": 5652,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.srt",
+      "durationMs": 2664,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng cùng một thuật toán, thì kết quả."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.srt",
+      "durationMs": 7740,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.srt",
+      "durationMs": 7200,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.srt",
+      "durationMs": 7884,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.srt",
+      "durationMs": 4932,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_008.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_008.srt",
+      "durationMs": 6480,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Vì vậy, Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.srt",
+      "durationMs": 9360,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.srt",
+      "durationMs": 8496,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính."
+    }
+  ]
+}

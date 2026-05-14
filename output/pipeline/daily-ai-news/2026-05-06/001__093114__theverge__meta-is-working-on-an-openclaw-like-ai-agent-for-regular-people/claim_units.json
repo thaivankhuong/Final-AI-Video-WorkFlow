@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "articleTitle": "Meta is working on an OpenClaw-like AI agent for regular people.",
+  "sourceArticleUrl": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 99,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 188,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 125,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng mà không cần rời đi nơi khác",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 110,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng mà không cần rời đi nơi khác"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công nghệ xa xỉ, mà đang dần trở thành tiêu chuẩn mới cho mọi nền tảng số",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 123,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công nghệ xa xỉ, mà đang dần trở thành tiêu chuẩn mới cho mọi nền tảng số"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\"",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 130,
+      "tags": [
+        "consequence",
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook",
+        "implication"
+      ],
+      "relationType": "question",
+      "sourceText": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\""
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 53,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Nhưng Meta không dừng lại ở đó",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 60,
+      "tags": [
+        "contrast"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Nhưng Meta không dừng lại ở đó"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\"",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 54,
+      "tags": [
+        "consequence",
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "implication"
+      ],
+      "relationType": "question",
+      "sourceText": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\""
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.93,
+      "score": 48,
+      "tags": [
+        "general"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 117,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng ngày của hàng tỷ người dùng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 107,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng ngày của hàng tỷ người dùng"
+    }
+  ]
+}

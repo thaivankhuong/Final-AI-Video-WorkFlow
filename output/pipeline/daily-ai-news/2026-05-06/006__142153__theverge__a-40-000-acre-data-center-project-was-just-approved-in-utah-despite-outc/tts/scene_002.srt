@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:05,902
+Khi hoàn thành, nó sẽ tiêu thụ tới 9 gigawatt điện, trong khi cả bang Utah hiện tại chỉ dùng khoảng 4 gigawatt.

@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:06,367
+Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.

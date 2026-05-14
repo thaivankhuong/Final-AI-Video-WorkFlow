@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "mode": "phrase_v1",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "captionFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/captions/scene_001_caption.json",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_001.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 11
+    },
+    {
+      "sceneId": "scene_002",
+      "captionFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/captions/scene_002_caption.json",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_002.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 14
+    },
+    {
+      "sceneId": "scene_003",
+      "captionFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/captions/scene_003_caption.json",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_003.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 14
+    },
+    {
+      "sceneId": "scene_004",
+      "captionFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/captions/scene_004_caption.json",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_004.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 14
+    },
+    {
+      "sceneId": "scene_005",
+      "captionFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/captions/scene_005_caption.json",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_005.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+  "source": "theverge",
+  "publishedAt": "2026-05-03T19:54:43+00:00",
+  "summary": "Bloomberg recently reported that 39 percent of podcasts over a nine-day period were likely AI-generated, according to data from Podcast Index. Inception Point AI is at the forefront, reportedly publishing 3,000 episodes a week, flooding podcasting apps with low-quality trash. According to Bloomberg: > And the Inception Point team isn’t the only one who’s executing on this type of strategy. In the past nine days or so, 10,871 new podcast feeds have been created; approximately 4,243, or 39%, might",
+  "content": "All the latest in AI ‘music’ Bloomberg recently reported that 39 percent of podcasts over a nine-day period were likely AI-generated, according to data from Podcast Index . Inception Point AI is at the forefront, reportedly publishing 3,000 episodes a week, flooding podcasting apps with low-quality trash. According to Bloomberg : And the Inception Point team isn’t the only one who’s executing on this type of strategy. In the past nine days or so, 10,871 new podcast feeds have been created; approximately 4,243, or 39%, might have been AI-generated, according to the Podcast Index, an open-source platform that tracks the ecosystem",
+  "raw": {
+    "title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+    "published": "2026-05-03T19:54:43+00:00",
+    "summary": "Bloomberg recently reported that 39 percent of podcasts over a nine-day period were likely AI-generated, according to data from Podcast Index. Inception Point AI is at the forefront, reportedly publishing 3,000 episodes a week, flooding podcasting apps with low-quality trash. According to Bloomberg: > And the Inception Point team isn’t the only one who’s executing on this type of strategy. In the past nine days or so, 10,871 new podcast feeds have been created; approximately 4,243, or 39%, might have been AI-generated, according to the Podcast Index, an open-source platform that tracks the ecosystem.",
+    "content": [
+      {
+        "value": "All the latest in AI ‘music’\n\nBloomberg recently reported that 39 percent of podcasts over a nine-day period were likely AI-generated, according to data from Podcast Index . Inception Point AI is at the forefront, reportedly publishing 3,000 episodes a week, flooding podcasting apps with low-quality trash. According to Bloomberg :\n\nAnd the Inception Point team isn’t the only one who’s executing on this type of strategy. In the past nine days or so, 10,871 new podcast feeds have been created; approximately 4,243, or 39%, might have been AI-generated, according to the Podcast Index, an open-source platform that tracks the ecosystem.\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 7.6,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 0.0,
+    "ai_relevance": 0.6,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "OpenAI Tesla receipts and other Musk v. Altman documents."
+  }
+}

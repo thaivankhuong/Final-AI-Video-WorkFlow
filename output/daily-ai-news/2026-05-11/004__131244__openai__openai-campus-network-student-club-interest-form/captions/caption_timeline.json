@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "mode": "phrase_v1",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_001_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_001.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 12
+    },
+    {
+      "sceneId": "scene_002",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_002_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_002.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 10
+    },
+    {
+      "sceneId": "scene_003",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_003_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_003.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 14
+    },
+    {
+      "sceneId": "scene_004",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_004_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_004.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 9
+    },
+    {
+      "sceneId": "scene_005",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_005_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_005.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 15
+    },
+    {
+      "sceneId": "scene_006",
+      "captionFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\captions\\scene_006_caption.json",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_006.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 8
+    }
+  ]
+}

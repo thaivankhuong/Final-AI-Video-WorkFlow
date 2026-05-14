@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:05,159
+tuần thứ hai của vụ kiện giữa elon musk và openai đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết.
+
+2
+00:00:05,328 --> 00:00:16,606
+tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu,chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác.

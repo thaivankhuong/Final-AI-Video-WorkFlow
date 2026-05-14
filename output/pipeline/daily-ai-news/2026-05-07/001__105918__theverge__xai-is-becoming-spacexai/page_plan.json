@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "planner": {
+    "type": "page_plan_fallback",
+    "source": "heuristic_scene_mapping"
+  },
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationHintMs": 5000,
+      "timingWeight": 1.0,
+      "headline": "xAI đổi tên\nthành SpaceXAI",
+      "subheadline": "xAI đã chính thức đổi tên thành SpaceXAI, đánh dấu một bước ngoặt lớn trong chiến lược AI của Elon Musk.",
+      "supportingPoints": [
+        "xAI đổi tên thành SpaceXAI",
+        "Cái tên mới xuất hiện rồi",
+        "Bước ngoặt lớn của Musk"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "headline_hook",
+        "bold_claim",
+        "curiosity_gap"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "signal_cut",
+      "mediaStrategy": "kinetic_typography",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Công bố trong\nthỏa thuận Anthropic",
+      "subheadline": "Thông tin này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic.",
+      "supportingPoints": [
+        "Công bố trong thỏa thuận Anthropic",
+        "Thông tin giữa tuần",
+        "Tin từ thỏa thuận mới"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "news_context",
+        "topic_frame",
+        "clarity"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "xAI sáp nhập\nvào SpaceX",
+      "subheadline": "Elon Musk khẳng định xAI sẽ không còn tồn tại như một công ty riêng biệt nữa, mà sẽ được sáp nhập hoàn toàn v…",
+      "supportingPoints": [
+        "xAI sáp nhập vào SpaceX",
+        "Musk nói thẳng về tương lai",
+        "Động thái rõ ràng"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "explainer_card",
+        "rising_tension",
+        "focused"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "stat_spotlight",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "SpaceX thâu\ntóm xAI",
+      "subheadline": "Quyết định này diễn ra sau khi SpaceX thâu tóm xAI, cho thấy Elon Musk đang đặt cược rất lớn vào việc tích hợ…",
+      "supportingPoints": [
+        "SpaceX thâu tóm xAI",
+        "Bối cảnh thâu tóm",
+        "Musk đặt cược lớn hơn"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "evidence_card",
+        "specific_fact",
+        "credibility"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "stat_callout",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "AI từ mảnh\nghép thành trung tâm",
+      "subheadline": "Trước đây AI chỉ là một phần nhỏ trong hệ sinh thái của Musk, nhưng giờ đã được đặt ở vị trí trung tâm hơn nh…",
+      "supportingPoints": [
+        "AI từ mảnh ghép thành trung tâm",
+        "Vai trò AI thay đổi lớn",
+        "Hệ sinh thái Musk thay đổi"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "key_takeaway",
+        "contrast_reveal",
+        "shock"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "match_cut",
+      "mediaStrategy": "split_compare",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "stat_spotlight",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Tên mới\nphản ánh thực tế",
+      "subheadline": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất mới của công ty dưới SpaceX.",
+      "supportingPoints": [
+        "Tên mới phản ánh thực tế",
+        "Cái tên nói lên tất cả",
+        "Sự thật đằng sau tên"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "evidence_card",
+        "truth_reveal",
+        "credibility"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "match_cut",
+      "mediaStrategy": "stat_callout",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Musk không\ntừ bỏ tham vọng AI",
+      "subheadline": "Tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầ…",
+      "supportingPoints": [
+        "Musk không từ bỏ tham vọng AI",
+        "Tham vọng AI ngày càng lớn",
+        "Dấu hiệu rõ về chiến lược"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "key_takeaway",
+        "reversal",
+        "surprise"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "matrix_grid",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "AI vào tên lửa\nvà vệ tinh",
+      "subheadline": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộn…",
+      "supportingPoints": [
+        "AI vào tên lửa và vệ tinh",
+        "Tầm ứng dụng rộng khắp",
+        "Tầm nhìn của Musk"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "implication_card",
+        "why_it_matters",
+        "concern"
+      ],
+      "motionEnergy": "medium",
+      "transitionHint": "signal_wipe",
+      "mediaStrategy": "icon_stack",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "takeaway_punch",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Thị trường AI\nnóng lên",
+      "subheadline": "Thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi…",
+      "supportingPoints": [
+        "Thị trường AI nóng lên",
+        "Cuộc đua AI ngày càng lớn",
+        "Chiến lược từ tay chơi lớn"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "payoff_card",
+        "punchline_fact",
+        "impact"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "takeaway_card",
+      "factSourceRefs": []
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationHintMs": 6000,
+      "timingWeight": 1.0,
+      "headline": "Tương lai AI\ntrong vũ trụ",
+      "subheadline": "Câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác bi…",
+      "supportingPoints": [
+        "Tương lai AI trong vũ trụ",
+        "Câu chuyện chưa dừng ở đây",
+        "Điều gì tiếp theo cho AI"
+      ],
+      "keyStat": "",
+      "quoteText": "",
+      "visualEmphasis": [
+        "summary_wrapup",
+        "closing_takeaway",
+        "reflection"
+      ],
+      "motionEnergy": "high",
+      "transitionHint": "hold_then_punch",
+      "mediaStrategy": "takeaway_card",
+      "factSourceRefs": []
+    }
+  ]
+}

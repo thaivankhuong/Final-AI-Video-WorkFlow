@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:08,607
+Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome. Đây là bước cần thiết để Codex có thể tương tác trực tiếp với trình duyệt của bạn.

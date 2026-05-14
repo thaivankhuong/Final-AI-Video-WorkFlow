@@ -1,0 +1,838 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Mira Murati, cựu giám đốc kỹ thuật của OpenAI, đã trình bày trước tòa rằng Sam Altman — người từng là CEO của chính công ty này — đã nói dối cô",
+    "contradiction": "Nhưng câu chuyện không dừng ở Murati",
+    "payoff": "Murati xác nhận: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Sam Altman nói"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Cựu đồng sáng lập Ilya Sutskever đã gửi bản ghi nhớ 52 trang đến hội đồng quản trị OpenAI, cáo buộc Sam Altman nói dối và phá hoại nội bộ.",
+      "spokenText": "Có một bản ghi nhớ 52 trang được gửi thẳng đến hội đồng quản trị OpenAI. Tác giả? Cựu đồng sáng lập Ilya Sutskever. Nội dung? Những cáo buộc rất nặng về Sam Altman?",
+      "screenText": "Bản ghi nhớ\n52 trang",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Bản ghi nhớ\n52 trang",
+        "Ilya Sutskever\nlên tiếng",
+        "Cáo buộc nặng\ntừ đồng sáng lập"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Altman từng tuyên bố bộ phận pháp lý của OpenAI đã xác định một mô hình AI mới không cần qua hội đồng an toàn trước khi triển khai.",
+      "spokenText": "Altman từng nói rằng bộ phận pháp lý đã kết luận một mô hình AI mới không nhất thiết phải qua hội đồng an toàn trước khi ra mắt.",
+      "screenText": "Altman tuyên bố\nđiều gì",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Altman tuyên bố\nđiều gì",
+        "Lời của\nAltman",
+        "Bối cảnh\ncần biết"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Murati đặt câu hỏi trực tiếp về tính trung thực của Altman khi đưa ra thông tin đó, tạo áp lực lên câu chuyện.",
+      "spokenText": "Vậy Murati đặt câu hỏi: liệu Altman có nói thật không? Câu hỏi tưởng đơn giản nhưng lại trở thành tâm điểm của mọi sự chú ý.",
+      "screenText": "Murati đặt\ncâu hỏi",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_008"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Murati đặt\ncâu hỏi",
+        "Sự thật\nlà gì",
+        "Áp lực\ntăng cao"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Bức tranh toàn cảnh cho thấy sự thiếu minh bạch trong lãnh đạo là vấn đề cấu trúc tại OpenAI, kèm chi tiết từ bản ghi nhớ của Ilya.",
+      "spokenText": "Đây không chỉ là một sai sót đơn lẻ. Đây là bức tranh rộng hơn về sự thiếu minh bạch trong lãnh đạo. Và Ilya Sutskever đã ghi lại điều đó rất chi tiết trong bản ghi nhớ 52 trang.",
+      "screenText": "Bức tranh\ntoàn cảnh",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6,
+          7
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Bức tranh\ntoàn cảnh",
+        "Vấn đề\nlớn hơn",
+        "Thiếu minh\nbạch"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Murati mô tả công việc của mình là vô cùng khó khăn trong tổ chức phức tạp này, kỳ vọng Altman lãnh đạo rõ ràng hơn.",
+      "spokenText": "Murati không giấu: công việc của cô rất khó khăn trong một tổ chức phức tạp. Cô kỳ vọng Altman dẫn dắt rõ ràng hơn, chứ không phải khiến mọi thứ thêm rối.",
+      "screenText": "Công việc\nkhó khăn",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Công việc\nkhó khăn",
+        "Murati lên\ntiếng",
+        "Kỳ vọng\nAltman"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Murati thẳng thắn thừa nhận hành vi của Altman đã khiến cô làm việc khó khăn hơn, đồng thời nhắc lại chi tiết từ bản ghi nhớ của Ilya.",
+      "spokenText": "Chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn. Murati nói thẳng điều này. Còn Ilya trong bản ghi nhớ 52 trang đã mô tả một mô hình hành vi nhất quán về việc nói dối và phá hoại nội bộ.",
+      "screenText": "Hành vi\nAltman",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          4,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Hành vi\nAltman",
+        "Lời thú\nnhận",
+        "Thêm chi\ntiết"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Murati xác nhận những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với lời của Sam Altman, tạo ra bước ngoặt quan trọng.",
+      "spokenText": "Rồi Murati xác nhận một điều quan trọng: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Altman nói. Đây mới là phần nghiêm trọng.",
+      "screenText": "Jason Kwon\nkhông trùng",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Jason Kwon\nkhông trùng",
+        "Bước ngoặt\nquan trọng",
+        "Sự thật\nlộ ra"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Để đảm bảo an toàn, Murati đã chủ động đảm bảo mô hình vẫn phải đi qua hội đồng an toàn dù Altman nói khác.",
+      "spokenText": "Vì vậy, để đảm bảo an toàn, Murati đã chủ động yêu cầu mô hình đó vẫn phải qua hội đồng an toàn, bất chấp những gì Altman đã nói.",
+      "screenText": "Hội đồng\nan toàn",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_010"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Hội đồng\nan toàn",
+        "Quyết định\ncủa Murati",
+        "Đảm bảo\nan toàn"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Sự thiếu minh bạch trong lãnh đạo đã trở thành vấn đề cấu trúc tại OpenAI, ảnh hưởng đến quyết định an toàn và những người giữ vững tiêu chuẩn.",
+      "spokenText": "Vấn đề không nằm ở một sai lầm đơn lẻ. Đây là vấn đề cấu trúc trong lãnh đạo OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến những người đang cố gắng giữ vững tiêu chuẩn của tổ chức.",
+      "screenText": "Vấn đề\ncấu trúc",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006",
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          6,
+          7
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Vấn đề\ncấu trúc",
+        "Lãnh đạo\nOpenAI",
+        "Điểm chốt\nquan trọng"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Cựu đồng sáng lập Ilya Sutskever đã nêu rõ trong bản ghi nhớ 52 trang gửi hội đồng quản trị, để lại câu hỏi lớn về tương lai của công ty.",
+      "spokenText": "Cựu đồng sáng lập Ilya Sutskever đã ghi lại tất cả trong bản ghi nhớ 52 trang gửi hội đồng quản trị. Câu chuyện này chắc chắn chưa kết thúc.",
+      "screenText": "Câu chuyện\nchưa kết thúc",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Câu chuyện\nchưa kết thúc",
+        "Điều còn\nđọng lại",
+        "OpenAI\nphía trước"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-07T15:44:14.452257+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": "MiniMax-M2.7",
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json",
+      "page_plan.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 11876 (char 11875)",
+    "warnings": [
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=28 errors=0 warnings=18",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative sentence.too-many-clauses: scene_001 - spokenText contains more than two sentence chunks.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_006 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=28 errors=0 warnings=18",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative sentence.too-many-clauses: scene_001 - spokenText contains more than two sentence chunks.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat."
+    ]
+  }
+}

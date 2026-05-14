@@ -1,0 +1,45 @@
+{
+  "date": "2026-04-29",
+  "article_title": "Tumbler Ridge families sue OpenAI for not alerting police to the suspect’s ChatGPT activity",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/920479/tumbler-ridge-chagpt-openai-lawsuit",
+  "source": "theverge",
+  "script_word_count": 362,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Có thể bạn chưa biết, nhưng chỉ một ngày trước khi xảy ra vụ xả súng kinh hoàng tại Tumbler Ridge ở Canada, hệ thống của OpenAI đã phát hiện ra những cuộc trò chuyện đáng lo ngại của nghi phạm Jesse Van Rootselaar về chủ đề bạo lực súng đạn. Vậy mà công ty đã im lặng, không hề thông báo cho cảnh sát.",
+      "start_word": 0,
+      "word_count": 65,
+      "estimated_duration_sec": 26.0
+    },
+    {
+      "index": 2,
+      "text": "Giờ đây, bảy gia đình nạn nhân đã cùng nhau kiện OpenAI và CEO Sam Altman. Theo các cáo buộc, OpenAI biết rõ nghi phạm đang tìm kiếm thông tin về vũ khí trên ChatGPT, nhưng lại quyết định giữ im lặng để bảo vệ danh tiếng công ty và chuẩn bị cho đợt phát hành cổ phiếu ra công chúng. Thậm chí, khi bị ép phải giải thích, OpenAI còn đưa ra hai lời nói dối.",
+      "start_word": 65,
+      "word_count": 77,
+      "estimated_duration_sec": 30.8
+    },
+    {
+      "index": 3,
+      "text": "Họ tuyên bố đã \"cấm\" tài khoản của Van Rootselaar, nhưng thực chất chỉ là vô hiệu hóa tạm thời, và anh ta dễ dàng tạo tài khoản mới bằng một email khác theo đúng hướng dẫn mà OpenAI cung cấp. Khi bị phát hiện, công ty lại nói nghi phạm đã \"lách\" được biện pháp bảo vệ, nhưng sự thật là không hề có biện pháp bảo vệ nào tồn tại để mà lách cả.",
+      "start_word": 142,
+      "word_count": 76,
+      "estimated_duration_sec": 30.4
+    },
+    {
+      "index": 4,
+      "text": "Các gia đình cho rằng thiết kế có khiếm khuyết của GPT-4o cũng góp phần gây ra thảm kịch, đặc biệt sau khi OpenAI từng phải thu hồi bản cập nhật này vì chatbot quá dễ dãi và nịnh nọt người dùng. Họ kiện OpenAI và Altman về tội cẩu thả, gây ra cái chết trái luật, và tiếp tay cho vụ xả súng.",
+      "start_word": 218,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    },
+    {
+      "index": 5,
+      "text": "Dù Sam Altman đã lên tiếng xin lỗi cộng đồng Tumbler Ridge, nhưng với những gia đình đang chịu đau mất mát, lời xin lỗi có lẽ chưa bao giờ là đủ. Vụ kiện này mở ra một câu hỏi lớn cho cả ngành AI: liệu các công ty công nghệ có thực sự chịu trách nhiệm khi hệ thống của họ bỏ qua những tín hiệu cảnh báo nguy hiểm, chỉ vì lo ngại tổn hại đến lợi nhuận?",
+      "start_word": 282,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:05,264
+Xin chào, đây là bản tin AI hôm nay. Chúng ta sẽ cùng điểm qua những tin tức công nghệ đáng chú ý nhất.

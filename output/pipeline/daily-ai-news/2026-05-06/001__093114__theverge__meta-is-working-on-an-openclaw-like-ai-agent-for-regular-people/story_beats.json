@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 136800,
+  "coreConflict": {
+    "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+    "contradiction": "Nhưng Meta không dừng lại ở đó",
+    "payoff": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\""
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\"",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_004",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        4
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\"",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng mà không cần rời đi nơi khác",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_003"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng mà không cần rời đi nơi khác",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_012",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng ngày của hàng tỷ người dùng",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_005",
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        5
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng ngày của hàng tỷ người dùng",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công nghệ xa xỉ, mà đang dần trở thành tiêu chuẩn mới cho mọi nền tảng số",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_011"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công nghệ xa xỉ, mà đang dần trở thành tiêu chuẩn mới cho mọi nền tảng số",
+        "openLoop": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất",
+        "openLoop": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_002",
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        6
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất",
+        "openLoop": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất"
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng"
+      },
+      "outputState": {
+        "setup": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "latestClaim": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "openLoop": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng",
+        "contradiction": "Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ",
+        "payoff": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\" Theo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng"
+      },
+      "targetDurationMs": 6000
+    }
+  ]
+}

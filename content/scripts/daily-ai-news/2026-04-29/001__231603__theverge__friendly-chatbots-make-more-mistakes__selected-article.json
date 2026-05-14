@@ -1,0 +1,27 @@
+{
+  "title": "Friendly chatbots make more mistakes.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/920341/friendly-chatbots-make-more-mistakes",
+  "source": "theverge",
+  "publishedAt": "2026-04-29T15:00:00+00:00",
+  "summary": "That’s the finding of a new study from researchers at the University of Oxford, published in Nature today. The researchers found AI chatbots trained to be warmer were significantly more likely to make factual errors and agree with false beliefs than the originals. Cold models didn’t experience the same drop in accuracy. [Link: Training language models to be warm can reduce factual accuracy and increase sycophancy | https://www.nature.com/articles/s41586-026-10410-0 | nature.com]",
+  "content": "That’s the finding of a new study from researchers at the University of Oxford, published in Nature today. The researchers found AI chatbots trained to be warmer were significantly more likely to make factual errors and agree with false beliefs than the originals. Cold models didn’t experience the same drop in accuracy. [ nature.com ] A free daily digest of the news that matters most.",
+  "raw": {
+    "title": "Friendly chatbots make more mistakes.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/920341/friendly-chatbots-make-more-mistakes",
+    "published": "2026-04-29T15:00:00+00:00",
+    "summary": "That’s the finding of a new study from researchers at the University of Oxford, published in Nature today. The researchers found AI chatbots trained to be warmer were significantly more likely to make factual errors and agree with false beliefs than the originals. Cold models didn’t experience the same drop in accuracy. [Link: Training language models to be warm can reduce factual accuracy and increase sycophancy | https://www.nature.com/articles/s41586-026-10410-0 | nature.com]",
+    "content": [
+      {
+        "value": "That’s the finding of a new study from researchers at the University of Oxford, published in Nature today. The researchers found AI chatbots trained to be warmer were significantly more likely to make factual errors and agree with false beliefs than the originals. Cold models didn’t experience the same drop in accuracy.\n\n[ nature.com ]\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 11.3,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 1.5,
+    "ai_relevance": 0.8,
+    "source_priority": 3.0,
+    "video_potential": 3.0
+  }
+}

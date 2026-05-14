@@ -1,0 +1,136 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và biến cộng đồng trường học của mình thành một không gian sáng tạo với trí tuệ nhân tạo. Vậy điều gì khiến chương trình này đáng chú ý?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nói cách khác, đây là cánh cổng",
+      "lines": [
+        "Nói cách khác,",
+        "đây là cánh cổng"
+      ],
+      "startMs": 0,
+      "endMs": 1552,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 2,
+      "text": "để sinh viên tiếp cận",
+      "lines": [
+        "để sinh viên tiếp cận"
+      ],
+      "startMs": 1552,
+      "endMs": 2607,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "các công cụ AI thực sự,",
+      "lines": [
+        "các công cụ AI thực sự,"
+      ],
+      "startMs": 2607,
+      "endMs": 3725,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tổ chức sự kiện chuyên sâu,",
+      "lines": [
+        "tổ chức sự kiện chuyên sâu,"
+      ],
+      "startMs": 3725,
+      "endMs": 5091,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và biến cộng đồng",
+      "lines": [
+        "và biến cộng đồng"
+      ],
+      "startMs": 5091,
+      "endMs": 5960,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trường học của mình thành",
+      "lines": [
+        "trường học của mình thành"
+      ],
+      "startMs": 5960,
+      "endMs": 7264,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 7,
+      "text": "một không gian sáng tạo",
+      "lines": [
+        "một không gian sáng tạo"
+      ],
+      "startMs": 7264,
+      "endMs": 8444,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 8,
+      "text": "với trí tuệ nhân tạo.",
+      "lines": [
+        "với trí tuệ nhân tạo."
+      ],
+      "startMs": 8444,
+      "endMs": 9499,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Vậy điều gì khiến chương",
+      "lines": [
+        "Vậy điều gì khiến chương"
+      ],
+      "startMs": 9499,
+      "endMs": 10741,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 10,
+      "text": "trình này đáng chú ý?",
+      "lines": [
+        "trình này đáng chú ý?"
+      ],
+      "startMs": 10741,
+      "endMs": 11796,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-03",
+  "article_title": "Claude for Creative Work",
+  "article_url": "https://www.anthropic.com/news/claude-for-creative-work",
+  "source": "anthropic",
+  "script_word_count": 347,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Này, bạn có biết là các nhà sáng tạo nghệ thuật số đang có thêm một \"trợ lý\" cực kỳ mạnh mẽ không? Anthropic vừa công bố bộ công cụ kết nối mới giúp Claude làm việc trực tiếp cùng những phần mềm sáng tạo mà giới chuyên nghiệp yêu thích. Điều đầu tiên cần nhấn mạnh: Claude không thay thế được gu thẩm mỹ hay trí tưởng tượng của bạn đâu.",
+      "start_word": 0,
+      "word_count": 72,
+      "estimated_duration_sec": 28.8
+    },
+    {
+      "index": 2,
+      "text": "Nhưng nó có thể mở ra những cách làm việc hoàn toàn mới. Tưởng tượng bạn có thể brainstorm ý tưởng nhanh hơn, mở rộng bộ kỹ năng, thậm chí dám nhận những dự án quy mô lớn hơn mà trước đây e ngại. Đó là chưa kể Claude có thể loại bỏ những công đoạn lặp đi lặp lại, những việc tốn thời gian nhưng máy móc.",
+      "start_word": 72,
+      "word_count": 68,
+      "estimated_duration_sec": 27.2
+    },
+    {
+      "index": 3,
+      "text": "Và đây mới là điểm thú vị: bộ kết nối mới này cho phép Claude tích hợp trực tiếp vào các công cụ bạn đã dùng quen thuộc. Ví dụ điển hình là Blender, phần mềm tạo hình 3D miễn phí được dùng rộng rãi trong game indie, đồ họa chuyển động, kiến trúc và cả phim ảnh.",
+      "start_word": 140,
+      "word_count": 58,
+      "estimated_duration_sec": 23.2
+    },
+    {
+      "index": 4,
+      "text": "Giờ đây, các nghệ sĩ 3D có thể nhờ Claude phân tích và gỡ lỗi toàn bộ cảnh phim, viết kịch bản tự động xử lý hàng loạt đối tượng, thậm chí thêm công cụ mới ngay vào giao diện Blender. Anthropic còn đóng góp tài chính để hỗ trợ phát triển Blender, và vì kết nối này dựa trên giao thức MCP nên các mô hình AI khác cũng có thể sử dụng được.",
+      "start_word": 198,
+      "word_count": 75,
+      "estimated_duration_sec": 30.0
+    },
+    {
+      "index": 5,
+      "text": "Ngoài ra, Anthropic còn hợp tác với các trường nghệ thuật hàng đầu như RISD, Ringling College và Goldsmiths để đưa Claude vào chương trình giảng dạy cho sinh viên và giảng viên. Nhìn chung, đây là bước đi cho thấy AI đang dần trở thành công cụ hỗ trợ đắc lực cho giới sáng tạo, giúp họ tập trung vào phần quan trọng nhất: chính là ý tưởng và cảm hứng của họ.",
+      "start_word": 273,
+      "word_count": 74,
+      "estimated_duration_sec": 29.6
+    }
+  ]
+}

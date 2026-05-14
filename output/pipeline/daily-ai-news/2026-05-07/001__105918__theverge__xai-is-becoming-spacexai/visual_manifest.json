@@ -1,0 +1,285 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "xAI đổi tên\nthành SpaceXAI",
+        "bodyText": "xAI đã chính thức đổi tên thành SpaceXAI, đánh dấu một bước ngoặt lớn trong chiến lược AI của Elon Musk.",
+        "visualRole": [
+          "headline_hook",
+          "bold_claim",
+          "curiosity_gap"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "xAI đổi tên thành SpaceXAI",
+          "Cái tên mới xuất hiện rồi",
+          "Bước ngoặt lớn của Musk"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Công bố trong\nthỏa thuận Anthropic",
+        "bodyText": "Thông tin này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic.",
+        "visualRole": [
+          "news_context",
+          "topic_frame",
+          "clarity"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Công bố trong thỏa thuận Anthropic",
+          "Thông tin giữa tuần",
+          "Tin từ thỏa thuận mới"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "xAI sáp nhập\nvào SpaceX",
+        "bodyText": "Elon Musk khẳng định xAI sẽ không còn tồn tại như một công ty riêng biệt nữa, mà sẽ được sáp nhập hoàn toàn v…",
+        "visualRole": [
+          "explainer_card",
+          "rising_tension",
+          "focused"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "xAI sáp nhập vào SpaceX",
+          "Musk nói thẳng về tương lai",
+          "Động thái rõ ràng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "stat_spotlight",
+      "durationMs": 6000,
+      "visual": {
+        "component": "StatSpotlightPage",
+        "backgroundStyle": "gradient_stat_signal",
+        "animationPreset": "count_focus",
+        "headlineText": "SpaceX thâu\ntóm xAI",
+        "bodyText": "Quyết định này diễn ra sau khi SpaceX thâu tóm xAI, cho thấy Elon Musk đang đặt cược rất lớn vào việc tích hợ…",
+        "visualRole": [
+          "evidence_card",
+          "specific_fact",
+          "credibility"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "SpaceX thâu tóm xAI",
+          "Bối cảnh thâu tóm",
+          "Musk đặt cược lớn hơn"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "AI từ mảnh\nghép thành trung tâm",
+        "bodyText": "Trước đây AI chỉ là một phần nhỏ trong hệ sinh thái của Musk, nhưng giờ đã được đặt ở vị trí trung tâm hơn nh…",
+        "visualRole": [
+          "key_takeaway",
+          "contrast_reveal",
+          "shock"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "AI từ mảnh ghép thành trung tâm",
+          "Vai trò AI thay đổi lớn",
+          "Hệ sinh thái Musk thay đổi"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "stat_spotlight",
+      "durationMs": 6000,
+      "visual": {
+        "component": "StatSpotlightPage",
+        "backgroundStyle": "gradient_stat_signal",
+        "animationPreset": "count_focus",
+        "headlineText": "Tên mới\nphản ánh thực tế",
+        "bodyText": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất mới của công ty dưới SpaceX.",
+        "visualRole": [
+          "evidence_card",
+          "truth_reveal",
+          "credibility"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tên mới phản ánh thực tế",
+          "Cái tên nói lên tất cả",
+          "Sự thật đằng sau tên"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Musk không\ntừ bỏ tham vọng AI",
+        "bodyText": "Tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầ…",
+        "visualRole": [
+          "key_takeaway",
+          "reversal",
+          "surprise"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Musk không từ bỏ tham vọng AI",
+          "Tham vọng AI ngày càng lớn",
+          "Dấu hiệu rõ về chiến lược"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "AI vào tên lửa\nvà vệ tinh",
+        "bodyText": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộn…",
+        "visualRole": [
+          "implication_card",
+          "why_it_matters",
+          "concern"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "AI vào tên lửa và vệ tinh",
+          "Tầm ứng dụng rộng khắp",
+          "Tầm nhìn của Musk"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Thị trường AI\nnóng lên",
+        "bodyText": "Thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi…",
+        "visualRole": [
+          "payoff_card",
+          "punchline_fact",
+          "impact"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Thị trường AI nóng lên",
+          "Cuộc đua AI ngày càng lớn",
+          "Chiến lược từ tay chơi lớn"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Tương lai AI\ntrong vũ trụ",
+        "bodyText": "Câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác bi…",
+        "visualRole": [
+          "summary_wrapup",
+          "closing_takeaway",
+          "reflection"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tương lai AI trong vũ trụ",
+          "Câu chuyện chưa dừng ở đây",
+          "Điều gì tiếp theo cho AI"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

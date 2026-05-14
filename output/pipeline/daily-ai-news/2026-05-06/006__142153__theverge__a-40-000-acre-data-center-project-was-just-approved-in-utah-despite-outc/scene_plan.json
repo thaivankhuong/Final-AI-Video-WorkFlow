@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-07T10:43:55.999971+07:00",
+  "planner": {
+    "type": "heuristic_fallback",
+    "model": null,
+    "stage": "fallback",
+    "implementationStatus": "stable",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json",
+      "page_plan.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "Unterminated string starting at: line 1 column 10034 (char 10033); generic editorial fallback failed: Unterminated string starting at: line 1 column 2146 (char 2145)"
+  },
+  "videoInputRef": "video_input.json",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "hook scene for AI news short video",
+      "contentSummary": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất.",
+      "spokenText": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất.",
+      "screenText": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và...",
+      "duration": {
+        "estimatedDurationMs": 26800,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 600
+      },
+      "tts": {
+        "voiceStyle": "curious_high_energy",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "news scene for AI news short video",
+      "contentSummary": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi. Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang.",
+      "spokenText": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi. Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang.",
+      "screenText": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 giga...",
+      "duration": {
+        "estimatedDurationMs": 21200,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 500
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.98,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "explain scene for AI news short video",
+      "contentSummary": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank. Điều này cho thấy ai đang đặt cược vào nhu cầu khổng lồ về hạ tầng AI trong tương lai. Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này.",
+      "spokenText": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank. Điều này cho thấy ai đang đặt cược vào nhu cầu khổng lồ về hạ tầng AI trong tương lai. Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này.",
+      "screenText": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen t...",
+      "duration": {
+        "estimatedDurationMs": 28000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 600
+      },
+      "tts": {
+        "voiceStyle": "calm_explain",
+        "speed": 0.94,
+        "emotion": "calm_explain",
+        "energy": "low",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "important",
+      "purpose": "important scene for AI news short video",
+      "contentSummary": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt.",
+      "spokenText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt.",
+      "screenText": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động th...",
+      "duration": {
+        "estimatedDurationMs": 29200,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 750
+      },
+      "tts": {
+        "voiceStyle": "serious_focus",
+        "speed": 0.92,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "summary",
+      "purpose": "summary scene for AI news short video",
+      "contentSummary": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá.",
+      "spokenText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá.",
+      "screenText": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ đư...",
+      "duration": {
+        "estimatedDurationMs": 19600,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 700
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.96,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đó là lý do câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác biệt từ giờ trở đi.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đó là lý do câu",
+      "lines": [
+        "Đó là lý do câu"
+      ],
+      "startMs": 0,
+      "endMs": 748,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 2,
+      "text": "chuyện SpaceXAI đáng để theo dõi.",
+      "lines": [
+        "chuyện SpaceXAI đáng để theo dõi."
+      ],
+      "startMs": 748,
+      "endMs": 2653,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 33
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Tương lai của AI",
+      "lines": [
+        "Tương lai của AI"
+      ],
+      "startMs": 2653,
+      "endMs": 3537,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "trong ngành vũ trụ và không",
+      "lines": [
+        "trong ngành vũ trụ và không"
+      ],
+      "startMs": 3537,
+      "endMs": 5034,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "gian có thể sẽ rất",
+      "lines": [
+        "gian có thể sẽ rất"
+      ],
+      "startMs": 5034,
+      "endMs": 5986,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "khác biệt từ giờ trở đi.",
+      "lines": [
+        "khác biệt từ giờ trở đi."
+      ],
+      "startMs": 5986,
+      "endMs": 7279,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

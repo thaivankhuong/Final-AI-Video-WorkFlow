@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_005.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cuộc chiến pháp lý giữa hai bên vẫn đang tiếp diễn và hứa hẹn sẽ còn nhiều diễn biến mới. Chúng ta sẽ tiếp tục cập nhật để mọi người nắm bắt tình hình.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cuộc chiến pháp lý giữa",
+      "lines": [
+        "Cuộc chiến pháp lý giữa"
+      ],
+      "startMs": 0,
+      "endMs": 1588,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "hai bên vẫn đang tiếp diễn",
+      "lines": [
+        "hai bên vẫn đang tiếp diễn"
+      ],
+      "startMs": 1588,
+      "endMs": 3343,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và hứa hẹn sẽ",
+      "lines": [
+        "và hứa hẹn sẽ"
+      ],
+      "startMs": 3343,
+      "endMs": 4179,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 4,
+      "text": "còn nhiều diễn biến mới.",
+      "lines": [
+        "còn nhiều diễn biến mới."
+      ],
+      "startMs": 4179,
+      "endMs": 5851,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Chúng ta sẽ tiếp",
+      "lines": [
+        "Chúng ta sẽ tiếp"
+      ],
+      "startMs": 5851,
+      "endMs": 6938,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 6,
+      "text": "tục cập nhật để mọi",
+      "lines": [
+        "tục cập nhật để mọi"
+      ],
+      "startMs": 6938,
+      "endMs": 8192,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 7,
+      "text": "người nắm bắt tình hình.",
+      "lines": [
+        "người nắm bắt tình hình."
+      ],
+      "startMs": 8192,
+      "endMs": 9864,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

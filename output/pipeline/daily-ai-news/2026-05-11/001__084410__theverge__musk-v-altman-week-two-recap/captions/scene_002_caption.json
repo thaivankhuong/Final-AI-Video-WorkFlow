@@ -1,0 +1,76 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Phía Musk vẫn giữ nguyên lập trường, cáo buộc OpenAI đã từ bỏ sứ mệnh phi lợi nhuận mà tổ chức này được xây dựng lên từ đầu.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Phía Musk vẫn giữ nguyên lập trường,",
+      "lines": [
+        "Phía Musk vẫn giữ",
+        "nguyên lập trường,"
+      ],
+      "startMs": 0,
+      "endMs": 2011,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 36
+    },
+    {
+      "phraseIndex": 2,
+      "text": "cáo buộc OpenAI đã từ bỏ",
+      "lines": [
+        "cáo buộc OpenAI đã từ bỏ"
+      ],
+      "startMs": 2011,
+      "endMs": 3285,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "sứ mệnh phi lợi nhuận",
+      "lines": [
+        "sứ mệnh phi lợi nhuận"
+      ],
+      "startMs": 3285,
+      "endMs": 4425,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mà tổ chức này được",
+      "lines": [
+        "mà tổ chức này được"
+      ],
+      "startMs": 4425,
+      "endMs": 5430,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "xây dựng lên từ đầu.",
+      "lines": [
+        "xây dựng lên từ đầu."
+      ],
+      "startMs": 5430,
+      "endMs": 6502,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank. Điều này cho thấy ai đang đặt cược vào nhu cầu khổng lồ về hạ tầng AI trong tương lai. Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Dự án được đầu tư bởi",
+      "lines": [
+        "Dự án được đầu tư bởi"
+      ],
+      "startMs": 0,
+      "endMs": 569,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "một nhóm các nhà đầu tư,",
+      "lines": [
+        "một nhóm các nhà đầu tư,"
+      ],
+      "startMs": 569,
+      "endMs": 1244,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong đó có cái",
+      "lines": [
+        "trong đó có cái"
+      ],
+      "startMs": 1244,
+      "endMs": 1671,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tên khá quen thuộc",
+      "lines": [
+        "tên khá quen thuộc"
+      ],
+      "startMs": 1671,
+      "endMs": 2204,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 5,
+      "text": "với khán giả Việt Nam,",
+      "lines": [
+        "với khán giả Việt Nam,"
+      ],
+      "startMs": 2204,
+      "endMs": 2844,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đó là Kevin O'Leary",
+      "lines": [
+        "đó là Kevin O'Leary"
+      ],
+      "startMs": 2844,
+      "endMs": 3413,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 7,
+      "text": "từ chương trình Shark Tank.",
+      "lines": [
+        "từ chương trình Shark Tank."
+      ],
+      "startMs": 3413,
+      "endMs": 4231,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 8,
+      "text": "Điều này cho thấy ai",
+      "lines": [
+        "Điều này cho thấy ai"
+      ],
+      "startMs": 4231,
+      "endMs": 4800,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 9,
+      "text": "đang đặt cược vào nhu",
+      "lines": [
+        "đang đặt cược vào nhu"
+      ],
+      "startMs": 4800,
+      "endMs": 5404,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 10,
+      "text": "cầu khổng lồ về hạ",
+      "lines": [
+        "cầu khổng lồ về hạ"
+      ],
+      "startMs": 5404,
+      "endMs": 5902,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 11,
+      "text": "tầng AI trong tương lai.",
+      "lines": [
+        "tầng AI trong tương lai."
+      ],
+      "startMs": 5902,
+      "endMs": 6613,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 12,
+      "text": "Tuy nhiên, cộng đồng địa",
+      "lines": [
+        "Tuy nhiên, cộng đồng địa"
+      ],
+      "startMs": 6613,
+      "endMs": 7324,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 13,
+      "text": "phương tại Utah đã phản",
+      "lines": [
+        "phương tại Utah đã phản"
+      ],
+      "startMs": 7324,
+      "endMs": 7999,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 14,
+      "text": "đối kịch liệt dự án này.",
+      "lines": [
+        "đối kịch liệt dự án này."
+      ],
+      "startMs": 7999,
+      "endMs": 8673,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

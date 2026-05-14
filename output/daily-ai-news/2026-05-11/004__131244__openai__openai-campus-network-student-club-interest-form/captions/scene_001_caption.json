@@ -1,0 +1,159 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Có một thế hệ sinh viên",
+      "lines": [
+        "Có một thế hệ sinh viên"
+      ],
+      "startMs": 0,
+      "endMs": 1161,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đang tiếp quản cuộc chơi AI,",
+      "lines": [
+        "đang tiếp quản cuộc chơi AI,"
+      ],
+      "startMs": 1161,
+      "endMs": 2645,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và OpenAI đang đặt",
+      "lines": [
+        "và OpenAI đang đặt"
+      ],
+      "startMs": 2645,
+      "endMs": 3613,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "cược lớn vào họ.",
+      "lines": [
+        "cược lớn vào họ."
+      ],
+      "startMs": 3613,
+      "endMs": 4452,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 5,
+      "text": "OpenAI vừa ra mắt chương",
+      "lines": [
+        "OpenAI vừa ra mắt chương"
+      ],
+      "startMs": 4452,
+      "endMs": 5742,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trình mang tên Campus Network",
+      "lines": [
+        "trình mang tên Campus Network"
+      ],
+      "startMs": 5742,
+      "endMs": 7355,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 7,
+      "text": "– một mạng lưới kết",
+      "lines": [
+        "– một mạng lưới kết"
+      ],
+      "startMs": 7355,
+      "endMs": 8323,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "nối các câu lạc bộ",
+      "lines": [
+        "nối các câu lạc bộ"
+      ],
+      "startMs": 8323,
+      "endMs": 9226,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "sinh viên trên toàn thế giới,",
+      "lines": [
+        "sinh viên trên toàn thế giới,"
+      ],
+      "startMs": 9226,
+      "endMs": 10774,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 10,
+      "text": "nơi mà các bạn không chỉ",
+      "lines": [
+        "nơi mà các bạn không chỉ"
+      ],
+      "startMs": 10774,
+      "endMs": 12000,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 11,
+      "text": "là người học công nghệ mà",
+      "lines": [
+        "là người học công nghệ mà"
+      ],
+      "startMs": 12000,
+      "endMs": 13290,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "còn là người xây dựng nó.",
+      "lines": [
+        "còn là người xây dựng nó."
+      ],
+      "startMs": 13290,
+      "endMs": 14580,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

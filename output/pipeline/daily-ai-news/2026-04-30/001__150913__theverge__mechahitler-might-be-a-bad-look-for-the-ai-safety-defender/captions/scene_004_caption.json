@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Savitt khóa lập luận ở đây: Musk xây hình ảnh bảo vệ an toàn AI, nhưng chính xAI lại bị hỏi là có đi ngược lời đó không?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Savitt khóa lập luận ở đây:",
+      "lines": [
+        "Savitt khóa lập luận ở đây:"
+      ],
+      "startMs": 0,
+      "endMs": 1942,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Musk xây hình ảnh",
+      "lines": [
+        "Musk xây hình ảnh"
+      ],
+      "startMs": 1942,
+      "endMs": 3178,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "bảo vệ an toàn AI,",
+      "lines": [
+        "bảo vệ an toàn AI,"
+      ],
+      "startMs": 3178,
+      "endMs": 4414,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nhưng chính xAI lại",
+      "lines": [
+        "nhưng chính xAI lại"
+      ],
+      "startMs": 4414,
+      "endMs": 5826,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "bị hỏi là có",
+      "lines": [
+        "bị hỏi là có"
+      ],
+      "startMs": 5826,
+      "endMs": 6620,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 12
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đi ngược lời đó không?",
+      "lines": [
+        "đi ngược lời đó không?"
+      ],
+      "startMs": 6620,
+      "endMs": 8208,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

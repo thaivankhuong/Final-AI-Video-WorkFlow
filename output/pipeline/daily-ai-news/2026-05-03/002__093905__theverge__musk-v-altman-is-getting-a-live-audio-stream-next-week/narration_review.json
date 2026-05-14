@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "score": 88,
+  "errors": [],
+  "warnings": [
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_003",
+      "nextSceneId": "scene_004"
+    },
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_008",
+      "nextSceneId": "scene_009"
+    },
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_009",
+      "nextSceneId": "scene_010"
+    }
+  ],
+  "sceneChecks": [],
+  "adjacencyChecks": [
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_003",
+      "nextSceneId": "scene_004"
+    },
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_008",
+      "nextSceneId": "scene_009"
+    },
+    {
+      "ruleId": "continuity.bridge-weak",
+      "severity": "warning",
+      "scope": "adjacent",
+      "message": "Scene transition may be too abrupt in audio-only listening.",
+      "sceneId": "scene_009",
+      "nextSceneId": "scene_010"
+    }
+  ],
+  "globalChecks": [],
+  "summary": {
+    "sceneCount": 10,
+    "errorCount": 0,
+    "warningCount": 3
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đáng chú ý là Thay",
+      "lines": [
+        "Đáng chú ý là Thay"
+      ],
+      "startMs": 0,
+      "endMs": 1082,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "vì đội ngũ nhà thiết",
+      "lines": [
+        "vì đội ngũ nhà thiết"
+      ],
+      "startMs": 1082,
+      "endMs": 2319,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "kế ngồi brainstorm ý tưởng,",
+      "lines": [
+        "kế ngồi brainstorm ý tưởng,"
+      ],
+      "startMs": 2319,
+      "endMs": 4097,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nhiều thương hiệu giờ",
+      "lines": [
+        "nhiều thương hiệu giờ"
+      ],
+      "startMs": 4097,
+      "endMs": 5488,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "đây sử dụng trí tuệ,",
+      "lines": [
+        "đây sử dụng trí tuệ,"
+      ],
+      "startMs": 5488,
+      "endMs": 6725,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đồng thời kết hợp.",
+      "lines": [
+        "đồng thời kết hợp."
+      ],
+      "startMs": 6725,
+      "endMs": 7884,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

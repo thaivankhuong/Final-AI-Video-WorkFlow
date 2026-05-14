@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhờ thiết kế nhóm tab theo từng tác vụ cụ thể, Codex giúp bạn giữ được các tab đang sử dụng mà không bị gián đoạn. Bạn có thể xử lý nhiều công việc khác nhau trong cùng một phiên làm việc mà không cần chuyển đổi liên tục.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhờ thiết kế nhóm tab",
+      "lines": [
+        "Nhờ thiết kế nhóm tab"
+      ],
+      "startMs": 0,
+      "endMs": 1010,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "theo từng tác vụ cụ thể,",
+      "lines": [
+        "theo từng tác vụ cụ thể,"
+      ],
+      "startMs": 1010,
+      "endMs": 2138,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Codex giúp bạn giữ được",
+      "lines": [
+        "Codex giúp bạn giữ được"
+      ],
+      "startMs": 2138,
+      "endMs": 3266,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "các tab đang sử dụng",
+      "lines": [
+        "các tab đang sử dụng"
+      ],
+      "startMs": 3266,
+      "endMs": 4216,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "mà không bị gián đoạn.",
+      "lines": [
+        "mà không bị gián đoạn."
+      ],
+      "startMs": 4216,
+      "endMs": 5285,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Bạn có thể xử lý",
+      "lines": [
+        "Bạn có thể xử lý"
+      ],
+      "startMs": 5285,
+      "endMs": 5998,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 7,
+      "text": "nhiều công việc khác nhau",
+      "lines": [
+        "nhiều công việc khác nhau"
+      ],
+      "startMs": 5998,
+      "endMs": 7245,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trong cùng một phiên",
+      "lines": [
+        "trong cùng một phiên"
+      ],
+      "startMs": 7245,
+      "endMs": 8255,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 9,
+      "text": "làm việc mà không",
+      "lines": [
+        "làm việc mà không"
+      ],
+      "startMs": 8255,
+      "endMs": 9087,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 10,
+      "text": "cần chuyển đổi liên tục.",
+      "lines": [
+        "cần chuyển đổi liên tục."
+      ],
+      "startMs": 9087,
+      "endMs": 10275,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

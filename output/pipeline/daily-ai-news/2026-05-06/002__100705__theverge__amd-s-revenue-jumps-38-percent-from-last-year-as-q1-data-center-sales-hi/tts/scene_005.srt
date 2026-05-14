@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:04,834
+Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý.
+
+2
+00:00:05,004 --> 00:00:12,613
+Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.

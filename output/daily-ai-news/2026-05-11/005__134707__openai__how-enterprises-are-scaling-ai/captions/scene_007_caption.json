@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Không có khung quản trị, AI sẽ nhanh chóng trở thành mớ hỗn độn không ai kiểm soát. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Không có khung quản trị,",
+      "lines": [
+        "Không có khung quản trị,"
+      ],
+      "startMs": 0,
+      "endMs": 1354,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 2,
+      "text": "AI sẽ nhanh chóng",
+      "lines": [
+        "AI sẽ nhanh chóng"
+      ],
+      "startMs": 1354,
+      "endMs": 2302,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trở thành mớ hỗn",
+      "lines": [
+        "trở thành mớ hỗn"
+      ],
+      "startMs": 2302,
+      "endMs": 3182,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "độn không ai kiểm soát.",
+      "lines": [
+        "độn không ai kiểm soát."
+      ],
+      "startMs": 3182,
+      "endMs": 4468,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Đây là bộ quy tắc xác",
+      "lines": [
+        "Đây là bộ quy tắc xác"
+      ],
+      "startMs": 4468,
+      "endMs": 5551,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "định ai được phép dùng AI,",
+      "lines": [
+        "định ai được phép dùng AI,"
+      ],
+      "startMs": 5551,
+      "endMs": 6973,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "dùng cho mục đích gì,",
+      "lines": [
+        "dùng cho mục đích gì,"
+      ],
+      "startMs": 6973,
+      "endMs": 8124,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "và ai chịu trách nhiệm",
+      "lines": [
+        "và ai chịu trách nhiệm"
+      ],
+      "startMs": 8124,
+      "endMs": 9343,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "khi có sự cố.",
+      "lines": [
+        "khi có sự cố."
+      ],
+      "startMs": 9343,
+      "endMs": 10019,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

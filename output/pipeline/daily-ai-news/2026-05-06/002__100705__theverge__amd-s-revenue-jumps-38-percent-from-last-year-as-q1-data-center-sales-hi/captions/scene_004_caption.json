@@ -1,0 +1,171 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng. Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nói cách khác, đây không đơn",
+      "lines": [
+        "Nói cách khác, đây không đơn"
+      ],
+      "startMs": 0,
+      "endMs": 1406,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 2,
+      "text": "thuần là một cập nhật nhỏ,",
+      "lines": [
+        "thuần là một cập nhật nhỏ,"
+      ],
+      "startMs": 1406,
+      "endMs": 2690,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "mà là một tín hiệu",
+      "lines": [
+        "mà là một tín hiệu"
+      ],
+      "startMs": 2690,
+      "endMs": 3546,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "cho thấy ngành AI đang bước",
+      "lines": [
+        "cho thấy ngành AI đang bước"
+      ],
+      "startMs": 3546,
+      "endMs": 4891,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "vào giai đoạn cạnh tranh sâu",
+      "lines": [
+        "vào giai đoạn cạnh tranh sâu"
+      ],
+      "startMs": 4891,
+      "endMs": 6297,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 6,
+      "text": "hơn về chất lượng đầu ra",
+      "lines": [
+        "hơn về chất lượng đầu ra"
+      ],
+      "startMs": 6297,
+      "endMs": 7459,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và trải nghiệm người dùng.",
+      "lines": [
+        "và trải nghiệm người dùng."
+      ],
+      "startMs": 7459,
+      "endMs": 8804,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 8,
+      "text": "Với người dùng phổ thông,",
+      "lines": [
+        "Với người dùng phổ thông,"
+      ],
+      "startMs": 8804,
+      "endMs": 10088,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "điều này quan trọng",
+      "lines": [
+        "điều này quan trọng"
+      ],
+      "startMs": 10088,
+      "endMs": 11066,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 10,
+      "text": "vì các công cụ AI",
+      "lines": [
+        "vì các công cụ AI"
+      ],
+      "startMs": 11066,
+      "endMs": 11861,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 11,
+      "text": "ngày càng xuất hiện nhiều",
+      "lines": [
+        "ngày càng xuất hiện nhiều"
+      ],
+      "startMs": 11861,
+      "endMs": 13145,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 12,
+      "text": "trong học tập, công việc",
+      "lines": [
+        "trong học tập, công việc"
+      ],
+      "startMs": 13145,
+      "endMs": 14368,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 13,
+      "text": "và sáng tạo nội dung.",
+      "lines": [
+        "và sáng tạo nội dung."
+      ],
+      "startMs": 14368,
+      "endMs": 15408,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\002__100705__theverge__amd-s-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hi\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Theo nội dung bài viết,",
+      "lines": [
+        "Theo nội dung bài viết,"
+      ],
+      "startMs": 0,
+      "endMs": 1391,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "điểm chính có thể tóm",
+      "lines": [
+        "điểm chính có thể tóm"
+      ],
+      "startMs": 1391,
+      "endMs": 2636,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "tắt ngắn gọn như sau:",
+      "lines": [
+        "tắt ngắn gọn như sau:"
+      ],
+      "startMs": 2636,
+      "endMs": 3881,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Data center sales are",
+      "lines": [
+        "Data center sales are"
+      ],
+      "startMs": 3881,
+      "endMs": 5199,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "now “the primary driver of",
+      "lines": [
+        "now “the primary driver of"
+      ],
+      "startMs": 5199,
+      "endMs": 6810,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 6,
+      "text": "our revenue and earnings growth,”",
+      "lines": [
+        "our revenue and earnings growth,”"
+      ],
+      "startMs": 6810,
+      "endMs": 8933,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 33
+    },
+    {
+      "phraseIndex": 7,
+      "text": "according to CEO Lisa Su.",
+      "lines": [
+        "according to CEO Lisa Su."
+      ],
+      "startMs": 8933,
+      "endMs": 10471,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 8,
+      "text": "AI agents are increasing demands for CPUs,",
+      "lines": [
+        "AI agents are increasing",
+        "demands for CPUs,"
+      ],
+      "startMs": 10471,
+      "endMs": 13107,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 42
+    },
+    {
+      "phraseIndex": 9,
+      "text": "and AMD and Intel’s x86",
+      "lines": [
+        "and AMD and Intel’s x86"
+      ],
+      "startMs": 13107,
+      "endMs": 14498,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 10,
+      "text": "industry group recently announced a new....",
+      "lines": [
+        "industry group recently",
+        "announced a new...."
+      ],
+      "startMs": 14498,
+      "endMs": 17280,
+      "wordCount": 6,
+      "lineCount": 2,
+      "charCount": 43
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

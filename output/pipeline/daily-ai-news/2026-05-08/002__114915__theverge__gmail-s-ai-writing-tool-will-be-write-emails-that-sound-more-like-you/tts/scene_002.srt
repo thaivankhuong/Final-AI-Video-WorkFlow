@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:10,094
+Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất.
+
+2
+00:00:10,260 --> 00:00:15,059
+Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.

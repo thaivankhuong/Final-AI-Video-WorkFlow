@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "XAI giờ đã không còn là xAI nữa. Công ty này đã chính thức đổi tên thành SpaceXAI, và đây mới là lần đầu tiên cái tên đó xuất hiện trên một tài liệu chính thức.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "XAI giờ đã không",
+      "lines": [
+        "XAI giờ đã không"
+      ],
+      "startMs": 0,
+      "endMs": 968,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "còn là xAI nữa.",
+      "lines": [
+        "còn là xAI nữa."
+      ],
+      "startMs": 968,
+      "endMs": 1862,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Công ty này đã chính",
+      "lines": [
+        "Công ty này đã chính"
+      ],
+      "startMs": 1862,
+      "endMs": 3054,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thức đổi tên thành SpaceXAI,",
+      "lines": [
+        "thức đổi tên thành SpaceXAI,"
+      ],
+      "startMs": 3054,
+      "endMs": 4842,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 5,
+      "text": "và đây mới là lần đầu",
+      "lines": [
+        "và đây mới là lần đầu"
+      ],
+      "startMs": 4842,
+      "endMs": 6034,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "tiên cái tên đó xuất hiện",
+      "lines": [
+        "tiên cái tên đó xuất hiện"
+      ],
+      "startMs": 6034,
+      "endMs": 7524,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 7,
+      "text": "trên một tài liệu chính thức.",
+      "lines": [
+        "trên một tài liệu chính thức."
+      ],
+      "startMs": 7524,
+      "endMs": 9311,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

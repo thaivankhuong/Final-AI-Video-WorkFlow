@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "xAI is becoming SpaceXAI.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Chào mọi người, có một tin mà nhiều người có thể đã bỏ lỡ hôm qua nhưng tôi nghĩ rất đáng chú ý: xAI không còn là xAI nữa, mà đã chính thức trở thành SpaceXAI",
+    "contradiction": "Chào mọi người, có một tin mà nhiều người có thể đã bỏ lỡ hôm qua nhưng tôi nghĩ rất đáng chú ý: xAI không còn là xAI nữa, mà đã chính thức trở thành SpaceXAI",
+    "payoff": "Dù tên gọi SpaceXAI có phần hơi lạ, nhưng rốt cuộc đây là minh chứng rõ ràng nhất cho thấy Elon Musk không định buông tha tham vọng AI của mình, mà ngược lại, còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "xAI đã chính thức đổi tên thành SpaceXAI, đánh dấu một bước ngoặt lớn trong chiến lược AI của Elon Musk.",
+      "spokenText": "XAI giờ đã không còn là xAI nữa. Công ty này đã chính thức đổi tên thành SpaceXAI, và đây mới là lần đầu tiên cái tên đó xuất hiện trên một tài liệu chính thức.",
+      "screenText": "xAI đổi tên\nthành SpaceXAI",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "retentionGoal": "make viewer stop scrolling",
+      "emotionTarget": "curiosity",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "xAI đổi tên\nthành SpaceXAI",
+        "Cái tên mới\nxuất hiện rồi",
+        "Bước ngoặt\nlớn của Musk"
+      ],
+      "beatType": "hook"
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Thông tin này được công bố trong thông báo hợp tác tính toán với Anthropic hồi giữa tuần.",
+      "spokenText": "Sự thay đổi này được công bố vào giữa tuần, ngay trong thông báo về thỏa thuận hợp tác tính toán với Anthropic. Đây là lần đầu tiên cái tên SpaceXAI xuất hiện chính thức trước công chúng.",
+      "screenText": "Công bố trong\nthỏa thuận Anthropic",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "retentionGoal": "orient the viewer fast",
+      "emotionTarget": "clarity",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Công bố trong\nthỏa thuận Anthropic",
+        "Thông tin\ngiữa tuần",
+        "Tin từ\nthỏa thuận mới"
+      ],
+      "beatType": "setup"
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Elon Musk khẳng định xAI sẽ không còn tồn tại như một công ty độc lập, mà sẽ trở thành một phần của SpaceX.",
+      "spokenText": "Elon Musk đã nói thẳng rằng xAI sẽ không còn tồn tại như một công ty riêng biệt nữa. Tất cả sẽ được sáp nhập vào SpaceXAI, tức là các sản phẩm trí tuệ nhân tạo của SpaceX.",
+      "screenText": "xAI sáp nhập\nvào SpaceX",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "retentionGoal": "increase stakes",
+      "emotionTarget": "tension",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "xAI sáp nhập\nvào SpaceX",
+        "Musk nói thẳng\nvề tương lai",
+        "Động thái\nrõ ràng"
+      ],
+      "beatType": "escalation"
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Quyết định này diễn ra sau khi SpaceX thâu tóm xAI, cho thấy Elon Musk đang đặt cược lớn vào AI.",
+      "spokenText": "Động thái này có lý khi nhìn vào bối cảnh: SpaceX đã chính thức thâu tóm xAI. Và Elon Musk đang cho thấy ông đặt cược rất lớn vào việc tích hợp AI trực tiếp vào các hoạt động của SpaceX.",
+      "screenText": "SpaceX thâu\ntóm xAI",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "SpaceX thâu\ntóm xAI",
+        "Bối cảnh\nthâu tóm",
+        "Musk đặt cược\nlớn hơn"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Trước đây AI chỉ là một phần nhỏ trong hệ sinh thái của Musk, nhưng giờ đã được đưa lên vị trí trung tâm hơn.",
+      "spokenText": "Trước đây, AI chỉ là một mảnh ghép trong hệ sinh thái của Musk. Giờ thì mọi thứ đã thay đổi. AI giờ đã được đặt ở vị trí trung tâm hơn nhiều.",
+      "screenText": "AI từ mảnh\nghép thành trung tâm",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "retentionGoal": "surface contradiction",
+      "emotionTarget": "shock",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "AI từ mảnh\nghép thành trung tâm",
+        "Vai trò AI\nthay đổi lớn",
+        "Hệ sinh thái\n Musk thay đổi"
+      ],
+      "beatType": "contradiction"
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Dù tên gọi SpaceXAI có phần lạ lẫm, nhưng nó phản ánh đúng bản chất mới của công ty dưới SpaceX.",
+      "spokenText": "Dù cái tên SpaceXAI nghe có vẻ hơi lạ, nhưng nó thực sự phản ánh đúng bản chất. xAI giờ đã là một phần không thể tách rời của SpaceX.",
+      "screenText": "Tên mới\nphản ánh thực tế",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "retentionGoal": "support the claim",
+      "emotionTarget": "credibility",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          2,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tên mới\nphản ánh thực tế",
+        "Cái tên\nnói lên tất cả",
+        "Sự thật\nđằng sau tên"
+      ],
+      "beatType": "evidence"
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "Đây là minh chứng cho thấy Elon Musk không hề từ bỏ tham vọng AI, mà ngược lại, đang mở rộng quy mô và tầm ảnh hưởng.",
+      "spokenText": "Điều quan trọng là tất cả cho thấy Elon Musk không hề từ bỏ tham vọng AI của mình. Ông không chỉ giữ lại mà còn đang mở rộng quy mô và tầm ảnh hưởng của nó một cách có chủ đích.",
+      "screenText": "Musk không\ntừ bỏ tham vọng AI",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "retentionGoal": "deliver the twist",
+      "emotionTarget": "surprise",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007",
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          1,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Musk không\ntừ bỏ tham vọng AI",
+        "Tham vọng AI\nngày càng lớn",
+        "Dấu hiệu rõ\nvề chiến lược"
+      ],
+      "beatType": "twist"
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Việc tích hợp AI vào SpaceX bao gồm từ điều hành tên lửa đến xử lý dữ liệu vệ tinh, cho thấy tầm ứng dụng rộng khắp.",
+      "spokenText": "Kế hoạch tích hợp AI bao gồm cả việc điều hành tên lửa lẫn xử lý dữ liệu vệ tinh. Đây là một tầm nhìn rất rộng từ phía Musk.",
+      "screenText": "AI vào tên lửa\nvà vệ tinh",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "retentionGoal": "explain why it matters",
+      "emotionTarget": "concern",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_008"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "AI vào tên lửa\nvà vệ tinh",
+        "Tầm ứng dụng\nrộng khắp",
+        "Tầm nhìn\ncủa Musk"
+      ],
+      "beatType": "implication"
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Sau cùng, thương vụ này cho thấy thị trường AI đang chứng kiến những bước di chuyển chiến lược quan trọng từ các tay chơi lớn.",
+      "spokenText": "Nói chung, thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi khổng lồ. Ai cũng đang đặt cược mạnh vào lĩnh vực này.",
+      "screenText": "Thị trường AI\nnóng lên",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "retentionGoal": "land the biggest point",
+      "emotionTarget": "impact",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_006",
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1,
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Thị trường AI\nnóng lên",
+        "Cuộc đua\nAI ngày càng lớn",
+        "Chiến lược\ntừ tay chơi lớn"
+      ],
+      "beatType": "payoff"
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Câu chuyện SpaceXAI mở ra những câu hỏi về tương lai của AI trong ngành vũ trụ và hơn thế nữa.",
+      "spokenText": "Đó là lý do câu chuyện SpaceXAI đáng để theo dõi. Tương lai của AI trong ngành vũ trụ và không gian có thể sẽ rất khác biệt từ giờ trở đi.",
+      "screenText": "Tương lai AI\ntrong vũ trụ",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "retentionGoal": "leave a memorable takeaway",
+      "emotionTarget": "reflection",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_006"
+        ],
+        "sourceSegmentIndexes": [
+          6
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/925469/xai-is-becoming-spacexai",
+        "articleSource": "theverge"
+      },
+      "altHeadlineOptions": [
+        "Tương lai AI\ntrong vũ trụ",
+        "Câu chuyện\nchưa dừng ở đây",
+        "Điều gì tiếp\ntheo cho AI"
+      ],
+      "beatType": "ending"
+    }
+  ],
+  "generatedAt": "2026-05-07T11:05:36.738457+07:00",
+  "planner": {
+    "type": "heuristic_editorial_fallback",
+    "model": "MiniMax-M2.7",
+    "stage": "fallback",
+    "implementationStatus": "implemented",
+    "intermediateArtifacts": [
+      "claim_units.json",
+      "story_beats.json",
+      "scene_plan_v2.json",
+      "page_plan.json"
+    ],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    },
+    "fallbackReason": "MMX response did not contain text content",
+    "warnings": [
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_002 spokenText may still be too prose-heavy",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=36 errors=0 warnings=16",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "scene scene_001 spokenText may still be too prose-heavy",
+      "scene scene_002 spokenText may still be too prose-heavy",
+      "scene scene_003 spokenText may still be too prose-heavy",
+      "scene scene_004 spokenText may still be too prose-heavy",
+      "scene scene_005 spokenText may still be too prose-heavy",
+      "scene scene_007 spokenText may still be too prose-heavy",
+      "scene scene_009 spokenText may still be too prose-heavy",
+      "narrative validator score=36 errors=0 warnings=16",
+      "narrative duration.readability-mismatch: scene_001 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_002 - spokenText may be too dense for natural TTS delivery in one beat.",
+      "narrative duration.readability-mismatch: scene_003 - spokenText may be too dense for natural TTS delivery in one beat."
+    ]
+  }
+}

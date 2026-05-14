@@ -1,0 +1,51 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tuy nhiên, khán giả sẽ",
+      "lines": [
+        "Tuy nhiên, khán giả sẽ"
+      ],
+      "startMs": 0,
+      "endMs": 1392,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "không được phép ghi lại",
+      "lines": [
+        "không được phép ghi lại"
+      ],
+      "startMs": 1392,
+      "endMs": 2861,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "hay phát lại nội dung stream.",
+      "lines": [
+        "hay phát lại nội dung stream."
+      ],
+      "startMs": 2861,
+      "endMs": 4716,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

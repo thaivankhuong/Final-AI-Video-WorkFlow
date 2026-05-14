@@ -1,0 +1,33 @@
+{
+  "title": "OpenAI launched a Codex extension for Chrome.",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+  "source": "theverge",
+  "publishedAt": "2026-05-07T23:06:17+00:00",
+  "summary": "“Codex can now use Chrome on your computer to complete work inside the websites and apps where you’re already signed in,” according to the Chrome Web Store listing for the extension. It works in “task-specific” tab groups so you can keep using your active tabs. You’ll also need the Chrome plugin for Codex for it to work",
+  "content": "“Codex can now use Chrome on your computer to complete work inside the websites and apps where you’re already signed in,” according to the Chrome Web Store listing for the extension . It works in “task-specific” tab groups so you can keep using your active tabs. You’ll also need the Chrome plugin for Codex for it to work",
+  "raw": {
+    "title": "OpenAI launched a Codex extension for Chrome.",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+    "published": "2026-05-07T23:06:17+00:00",
+    "summary": "“Codex can now use Chrome on your computer to complete work inside the websites and apps where you’re already signed in,” according to the Chrome Web Store listing for the extension. It works in “task-specific” tab groups so you can keep using your active tabs. You’ll also need the Chrome plugin for Codex for it to work. [Media: https://twitter.com/OpenAIDevs/status/2052481136971125158]",
+    "content": [
+      {
+        "value": "“Codex can now use Chrome on your computer to complete work inside the websites and apps where you’re already signed in,” according to the Chrome Web Store listing for the extension . It works in “task-specific” tab groups so you can keep using your active tabs.\n\nYou’ll also need the Chrome plugin for Codex for it to work.\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 8.8,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.5,
+    "ai_relevance": 0.3,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Claude for Creative Work"
+  }
+}

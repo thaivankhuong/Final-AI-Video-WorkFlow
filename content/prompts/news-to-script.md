@@ -1,0 +1,1 @@
+Transform the selected AI news items into a short Vietnamese narration script for video voice-over. Keep it concise, vivid, and natural for TTS.

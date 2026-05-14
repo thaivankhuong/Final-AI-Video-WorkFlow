@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,919
+Không có khung quản trị, AI sẽ nhanh chóng trở thành mớ hỗn độn không ai kiểm soát. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.

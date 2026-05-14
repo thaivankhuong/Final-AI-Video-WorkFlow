@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 4432,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Câu hỏi\nlớn nhất",
+        "bodyText": "Nó đặt ra câu hỏi lớn về định hướng phát triển của OpenAI – liệu tổ chức này có đang từ bỏ sứ mệnh phi lợi nh…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Câu hỏi\nlớn nhất",
+          "OpenAI\nxoay hướng?",
+          "Định hướng\nbị lung lay"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "timeline_flow",
+      "durationMs": 4973,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Tuần thứ hai\nra tòa",
+        "bodyText": "Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, theo dõi sát nhất từ The Verge, phóng viên cao cấp chu…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tuần thứ hai\nra tòa",
+          "Diễn biến\ngay gắt",
+          "Vụ kiện\ntiếp diễn"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "explainer_stack",
+      "durationMs": 5297,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Thu hút\ntoàn cầu",
+        "bodyText": "Vụ kiện ngày càng thu hút sự chú ý của dư luận và giới công nghệ, không chỉ tại Mỹ mà trên toàn cầu. Câu chuy…",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Thu hút\ntoàn cầu",
+          "Không chỉ\nMỹ",
+          "Sức nóng\nkhắp nơi"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 5189,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Musk vẫn\nkiên quyết",
+        "bodyText": "Elon Musk, dù đã rời khỏi ban điều hành công ty từ lâu, vẫn kiên quyết theo đuổi vụ kiện như một cách để buộc…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Musk vẫn\nkiên quyết",
+          "Bám trụ\nvụ kiện",
+          "Đòi lại\nlời hứa"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 5838,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Chi tiết\nchưa rõ",
+        "bodyText": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhậ…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Chi tiết\nchưa rõ",
+          "Động thái\npháp lý mới",
+          "Còn nhiều\nbí ẩn"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "timeline_flow",
+      "durationMs": 5189,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Tuần vừa\nqua có gì?",
+        "bodyText": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý. Đâ…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Tuần vừa\nqua có gì?",
+          "Diễn biến\nđáng chú ý",
+          "Theo dõi\nsát sao"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationMs": 5838,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Chuyện gì\ntuần này?",
+        "bodyText": "What happened in the second week of Elon Musk's lawsuit against OpenAI and its CEO, Sam Altman? Câu hỏi đặt r…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Chuyện gì\ntuần này?",
+          "OpenAI\nphản bác gì?",
+          "Điều gì\nthay đổi?"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "timeline_flow",
+      "durationMs": 5081,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Đừng bỏ\nlỡ tiếp",
+        "bodyText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh ch…",
+        "visualRole": [
+          "implication_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Đừng bỏ\nlỡ tiếp",
+          "Theo dõi\nsát sao",
+          "Còn nhiều\nhơn thế"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "comparison_split",
+      "durationMs": 5514,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Vụ kiện\ntiếp diễn",
+        "bodyText": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhậ…",
+        "visualRole": [
+          "payoff_card"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Vụ kiện\ntiếp diễn",
+          "Diễn biến\nmới nhất",
+          "Tiếp tục\ntheo dõi"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 4649,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Hẹn gặp\nlại sau",
+        "bodyText": "Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất từ trang The Verge, phóng viên ca…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Hẹn gặp\nlại sau",
+          "Cảm ơn\ntheo dõi",
+          "Tiếp tục\nđồng hành"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

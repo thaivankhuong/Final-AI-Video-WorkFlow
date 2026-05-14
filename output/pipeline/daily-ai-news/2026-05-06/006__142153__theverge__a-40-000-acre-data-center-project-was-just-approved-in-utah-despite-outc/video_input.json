@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-07T10:36:37.928697+07:00",
+  "run": {
+    "date": "2026-05-06",
+    "runStem": "006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc",
+    "selectedAt": "2026-05-06T14:24:02.635582+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-06\\latest-run.json"
+  },
+  "article": {
+    "title": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+    "source": "theverge",
+    "publishedAt": "2026-05-05T21:45:36+00:00",
+    "score": 7.0,
+    "summary": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now. The project is backed in part by Shark Tank investor Kevin O’Leary"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 312,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất.",
+        "startWord": 0,
+        "wordCount": 67,
+        "estimatedDurationSec": 26.8
+      },
+      {
+        "index": 2,
+        "text": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi. Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang.",
+        "startWord": 67,
+        "wordCount": 53,
+        "estimatedDurationSec": 21.2
+      },
+      {
+        "index": 3,
+        "text": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank. Điều này cho thấy ai đang đặt cược vào nhu cầu khổng lồ về hạ tầng AI trong tương lai. Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này.",
+        "startWord": 120,
+        "wordCount": 70,
+        "estimatedDurationSec": 28.0
+      },
+      {
+        "index": 4,
+        "text": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt.",
+        "startWord": 190,
+        "wordCount": 73,
+        "estimatedDurationSec": 29.2
+      },
+      {
+        "index": 5,
+        "text": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá.",
+        "startWord": 263,
+        "wordCount": 49,
+        "estimatedDurationSec": 19.6
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc__raw-news.json"
+  }
+}

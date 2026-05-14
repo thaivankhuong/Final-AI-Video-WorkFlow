@@ -1,0 +1,1 @@
+Translate the source text into natural Vietnamese for spoken narration. Preserve factual accuracy and avoid overly literal phrasing.

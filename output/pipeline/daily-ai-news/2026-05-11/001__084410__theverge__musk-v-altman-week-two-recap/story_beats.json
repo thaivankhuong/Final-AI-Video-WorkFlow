@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 133600,
+  "coreConflict": {
+    "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+    "contradiction": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại",
+    "payoff": "Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại"
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Tuần thứ hai của vụ kiện Elon Musk chống lại OpenAI và Sam Altman đã diễn ra như thế nào?",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_004"
+      ],
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Tuần thứ hai của vụ kiện Elon Musk chống lại OpenAI và Sam Altman đã diễn ra như thế nào?",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động, nhưng nhấn mạnh điều đó là cần thiết để duy trì sự cạnh tranh trong cuộc đua AI toàn cầu",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_002",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        2,
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động, nhưng nhấn mạnh điều đó là cần thiết để duy trì sự cạnh tranh trong cuộc đua AI toàn cầu",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_006"
+      ],
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía Musk giữ nguyên lập trường rằng OpenAI đã đi ngược lại sứ mệnh ban đầu của mình, vốn được thành lập với mục đích phi lợi nhuận và phục vụ nhân loại",
+        "openLoop": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_003",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        3,
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_009",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        4,
+        5
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía nguyên đơn đã công bố những email nội bộ được cho là cho thấy sự thay đổi chiến lược của OpenAI hướng tới lợi nhuận thương mại",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_010"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình hoạt động",
+        "openLoop": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới",
+        "openLoop": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_005",
+        "claim_004"
+      ],
+      "sourceSegmentIndexes": [
+        4,
+        5
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới",
+        "openLoop": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới"
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "openLoop": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "openLoop": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?"
+      },
+      "outputState": {
+        "setup": "Khởi đầu tuần thứ hai, tòa án tiếp tục là sân khấu chính cho cuộc đối đầu giữa hai bên",
+        "latestClaim": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "openLoop": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+        "contradiction": "Nhưng rõ ràng, tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa",
+        "payoff": "Nó đặt ra câu hỏi lớn hơn rất nhiều về tương lai của ngành trí tuệ nhân tạo: liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?"
+      },
+      "targetDurationMs": 6000
+    }
+  ]
+}

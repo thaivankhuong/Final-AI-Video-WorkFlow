@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-03T17:00:14.680989+07:00",
+  "voice": "Vietnamese_kindhearted_girl",
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_001.srt",
+      "durationMs": 6948,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?"
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_002.srt",
+      "durationMs": 5400,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_003.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_003.srt",
+      "durationMs": 2988,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_004.srt",
+      "durationMs": 6120,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_005.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_005.srt",
+      "durationMs": 8028,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_006.srt",
+      "durationMs": 5724,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_007.srt",
+      "durationMs": 4716,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.srt",
+      "durationMs": 4680,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.srt",
+      "durationMs": 5040,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.srt",
+      "durationMs": 7920,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm."
+    }
+  ]
+}

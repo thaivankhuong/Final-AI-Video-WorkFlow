@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,281
+Vấn đề không nằm ở một sai lầm đơn lẻ. Đây là vấn đề cấu trúc trong lãnh đạo OpenAI, ảnh hưởng trực tiếp đến quyết định an toàn và đến những người đang cố gắng giữ vững tiêu chuẩn của tổ chức.

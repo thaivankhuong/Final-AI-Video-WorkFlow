@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome. Đây là bước cần thiết để Codex có thể tương tác trực tiếp với trình duyệt của bạn.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tất nhiên, để tính",
+      "lines": [
+        "Tất nhiên, để tính"
+      ],
+      "startMs": 0,
+      "endMs": 913,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "năng này hoạt động,",
+      "lines": [
+        "năng này hoạt động,"
+      ],
+      "startMs": 913,
+      "endMs": 1887,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "bạn cần cài đặt thêm cả",
+      "lines": [
+        "bạn cần cài đặt thêm cả"
+      ],
+      "startMs": 1887,
+      "endMs": 2983,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "plugin dành cho Codex trên Chrome.",
+      "lines": [
+        "plugin dành cho Codex trên Chrome."
+      ],
+      "startMs": 2983,
+      "endMs": 4749,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 34
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Đây là bước cần thiết",
+      "lines": [
+        "Đây là bước cần thiết"
+      ],
+      "startMs": 4749,
+      "endMs": 5784,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "để Codex có thể",
+      "lines": [
+        "để Codex có thể"
+      ],
+      "startMs": 5784,
+      "endMs": 6515,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tương tác trực tiếp",
+      "lines": [
+        "tương tác trực tiếp"
+      ],
+      "startMs": 6515,
+      "endMs": 7489,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "với trình duyệt của bạn.",
+      "lines": [
+        "với trình duyệt của bạn."
+      ],
+      "startMs": 7489,
+      "endMs": 8708,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

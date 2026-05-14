@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "mode": "phrase_v1",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_001_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_002",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_002_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 5
+    },
+    {
+      "sceneId": "scene_003",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_003_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 5
+    },
+    {
+      "sceneId": "scene_004",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_004_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_005",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_005_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_006",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_006_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_007",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_007_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_008",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_008_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 7
+    },
+    {
+      "sceneId": "scene_009",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_009_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 5
+    },
+    {
+      "sceneId": "scene_010",
+      "captionFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\captions\\scene_010_caption.json",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_010.srt",
+      "mode": "phrase_v1",
+      "phraseCount": 9
+    }
+  ]
+}

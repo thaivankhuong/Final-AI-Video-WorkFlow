@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vậy là OpenAI đã chính thức đưa Codex lên Chrome. Đây không chỉ là một tiện ích mở rộng thông thường, mà là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trong không gian làm việc số của chúng ta.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vậy là OpenAI đã chính",
+      "lines": [
+        "Vậy là OpenAI đã chính"
+      ],
+      "startMs": 0,
+      "endMs": 1069,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "thức đưa Codex lên Chrome.",
+      "lines": [
+        "thức đưa Codex lên Chrome."
+      ],
+      "startMs": 1069,
+      "endMs": 2375,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Đây không chỉ là một",
+      "lines": [
+        "Đây không chỉ là một"
+      ],
+      "startMs": 2375,
+      "endMs": 3325,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tiện ích mở rộng thông thường,",
+      "lines": [
+        "tiện ích mở rộng thông thường,"
+      ],
+      "startMs": 3325,
+      "endMs": 4809,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 5,
+      "text": "mà là tín hiệu cho thấy",
+      "lines": [
+        "mà là tín hiệu cho thấy"
+      ],
+      "startMs": 4809,
+      "endMs": 5878,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "AI đang dần trở thành",
+      "lines": [
+        "AI đang dần trở thành"
+      ],
+      "startMs": 5878,
+      "endMs": 6887,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "người cộng sự thực sự",
+      "lines": [
+        "người cộng sự thực sự"
+      ],
+      "startMs": 6887,
+      "endMs": 7896,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trong không gian làm",
+      "lines": [
+        "trong không gian làm"
+      ],
+      "startMs": 7896,
+      "endMs": 8905,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 9,
+      "text": "việc số của chúng ta.",
+      "lines": [
+        "việc số của chúng ta."
+      ],
+      "startMs": 8905,
+      "endMs": 9915,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

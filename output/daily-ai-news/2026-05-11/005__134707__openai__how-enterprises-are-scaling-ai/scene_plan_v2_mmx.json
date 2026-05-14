@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "Niềm tin vào AI không đến từ cảm tính, mà từ sự minh bạch: nhân viên cần hiểu AI hoạt động ra sao và có thể sai ở đâu.",
+      "spokenText": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch. Nhân viên cần biết AI hoạt động ra sao, và quan trọng hơn, AI có thể sai ở đâu.",
+      "screenText": "Niềm tin\nbắt đầu từ",
+      "altHeadlineOptions": [
+        "Niềm tin\nbắt đầu từ",
+        "Minh bạch\nlà gốc rễ",
+        "Điểm xuất phát"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng.",
+      "spokenText": "Bốn trụ cột giúp doanh nghiệp triển khai AI thành công: niềm tin, quản trị, quy trình chiến lược, và kiểm soát chất lượng. Đây là những gì những doanh nghiệp dẫn đầu đều thống nhất.",
+      "screenText": "Bốn trụ cột\nAI thành",
+      "altHeadlineOptions": [
+        "Bốn trụ cột\nAI thành",
+        "Bí quyết\ndẫn đầu",
+        "Nền tảng\nvững chắc"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "Không ít doanh nghiệp dừng lại ở thử nghiệm rời rạc, nhưng một số khác đã xây dựng được hệ thống AI quy mô lớn tạo ra giá trị ngày càng lớn.",
+      "spokenText": "Nhiều doanh nghiệp chỉ dừng ở thử nghiệm nhỏ lẻ, nhưng một số khác đã vượt qua giai đoạn đó và xây dựng được hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian.",
+      "screenText": "Vượt qua\nthử nghiệm",
+      "altHeadlineOptions": [
+        "Vượt qua\nthử nghiệm",
+        "Bước chuyển\nlớn lao",
+        "Cách nào\nkhác biệt"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Bốn trụ cột bổ trợ lẫn nhau tạo ra hiệu ứng kép: niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo không gây rủi ro, quy trình tốt giúp AI phát huy sức mạnh thực sự.",
+      "spokenText": "Bốn trụ cột này bổ trợ lẫn nhau, tạo ra cái gọi là hiệu ứng kép. Niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự.",
+      "screenText": "Hiệu ứng\nkép là gì",
+      "altHeadlineOptions": [
+        "Hiệu ứng\nkép là gì",
+        "Bốn yếu tố\nliên kết",
+        "Cách nhân\nlên giá trị"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% có thể tạo ra hàng trăm sai sót nghiêm trọng.",
+      "spokenText": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, độ chính xác 90% tưởng chừng ổn định ấy có thể tạo ra hàng trăm sai sót nghiêm trọng.",
+      "screenText": "90% cũng\ncó thể sai",
+      "altHeadlineOptions": [
+        "90% cũng\ncó thể sai",
+        "Con số\nđáng lo",
+        "Khi quy mô\ntăng lên"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Các doanh nghiệp hiệu quả không thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp để tạo ra giá trị gấp bội.",
+      "spokenText": "Các doanh nghiệp hiệu quả không cố thay thế con người bằng AI, mà tổ chức lại cách hai bên kết hợp với nhau để tạo ra giá trị gấp bội.",
+      "screenText": "Con người\n+ AI nhân",
+      "altHeadlineOptions": [
+        "Con người\n+ AI nhân",
+        "Sự kết hợp\nhoàn hảo",
+        "Công thức\ngia tăng"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Hệ thống quản trị rõ ràng là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+      "spokenText": "Không có khung quản trị, AI sẽ nhanh chóng trở thành mớ hỗn độn không ai kiểm soát. Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố.",
+      "screenText": "Khung quản\ntrị là gì",
+      "altHeadlineOptions": [
+        "Khung quản\ntrị là gì",
+        "Ai vào\ncuộc chơi",
+        "Quy tắc\nrõ ràng"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để hai bên phối hợp nhịp nhàng.",
+      "spokenText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để con người và AI phối hợp nhịp nhàng với nhau.",
+      "screenText": "Tìm điểm\nhoàn hảo",
+      "altHeadlineOptions": [
+        "Tìm điểm\nhoàn hảo",
+        "Phân tích\ntừng khâu",
+        "Nơi AI\nphát huy"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và lại thúc đẩy mở rộng phạm vi ứng dụng. Đó là cách hiệu ứng kép hình thành.",
+      "spokenText": "Cứ mỗi vòng lặp hoàn thiện, hệ thống lại vận hành trơn tru hơn, tạo ra nhiều giá trị hơn, và từ đó lại thúc đẩy mở rộng phạm vi ứng dụng. Đó chính là cách hiệu ứng kép hình thành, và cũng là lý do khoảng cách giữa doanh nghiệp dẫn đầu và đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt.",
+      "screenText": "Hiệu ứng\nkép hình",
+      "altHeadlineOptions": [
+        "Hiệu ứng\nkép hình",
+        "Vòng lặp\nsinh lời",
+        "Khoảng cách\nmở ra"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Bài học thực sự không nằm ở công nghệ, mà ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại mà nhân lên.",
+      "spokenText": "Nhìn lại, bài học ở đây không nằm ở công nghệ. AI đã có sẵn, đã mạnh mẽ, và ngày càng rẻ. Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên. Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn.",
+      "screenText": "Giá trị\nnhân lên",
+      "altHeadlineOptions": [
+        "Giá trị\nnhân lên",
+        "Điểm khác\nbiệt thật",
+        "Thử nghiệm\nhay quy mô"
+      ]
+    }
+  ]
+}

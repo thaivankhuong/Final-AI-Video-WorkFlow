@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI đã khép lại, nhưng những gì diễn ra trong tuần này lại khiến cả ngành công nghệ phải nhìn lại một cách nghiêm túc.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tuần thứ hai vụ",
+      "lines": [
+        "Tuần thứ hai vụ"
+      ],
+      "startMs": 0,
+      "endMs": 658,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 2,
+      "text": "kiện giữa Elon Musk",
+      "lines": [
+        "kiện giữa Elon Musk"
+      ],
+      "startMs": 658,
+      "endMs": 1536,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và OpenAI đã khép lại,",
+      "lines": [
+        "và OpenAI đã khép lại,"
+      ],
+      "startMs": 1536,
+      "endMs": 2523,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nhưng những gì diễn ra",
+      "lines": [
+        "nhưng những gì diễn ra"
+      ],
+      "startMs": 2523,
+      "endMs": 3510,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trong tuần này lại khiến",
+      "lines": [
+        "trong tuần này lại khiến"
+      ],
+      "startMs": 3510,
+      "endMs": 4607,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "cả ngành công nghệ phải",
+      "lines": [
+        "cả ngành công nghệ phải"
+      ],
+      "startMs": 4607,
+      "endMs": 5649,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "nhìn lại một cách nghiêm túc.",
+      "lines": [
+        "nhìn lại một cách nghiêm túc."
+      ],
+      "startMs": 5649,
+      "endMs": 6966,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

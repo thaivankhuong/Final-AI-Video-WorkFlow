@@ -1,0 +1,1 @@
+Split the narration into short spoken segments. Target 1–2 sentences and 3–8 seconds per segment. Add pauseAfterMs and needHighlight when needed.

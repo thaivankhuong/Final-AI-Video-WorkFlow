@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "articleTitle": "Musk v. Altman week two recap.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/927598/musk-v-altman-week-two-recap",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất từ trang The Verge, phóng viên cao cấp chuyên về AI, Hayden Field, đã gửi về những cập nhật liên tục từ phòng xử",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 141,
+      "tags": [
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Đây là tuần thứ hai kể từ khi vụ việc được đưa ra tòa, và theo dõi sát nhất từ trang The Verge, phóng viên cao cấp chuyên về AI, Hayden Field, đã gửi về những cập nhật liên tục từ phòng xử"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Nó đặt ra câu hỏi lớn về định hướng phát triển của OpenAI – liệu tổ chức này có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại hay không",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 138,
+      "tags": [
+        "business",
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nó đặt ra câu hỏi lớn về định hướng phát triển của OpenAI – liệu tổ chức này có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại hay không"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhật liên tục",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 119,
+      "tags": [
+        "contrast",
+        "legal",
+        "product"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhật liên tục"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 112,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 103,
+      "tags": [
+        "legal",
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook",
+        "evidence"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu bạn đang theo dõi vụ kiện giữa Elon Musk và OpenAI, hẳn tuần vừa qua có không ít diễn biến đáng chú ý"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "nhưng nội dung chi tiết vẫn đang được cập nhật liên tục",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.96,
+      "score": 51,
+      "tags": [
+        "contrast",
+        "product"
+      ],
+      "unitType": "clause",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Ở tuần hai này, các bên đã có thêm những động thái pháp lý mới, nhưng nội dung chi tiết vẫn đang được cập nhật liên tục. Điều chắc chắn là vụ kiện đang ngày càng thu hút sự chú ý của dư luận và giới công nghệ, không chỉ tại Mỹ mà trên toàn cầu"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.83,
+      "score": 38,
+      "tags": [
+        "question"
+      ],
+      "unitType": "clause",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "hook"
+      ],
+      "relationType": "question",
+      "sourceText": "Nếu bạn muốn nắm bắt đầy đủ diễn biến từng ngày, hãy theo dõi các bản tin tiếp theo trên kênh, vì vụ tranh chấp này chắc chắn chưa dừng lại ở tuần hai"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Elon Musk, dù đã rời khỏi ban điều hành công ty từ lâu, vẫn kiên quyết theo đuổi vụ kiện như một cách để buộc OpenAI phải chịu trách nhiệm với những lời hứa mà ông cho rằng đã bị phá vỡ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 138,
+      "tags": [
+        "legal"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Elon Musk, dù đã rời khỏi ban điều hành công ty từ lâu, vẫn kiên quyết theo đuổi vụ kiện như một cách để buộc OpenAI phải chịu trách nhiệm với những lời hứa mà ông cho rằng đã bị phá vỡ"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "What happened in the second week of Elon Musk’s lawsuit against OpenAI and its CEO, Sam Altman?",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.98,
+      "score": 80,
+      "tags": [
+        "question"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "hook",
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "What happened in the second week of Elon Musk’s lawsuit against OpenAI and its CEO, Sam Altman?"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "The Verge senior AI reporter, Hayden Field, can help you catch up",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.95,
+      "score": 50,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "The Verge senior AI reporter, Hayden Field, can help you catch up"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Musk v. Altman week two recap",
+      "sourceKind": "title",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.95,
+      "score": 50,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": false,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Musk v. Altman week two recap"
+    }
+  ]
+}

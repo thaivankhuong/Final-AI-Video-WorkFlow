@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vậy Murati đặt câu hỏi: liệu Altman có nói thật không? Câu hỏi tưởng đơn giản nhưng lại trở thành tâm điểm của mọi sự chú ý.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vậy Murati đặt câu hỏi:",
+      "lines": [
+        "Vậy Murati đặt câu hỏi:"
+      ],
+      "startMs": 0,
+      "endMs": 1274,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "liệu Altman có nói thật không?",
+      "lines": [
+        "liệu Altman có nói thật không?"
+      ],
+      "startMs": 1274,
+      "endMs": 2950,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Câu hỏi tưởng đơn giản",
+      "lines": [
+        "Câu hỏi tưởng đơn giản"
+      ],
+      "startMs": 2950,
+      "endMs": 4157,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "nhưng lại trở thành tâm",
+      "lines": [
+        "nhưng lại trở thành tâm"
+      ],
+      "startMs": 4157,
+      "endMs": 5431,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "điểm của mọi sự chú ý.",
+      "lines": [
+        "điểm của mọi sự chú ý."
+      ],
+      "startMs": 5431,
+      "endMs": 6571,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

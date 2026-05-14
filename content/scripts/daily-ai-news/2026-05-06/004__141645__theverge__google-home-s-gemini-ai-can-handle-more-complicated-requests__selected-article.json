@@ -1,0 +1,33 @@
+{
+  "title": "Google Home’s Gemini AI can handle more complicated requests",
+  "url": "https://www.theverge.com/tech/924755/google-home-gemini-3-1-upgrade",
+  "source": "theverge",
+  "publishedAt": "2026-05-05T21:46:04+00:00",
+  "summary": "Give Gemini multiple smart home requests at once",
+  "content": "An upgrade to Gemini 3.1 lets Google’s smart home assistant handle multiple requests in the same voice command. An upgrade to Gemini 3.1 lets Google’s smart home assistant handle multiple requests in the same voice command. Google Home users can now ask Gemini to complete more complex, multi-step tasks and combine multiple tasks in a single command. Google has updated Gemini for Home to Gemini 3.1 , which it says will improve the smart home assistant’s ability to interpret and act on requests. The upgrade will also make Gemini for Home better at handling recurring and all-day events and allow users to “move around” upcoming events. Last month, Google also updated Gemini for Home with improvements for understanding natural language and identifying devices correctly. The upgrades follow reports of bugs in Google’s new smart home assistant, like confusing different animals in camera footage or struggling with accuracy in activity summaries. In addition to the Gemini upgrade, Google also announced improvements to the camera experience , new automation capabilities , and two public previews: Ask Home on Web and a new notification feature. Ask Home on Web will allow Google Home users to manage their smart home from a computer, including searching camera history with natural language, checking on devices, and creating automations. Google is also releasing a public preview for “improved and expanded notifications” that include “quick action” buttons that can be used for device control directly in the notification. This is the title for the native ad",
+  "raw": {
+    "title": "Google Home’s Gemini AI can handle more complicated requests",
+    "link": "https://www.theverge.com/tech/924755/google-home-gemini-3-1-upgrade",
+    "published": "2026-05-05T21:46:04+00:00",
+    "summary": "Give Gemini multiple smart home requests at once.",
+    "content": [
+      {
+        "value": "An upgrade to Gemini 3.1 lets Google’s smart home assistant handle multiple requests in the same voice command.\n\nAn upgrade to Gemini 3.1 lets Google’s smart home assistant handle multiple requests in the same voice command.\n\nGoogle Home users can now ask Gemini to complete more complex, multi-step tasks and combine multiple tasks in a single command. Google has updated Gemini for Home to Gemini 3.1 , which it says will improve the smart home assistant’s ability to interpret and act on requests. The upgrade will also make Gemini for Home better at handling recurring and all-day events and allow users to “move around” upcoming events.\n\nLast month, Google also updated Gemini for Home with improvements for understanding natural language and identifying devices correctly. The upgrades follow reports of bugs in Google’s new smart home assistant, like confusing different animals in camera footage or struggling with accuracy in activity summaries.\n\nIn addition to the Gemini upgrade, Google also announced improvements to the camera experience , new automation capabilities , and two public previews: Ask Home on Web and a new notification feature. Ask Home on Web will allow Google Home users to manage their smart home from a computer, including searching camera history with natural language, checking on devices, and creating automations. Google is also releasing a public preview for “improved and expanded notifications” that include “quick action” buttons that can be used for device control directly in the notification.\n\nA free daily digest of the news that matters most.\n\nThis is the title for the native ad"
+      }
+    ]
+  },
+  "score": 8.2,
+  "score_breakdown": {
+    "recency": 2.0,
+    "importance": 0.0,
+    "ai_relevance": 1.2,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.0,
+    "same_story": false,
+    "matched_title": null
+  }
+}

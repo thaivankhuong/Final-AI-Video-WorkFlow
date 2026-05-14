@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tuần qua, các bên đã có thêm động thái pháp lý mới. Tuy nhiên, nội dung chi tiết vẫn đang được cập nhật liên tục, khiến nhiều người phải chờ đợi thêm thông tin.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tuần qua, các bên đã có",
+      "lines": [
+        "Tuần qua, các bên đã có"
+      ],
+      "startMs": 0,
+      "endMs": 1088,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "thêm động thái pháp lý mới.",
+      "lines": [
+        "thêm động thái pháp lý mới."
+      ],
+      "startMs": 1088,
+      "endMs": 2417,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Tuy nhiên, nội dung",
+      "lines": [
+        "Tuy nhiên, nội dung"
+      ],
+      "startMs": 2417,
+      "endMs": 3384,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "chi tiết vẫn đang",
+      "lines": [
+        "chi tiết vẫn đang"
+      ],
+      "startMs": 3384,
+      "endMs": 4230,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "được cập nhật liên tục,",
+      "lines": [
+        "được cập nhật liên tục,"
+      ],
+      "startMs": 4230,
+      "endMs": 5378,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "khiến nhiều người phải",
+      "lines": [
+        "khiến nhiều người phải"
+      ],
+      "startMs": 5378,
+      "endMs": 6526,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "chờ đợi thêm thông tin.",
+      "lines": [
+        "chờ đợi thêm thông tin."
+      ],
+      "startMs": 6526,
+      "endMs": 7674,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

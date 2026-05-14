@@ -1,0 +1,77 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vì vậy, để đảm bảo an toàn, Murati đã chủ động yêu cầu mô hình đó vẫn phải qua hội đồng an toàn, bất chấp những gì Altman đã nói.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vì vậy, để đảm bảo an toàn,",
+      "lines": [
+        "Vì vậy, để đảm",
+        "bảo an toàn,"
+      ],
+      "startMs": 0,
+      "endMs": 1536,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Murati đã chủ động yêu",
+      "lines": [
+        "Murati đã chủ động yêu"
+      ],
+      "startMs": 1536,
+      "endMs": 2853,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "cầu mô hình đó vẫn",
+      "lines": [
+        "cầu mô hình đó vẫn"
+      ],
+      "startMs": 2853,
+      "endMs": 3877,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "phải qua hội đồng an toàn,",
+      "lines": [
+        "phải qua hội đồng an toàn,"
+      ],
+      "startMs": 3877,
+      "endMs": 5413,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "bất chấp những gì Altman đã nói.",
+      "lines": [
+        "bất chấp những",
+        "gì Altman đã nói."
+      ],
+      "startMs": 5413,
+      "endMs": 7314,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 32
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

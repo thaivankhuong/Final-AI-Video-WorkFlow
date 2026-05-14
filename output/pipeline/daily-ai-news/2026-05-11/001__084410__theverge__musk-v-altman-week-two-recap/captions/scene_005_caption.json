@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Phía bị đơn không phủ nhận sự chuyển đổi này, nhưng nhấn mạnh rằng đây là điều cần thiết để duy trì sức cạnh tranh trong cuộc đua AI trên phạm vi toàn cầu.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Phía bị đơn không phủ",
+      "lines": [
+        "Phía bị đơn không phủ"
+      ],
+      "startMs": 0,
+      "endMs": 980,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "nhận sự chuyển đổi này,",
+      "lines": [
+        "nhận sự chuyển đổi này,"
+      ],
+      "startMs": 980,
+      "endMs": 2076,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhưng nhấn mạnh rằng",
+      "lines": [
+        "nhưng nhấn mạnh rằng"
+      ],
+      "startMs": 2076,
+      "endMs": 3056,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đây là điều cần thiết",
+      "lines": [
+        "đây là điều cần thiết"
+      ],
+      "startMs": 3056,
+      "endMs": 4036,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "để duy trì sức cạnh tranh",
+      "lines": [
+        "để duy trì sức cạnh tranh"
+      ],
+      "startMs": 4036,
+      "endMs": 5189,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trong cuộc đua AI",
+      "lines": [
+        "trong cuộc đua AI"
+      ],
+      "startMs": 5189,
+      "endMs": 5996,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 7,
+      "text": "trên phạm vi toàn cầu.",
+      "lines": [
+        "trên phạm vi toàn cầu."
+      ],
+      "startMs": 5996,
+      "endMs": 7036,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

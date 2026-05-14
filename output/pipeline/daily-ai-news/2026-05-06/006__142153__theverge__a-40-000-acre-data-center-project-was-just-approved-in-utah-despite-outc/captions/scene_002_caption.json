@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-06\\006__142153__theverge__a-40-000-acre-data-center-project-was-just-approved-in-utah-despite-outc\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi. Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều đáng nói là",
+      "lines": [
+        "Điều đáng nói là"
+      ],
+      "startMs": 0,
+      "endMs": 419,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "khi hoàn thành toàn bộ,",
+      "lines": [
+        "khi hoàn thành toàn bộ,"
+      ],
+      "startMs": 419,
+      "endMs": 1032,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trung tâm này sẽ tiêu",
+      "lines": [
+        "trung tâm này sẽ tiêu"
+      ],
+      "startMs": 1032,
+      "endMs": 1581,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thụ tới 9 gigawatt điện,",
+      "lines": [
+        "thụ tới 9 gigawatt điện,"
+      ],
+      "startMs": 1581,
+      "endMs": 2226,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trong khi toàn bộ bang",
+      "lines": [
+        "trong khi toàn bộ bang"
+      ],
+      "startMs": 2226,
+      "endMs": 2807,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Utah hiện tại chỉ sử",
+      "lines": [
+        "Utah hiện tại chỉ sử"
+      ],
+      "startMs": 2807,
+      "endMs": 3323,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "dụng khoảng 4 gigawatt mà thôi.",
+      "lines": [
+        "dụng khoảng 4 gigawatt mà thôi."
+      ],
+      "startMs": 3323,
+      "endMs": 4162,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 8,
+      "text": "Tức là chỉ riêng dự án",
+      "lines": [
+        "Tức là chỉ riêng dự án"
+      ],
+      "startMs": 4162,
+      "endMs": 4711,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "này đã cần gấp đôi lượng",
+      "lines": [
+        "này đã cần gấp đôi lượng"
+      ],
+      "startMs": 4711,
+      "endMs": 5324,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 10,
+      "text": "điện năng của cả một bang.",
+      "lines": [
+        "điện năng của cả một bang."
+      ],
+      "startMs": 5324,
+      "endMs": 6002,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

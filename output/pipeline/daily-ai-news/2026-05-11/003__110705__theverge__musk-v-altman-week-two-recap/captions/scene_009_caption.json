@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhìn lại, tuần hai đã mang đến những động thái pháp lý mới từ các bên. Dù chi tiết vẫn đang được cập nhật, điều rõ ràng là vụ kiện vẫn đang tiếp diễn mạnh mẽ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhìn lại, tuần hai đã",
+      "lines": [
+        "Nhìn lại, tuần hai đã"
+      ],
+      "startMs": 0,
+      "endMs": 1075,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "mang đến những động thái",
+      "lines": [
+        "mang đến những động thái"
+      ],
+      "startMs": 1075,
+      "endMs": 2340,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "pháp lý mới từ các bên.",
+      "lines": [
+        "pháp lý mới từ các bên."
+      ],
+      "startMs": 2340,
+      "endMs": 3478,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Dù chi tiết vẫn",
+      "lines": [
+        "Dù chi tiết vẫn"
+      ],
+      "startMs": 3478,
+      "endMs": 4237,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 5,
+      "text": "đang được cập nhật,",
+      "lines": [
+        "đang được cập nhật,"
+      ],
+      "startMs": 4237,
+      "endMs": 5249,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "điều rõ ràng là vụ kiện",
+      "lines": [
+        "điều rõ ràng là vụ kiện"
+      ],
+      "startMs": 5249,
+      "endMs": 6387,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "vẫn đang tiếp diễn mạnh mẽ.",
+      "lines": [
+        "vẫn đang tiếp diễn mạnh mẽ."
+      ],
+      "startMs": 6387,
+      "endMs": 7779,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

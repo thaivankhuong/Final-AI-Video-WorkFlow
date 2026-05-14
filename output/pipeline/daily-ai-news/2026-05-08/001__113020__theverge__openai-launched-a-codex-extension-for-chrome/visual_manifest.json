@@ -1,0 +1,275 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "OpenAI ra Codex",
+        "bodyText": "OpenAI vừa ra mắt tiện ích mở rộng Codex cho Chrome, đánh dấu bước tiến đáng chú ý trong cách AI hỗ trợ công…",
+        "visualRole": [
+          "headline_hook",
+          "curiosity_gap"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "OpenAI ra Codex",
+          "Tiện ích mới cho Chrome",
+          "Bước tiến AI lớn"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Trước đây rắc rối",
+        "bodyText": "Dùng AI hỗ trợ trên trình duyệt trước đây đòi hỏi chuyển qua lại giữa các cửa sổ, sao chép dữ liệu rồi dán kế…",
+        "visualRole": [
+          "news_context",
+          "clarity"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Chuyển cửa sổ liên tục",
+          "Sao chép dữ liệu thủ công",
+          "Gián đoạn dòng suy nghĩ"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Vào môi trường thật",
+        "bodyText": "Codex trực tiếp truy cập và thao tác bên trong các trang web đã đăng nhập, hoạt động với đầy đủ quyền và dữ l…",
+        "visualRole": [
+          "explainer_card",
+          "tension_build"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Truy cập trực tiếp trang web",
+          "Đầy đủ quyền truy cập",
+          "Không phải bản sao giả lập"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Nhóm tab riêng biệt",
+        "bodyText": "Codex hoạt động trong nhóm tab riêng biệt theo tác vụ, giúp đọc email, soạn Google Docs, quản lý Sheets cùng…",
+        "visualRole": [
+          "evidence_card",
+          "credibility"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Hoạt động nhóm tab riêng",
+          "Nhiều app cùng lúc",
+          "Không gián đoạn tab"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Quyền riêng tư bị đe dọa",
+        "bodyText": "Tính năng này đặt ra câu hỏi lớn về quyền riêng tư khi AI có thể đi sâu vào tài khoản cá nhân và công việc củ…",
+        "visualRole": [
+          "key_takeaway",
+          "conflict"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Câu hỏi về quyền riêng tư",
+          "AI vào sâu tài khoản",
+          "Giới hạn truy cập mờ"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Cần cài thêm plugin",
+        "bodyText": "Để Codex trên Chrome hoạt động, người dùng cần cài đặt thêm plugin dành cho Codex trên trình duyệt.",
+        "visualRole": [
+          "evidence_card",
+          "proof"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Plugin bắt buộc phải cài",
+          "Codex tương tác trực tiếp trình duyệt",
+          "Bước cài đặt cần thiết"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "AI nhập vai thật sự",
+        "bodyText": "Điều này mở ra tương lai AI không còn đứng ngoài cuộc chơi mà thực sự nhập vai vào không gian làm việc số của…",
+        "visualRole": [
+          "key_takeaway",
+          "surprise"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "AI thực sự nhập vai",
+          "Không còn đứng ngoài",
+          "Phần không thể thiếu"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Nhiều tác vụ cùng lúc",
+        "bodyText": "Thiết kế nhóm tab theo tác vụ giúp giữ các tab đang dùng không bị gián đoạn, xử lý nhiều công việc trong cùng…",
+        "visualRole": [
+          "implication_card",
+          "meaning"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Giữ tab không gián đoạn",
+          "Xử lý nhiều việc cùng lúc",
+          "Không cần chuyển đổi liên tục"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "AI thành cộng sự thật",
+        "bodyText": "Tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là công cụ hỏi đá…",
+        "visualRole": [
+          "payoff_card",
+          "impact"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "AI thành cộng sự thật",
+          "Thay đổi cách làm việc",
+          "Không còn chỉ hỏi đáp"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Codex chính thức ra mắt",
+        "bodyText": "OpenAI đưa Codex lên Chrome, tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trong không gian l…",
+        "visualRole": [
+          "summary_wrapup",
+          "reflection"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Codex chính thức ra mắt",
+          "OpenAI đổ bộ Chrome",
+          "AI nhập không gian số"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

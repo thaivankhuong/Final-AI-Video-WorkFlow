@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneDurationMs": 6948,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phía nó\ncuộc tranh?",
+        "bodyText": "Điều gì đang thực sự diễn ra quanh chuyện này: Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneDurationMs": 5400,
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Từ tuần\nphiên tòa",
+        "bodyText": "Cụ thể, từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneDurationMs": 2988,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "bạn dõi\ncuộc chiến?",
+        "bodyText": "Nhưng tin này chắc chắn sẽ khiến bạn phấn khích.",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneDurationMs": 6120,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phiên tòa\ndiễn khung",
+        "bodyText": "Đáng chú ý, phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneDurationMs": 8028,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Cuộc tranh\nchấp xoay",
+        "bodyText": "Nhưng cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneDurationMs": 5724,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Ngoài việc\nnghe trực",
+        "bodyText": "Đáng chú ý, ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneDurationMs": 4716,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Tuy nhiên\nkhán giả",
+        "bodyText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneDurationMs": 4680,
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "nên điều\nhành như?",
+        "bodyText": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneDurationMs": 5040,
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Phía nó\ncuộc tranh?",
+        "bodyText": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneDurationMs": 7920,
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Kết quả\nvụ kiện",
+        "bodyText": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      }
+    }
+  ]
+}

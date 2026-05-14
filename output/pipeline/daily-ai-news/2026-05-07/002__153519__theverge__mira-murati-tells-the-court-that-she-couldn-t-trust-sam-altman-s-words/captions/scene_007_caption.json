@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Rồi Murati xác nhận một điều quan trọng: những gì Jason Kwon truyền đạt hoàn toàn không trùng khớp với những gì Altman nói. Đây mới là phần nghiêm trọng.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Rồi Murati xác nhận",
+      "lines": [
+        "Rồi Murati xác nhận"
+      ],
+      "startMs": 0,
+      "endMs": 981,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "một điều quan trọng:",
+      "lines": [
+        "một điều quan trọng:"
+      ],
+      "startMs": 981,
+      "endMs": 2024,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "những gì Jason Kwon truyền",
+      "lines": [
+        "những gì Jason Kwon truyền"
+      ],
+      "startMs": 2024,
+      "endMs": 3373,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đạt hoàn toàn không trùng",
+      "lines": [
+        "đạt hoàn toàn không trùng"
+      ],
+      "startMs": 3373,
+      "endMs": 4661,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "khớp với những gì Altman nói.",
+      "lines": [
+        "khớp với những gì Altman nói."
+      ],
+      "startMs": 4661,
+      "endMs": 6133,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Đây mới là phần nghiêm trọng.",
+      "lines": [
+        "Đây mới là phần nghiêm trọng."
+      ],
+      "startMs": 6133,
+      "endMs": 7605,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

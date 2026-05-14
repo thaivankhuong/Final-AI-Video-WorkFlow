@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "targetSceneCount": 10,
+  "estimatedTotalDurationMs": 124800,
+  "coreConflict": {
+    "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+    "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+    "payoff": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+  },
+  "beats": [
+    {
+      "beatId": "beat_001",
+      "beatIndex": 1,
+      "beatType": "hook",
+      "goal": "Open with the strongest stop-scroll angle.",
+      "claimIds": [
+        "claim_001"
+      ],
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "emotion": "curiosity",
+      "tensionLevel": 5,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 5000
+    },
+    {
+      "beatId": "beat_002",
+      "beatIndex": 2,
+      "beatType": "setup",
+      "goal": "Set up the case or context fast.",
+      "claimIds": [
+        "claim_002"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "clarity",
+      "tensionLevel": 6,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_003",
+      "beatIndex": 3,
+      "beatType": "escalation",
+      "goal": "Increase the stakes with a sharper question or tension point.",
+      "claimIds": [
+        "claim_004"
+      ],
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "emotion": "tension",
+      "tensionLevel": 7,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_004",
+      "beatIndex": 4,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_011",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 8,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_005",
+      "beatIndex": 5,
+      "beatType": "contradiction",
+      "goal": "Expose the central contradiction.",
+      "claimIds": [
+        "claim_007"
+      ],
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "emotion": "shock",
+      "tensionLevel": 9,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "As reported by The Salt Lake Tribune, the planned hyperscale data center in Box Elder County, when fully completed, is expected to use 9 gigawatts of power — more than double the 4 gigawatts of power used by the state right now",
+        "openLoop": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "contradiction": "",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_006",
+      "beatIndex": 6,
+      "beatType": "evidence",
+      "goal": "Add a specific fact or supporting detail.",
+      "claimIds": [
+        "claim_003",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        3,
+        5
+      ],
+      "emotion": "credibility",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_007",
+      "beatIndex": 7,
+      "beatType": "twist",
+      "goal": "Deliver the most surprising reversal.",
+      "claimIds": [
+        "claim_012",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "surprise",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_008",
+      "beatIndex": 8,
+      "beatType": "implication",
+      "goal": "Explain why the contradiction matters.",
+      "claimIds": [
+        "claim_009"
+      ],
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "emotion": "concern",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community",
+        "openLoop": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": ""
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang",
+        "openLoop": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_009",
+      "beatIndex": 9,
+      "beatType": "payoff",
+      "goal": "Land the biggest takeaway with force.",
+      "claimIds": [
+        "claim_004",
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        4,
+        5
+      ],
+      "emotion": "impact",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang",
+        "openLoop": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": "Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang"
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "openLoop": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+      },
+      "targetDurationMs": 6000
+    },
+    {
+      "beatId": "beat_010",
+      "beatIndex": 10,
+      "beatType": "ending",
+      "goal": "Close with the broad implication or memorable takeaway.",
+      "claimIds": [
+        "claim_005"
+      ],
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "emotion": "reflection",
+      "tensionLevel": 10,
+      "inputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "openLoop": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+      },
+      "outputState": {
+        "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+        "latestClaim": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá",
+        "openLoop": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá",
+        "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+        "payoff": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+      },
+      "targetDurationMs": 5802
+    }
+  ]
+}

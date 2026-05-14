@@ -1,0 +1,745 @@
+{
+  "version": 2,
+  "videoInputRef": "video_input.json",
+  "storyArc": {
+    "headline": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+    "sceneCount": 10,
+    "arcBeats": [
+      "hook",
+      "setup",
+      "escalation",
+      "evidence",
+      "contradiction",
+      "evidence",
+      "twist",
+      "implication",
+      "payoff",
+      "ending"
+    ]
+  },
+  "coreConflict": {
+    "setup": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi",
+    "contradiction": "Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này",
+    "payoff": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang"
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "beatType": "hook",
+      "sceneType": "hook",
+      "purpose": "Open with the sharpest curiosity gap for the AI news short.",
+      "contentSummary": "Bang Utah vừa phê duyệt dự án trung tâm dữ liệu khổng lồ tại hạt Box Elder.",
+      "spokenText": "Utah vừa chính thức thông qua một dự án trung tâm dữ liệu cực kỳ lớn, rộng tới 40 nghìn mẫu đất tại hạt Box Elder.",
+      "screenText": "Utah vừa\nthông qua",
+      "altHeadlineOptions": [
+        "Utah vừa\nthông qua",
+        "Trung tâm dữ liệu\nkhổng lồ",
+        "Dự án\nđược duyệt"
+      ],
+      "emotionTarget": "curiosity",
+      "retentionGoal": "make viewer stop scrolling",
+      "duration": {
+        "estimatedDurationMs": 5000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 120
+      },
+      "tts": {
+        "voiceStyle": "urgent_clean",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "tense"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "hook",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "bold_claim_open",
+      "energyCurve": "high_open",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_001"
+        ],
+        "sourceSegmentIndexes": [
+          1
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "beatType": "setup",
+      "sceneType": "news",
+      "purpose": "Set the context in one fast beat.",
+      "contentSummary": "Khi hoàn tất, trung tâm này tiêu thụ 9 gigawatt điện, gấp đôi lượng điện toàn bang Utah hiện dùng.",
+      "spokenText": "Con số gây sốc là khi hoàn tất, trung tâm này sẽ ngốn tới 9 gigawatt điện. Để so sánh, cả bang Utah hiện tại chỉ tiêu thụ khoảng 4 gigawatt thôi. Tức dự án này cần gấp đôi lượng điện của cả một bang.",
+      "screenText": "9 gigawatt\nđiện năng",
+      "altHeadlineOptions": [
+        "9 gigawatt\nđiện năng",
+        "Gấp đôi\nbang Utah",
+        "Con số\nkinh hoàng"
+      ],
+      "emotionTarget": "clarity",
+      "retentionGoal": "orient the viewer fast",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.99,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "context",
+      "visualBeatEveryMs": 3000,
+      "patternInterrupt": "topic_frame",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_002"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "beatType": "escalation",
+      "sceneType": "explain",
+      "purpose": "Raise the tension with a sharper follow-up point.",
+      "contentSummary": "Cộng đồng địa phương lo ngại về tác động thực sự của dự án.",
+      "spokenText": "Cộng đồng xung quanh không phản đối việc có trung tâm dữ liệu, nhưng họ lo ngại về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Ai sẽ trả giá cho chuyện này.",
+      "screenText": "Cộng đồng\nlo ngại",
+      "altHeadlineOptions": [
+        "Cộng đồng\nlo ngại",
+        "Ai sẽ\ntrả giá?",
+        "Nỗi lo\nthực sự"
+      ],
+      "emotionTarget": "tension",
+      "retentionGoal": "increase stakes",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 1.0,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean",
+          "rising"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "tension_build",
+      "visualBeatEveryMs": 2600,
+      "patternInterrupt": "question_turn",
+      "energyCurve": "rising",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004"
+        ],
+        "sourceSegmentIndexes": [
+          4
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "beatType": "evidence",
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Dự án đã được báo cáo chi tiết, và nó phản ánh nghịch lý lớn của thời đại AI.",
+      "spokenText": "The Salt Lake Tribune đã gọi đây là dự án hyperscale data center lớn nhất vùng. Và đây chính là nghịch lý của thời đại AI: công nghệ được quảng cáo là sạch và hiện đại, nhưng lại đang tiêu tốn nguồn năng lượng khổng lồ.",
+      "screenText": "Nghịch lý\nthời đại AI",
+      "altHeadlineOptions": [
+        "Nghịch lý\nthời đại AI",
+        "Công nghệ\nkhông sạch",
+        "Thực tế\ntrớ trêu"
+      ],
+      "emotionTarget": "credibility",
+      "retentionGoal": "support the claim",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_011",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "beatType": "contradiction",
+      "sceneType": "important",
+      "purpose": "Expose the contradiction directly.",
+      "contentSummary": "Cộng đồng Utah đã phản đối dự án này kịch liệt.",
+      "spokenText": "Chính vì thế, người dân Utah đã phản đối dự án này kịch liệt. Họ không tin rằng hạ tầng AI khổng lồ như thế này có thể đến mà không gây hại cho ai.",
+      "screenText": "Phản đối\nkịch liệt",
+      "altHeadlineOptions": [
+        "Phản đối\nkịch liệt",
+        "Người dân\nlên tiếng",
+        "Không tin\nvào lời hứa"
+      ],
+      "emotionTarget": "shock",
+      "retentionGoal": "surface contradiction",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.0,
+        "emotion": "serious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "conflict",
+      "visualBeatEveryMs": 2400,
+      "patternInterrupt": "contrast_reveal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_007"
+        ],
+        "sourceSegmentIndexes": [
+          3
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "beatType": "evidence",
+      "sceneType": "explain",
+      "purpose": "Deliver a specific factual detail.",
+      "contentSummary": "Dự án được đầu tư bởi Kevin O'Leary từ Shark Tank, cho thấy ai đang đặt cược vào AI.",
+      "spokenText": "Dù vậy, dự án vẫn được thông qua nhờ nhóm nhà đầu tư hùng hậu. Đáng chú ý có Kevin O'Leary từ Shark Tank — một cái tên quen thuộc với khán giả Việt Nam. Điều này cho thấy ai đang đặt cược mạnh vào nhu cầu hạ tầng AI trong tương lai.",
+      "screenText": "Kevin O'Leary\nđầu tư",
+      "altHeadlineOptions": [
+        "Kevin O'Leary\nđầu tư",
+        "Shark Tank\nnhảy vào",
+        "Ai đặt cược\nAI?"
+      ],
+      "emotionTarget": "credibility",
+      "retentionGoal": "support the claim",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 180
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "focused",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "evidence_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "proof",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "specific_fact",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_003",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          3,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneIndex": 7,
+      "beatType": "twist",
+      "sceneType": "important",
+      "purpose": "Deliver the reversal or surprising turn.",
+      "contentSummary": "40 nghìn mẫu đất được phê duyệt dù cộng đồng phản đối, câu chuyện đổi hướng.",
+      "spokenText": "Kết quả là dự án 40 nghìn mẫu đất vẫn được phê duyệt, bất chấp làn sóng phản đối từ cộng đồng. Đây là minh chứng rõ ràng cho thấy cuộc đua AI đang át cả tiếng nói của người dân.",
+      "screenText": "Phê duyệt\ndù phản đối",
+      "altHeadlineOptions": [
+        "Phê duyệt\ndù phản đối",
+        "Dự án vẫn\nđược thông qua",
+        "Cuộc đua\n át tiếng nói"
+      ],
+      "emotionTarget": "surprise",
+      "retentionGoal": "deliver the twist",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 1.02,
+        "emotion": "surprised",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "sharp"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "turn",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "reversal",
+      "energyCurve": "spike",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_012",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneIndex": 8,
+      "beatType": "implication",
+      "sceneType": "explain",
+      "purpose": "Explain why the contradiction matters.",
+      "contentSummary": "Dự án cần gấp đôi lượng điện của cả bang Utah, ảnh hưởng đến hóa đơn người dân.",
+      "spokenText": "Điều đáng lo là nguồn điện lấy từ đâu, hệ thống điện có chịu nổi không, và khi nhu cầu tăng vọt, hóa đơn tiền điện của người dân sẽ ra sao. Không ai trả lời được những câu hỏi đó một cách thuyết phục.",
+      "screenText": "Hóa đơn\nđiện tăng?",
+      "altHeadlineOptions": [
+        "Hóa đơn\nđiện tăng?",
+        "Câu hỏi\nchưa có lời",
+        "Ai chịu\nthiệt?"
+      ],
+      "emotionTarget": "concern",
+      "retentionGoal": "explain why it matters",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 200
+      },
+      "tts": {
+        "voiceStyle": "concise_explain",
+        "speed": 0.98,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "implication_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "meaning",
+      "visualBeatEveryMs": 2800,
+      "patternInterrupt": "why_it_matters",
+      "energyCurve": "steady",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_009"
+        ],
+        "sourceSegmentIndexes": [
+          2
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneIndex": 9,
+      "beatType": "payoff",
+      "sceneType": "important",
+      "purpose": "Land the strongest takeaway.",
+      "contentSummary": "Lo ngại thực sự của cộng đồng không phải về trung tâm dữ liệu mà về tác động năng lượng khổng lồ.",
+      "spokenText": "Tóm lại, điều cộng đồng thực sự lo không phải là việc có một trung tâm dữ liệu lớn. Họ lo chính là khi một cơ sở duy nhất có thể tiêu thụ nhiều điện hơn cả một bang, và không ai biết ai sẽ phải trả cái giá đó.",
+      "screenText": "Lo ngại\nthực sự",
+      "altHeadlineOptions": [
+        "Lo ngại\nthực sự",
+        "Điểm chốt\nở đây",
+        "Ai trả\ncái giá?"
+      ],
+      "emotionTarget": "impact",
+      "retentionGoal": "land the biggest point",
+      "duration": {
+        "estimatedDurationMs": 6000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 300
+      },
+      "tts": {
+        "voiceStyle": "sharp_focus",
+        "speed": 0.99,
+        "emotion": "firm",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "payoff_card",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "impact"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      },
+      "retentionRole": "payoff",
+      "visualBeatEveryMs": 2200,
+      "patternInterrupt": "punchline_fact",
+      "energyCurve": "peak",
+      "headlineStrength": "medium",
+      "CTAOpportunity": false,
+      "factSource": {
+        "claimIds": [
+          "claim_004",
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          4,
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneIndex": 10,
+      "beatType": "ending",
+      "sceneType": "summary",
+      "purpose": "Close with the broader implication.",
+      "contentSummary": "Câu chuyện phản ánh nghịch lý của AI: công nghệ được quảng cáo là sạch nhưng lại tiêu tốn năng lượng khổng lồ, người dân gần dự án phải chịu hậu quả.",
+      "spokenText": "Câu chuyện này cho thấy một thực tế: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ. Và bất kỳ ai sống gần những dự án như thế này đều phải trả giá. Đó là cái giá mà cuộc đua AI đang đánh cược.",
+      "screenText": "Cái giá\nAI đánh cược",
+      "altHeadlineOptions": [
+        "Cái giá\nAI đánh cược",
+        "Thực tế\nmuôn thuở",
+        "Câu chuyện\nchưa kết"
+      ],
+      "emotionTarget": "reflection",
+      "retentionGoal": "leave a memorable takeaway",
+      "duration": {
+        "estimatedDurationMs": 5802,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 220
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.97,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      },
+      "retentionRole": "wrap",
+      "visualBeatEveryMs": 3200,
+      "patternInterrupt": "closing_takeaway",
+      "energyCurve": "resolve",
+      "headlineStrength": "medium",
+      "CTAOpportunity": true,
+      "factSource": {
+        "claimIds": [
+          "claim_005"
+        ],
+        "sourceSegmentIndexes": [
+          5
+        ],
+        "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+        "articleSource": "theverge"
+      }
+    }
+  ]
+}

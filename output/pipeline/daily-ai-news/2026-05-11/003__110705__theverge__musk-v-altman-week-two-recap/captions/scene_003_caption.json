@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Rõ ràng là vụ kiện này không chỉ là một cuộc tranh chấp pháp lý thông thường. Nó đang thu hút sự chú ý của cả giới công nghệ lẫn dư luận toàn cầu.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Rõ ràng là vụ kiện",
+      "lines": [
+        "Rõ ràng là vụ kiện"
+      ],
+      "startMs": 0,
+      "endMs": 906,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "này không chỉ là một cuộc",
+      "lines": [
+        "này không chỉ là một cuộc"
+      ],
+      "startMs": 906,
+      "endMs": 2201,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "tranh chấp pháp lý thông thường.",
+      "lines": [
+        "tranh chấp pháp lý thông thường."
+      ],
+      "startMs": 2201,
+      "endMs": 3949,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Nó đang thu hút sự",
+      "lines": [
+        "Nó đang thu hút sự"
+      ],
+      "startMs": 3949,
+      "endMs": 4855,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 5,
+      "text": "chú ý của cả giới công",
+      "lines": [
+        "chú ý của cả giới công"
+      ],
+      "startMs": 4855,
+      "endMs": 5955,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "nghệ lẫn dư luận toàn cầu.",
+      "lines": [
+        "nghệ lẫn dư luận toàn cầu."
+      ],
+      "startMs": 5955,
+      "endMs": 7314,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

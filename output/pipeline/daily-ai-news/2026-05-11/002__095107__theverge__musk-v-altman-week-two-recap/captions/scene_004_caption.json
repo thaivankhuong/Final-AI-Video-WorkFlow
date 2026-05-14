@@ -1,0 +1,195 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo nói chung. khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "vấn đề ở đây không",
+      "lines": [
+        "vấn đề ở đây không"
+      ],
+      "startMs": 0,
+      "endMs": 844,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "chỉ là ai đúng ai sai",
+      "lines": [
+        "chỉ là ai đúng ai sai"
+      ],
+      "startMs": 844,
+      "endMs": 1809,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong một vụ kiện thông thường,",
+      "lines": [
+        "trong một vụ kiện thông thường,"
+      ],
+      "startMs": 1809,
+      "endMs": 3376,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mà là cuộc tranh luận sâu",
+      "lines": [
+        "mà là cuộc tranh luận sâu"
+      ],
+      "startMs": 3376,
+      "endMs": 4582,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "xa về bản chất của trí",
+      "lines": [
+        "xa về bản chất của trí"
+      ],
+      "startMs": 4582,
+      "endMs": 5607,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "tuệ nhân tạo nói chung.",
+      "lines": [
+        "tuệ nhân tạo nói chung."
+      ],
+      "startMs": 5607,
+      "endMs": 6752,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 7,
+      "text": "khi một công nghệ có",
+      "lines": [
+        "khi một công nghệ có"
+      ],
+      "startMs": 6752,
+      "endMs": 7717,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 8,
+      "text": "khả năng định hình lại",
+      "lines": [
+        "khả năng định hình lại"
+      ],
+      "startMs": 7717,
+      "endMs": 8802,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "toàn bộ xã hội lại nằm",
+      "lines": [
+        "toàn bộ xã hội lại nằm"
+      ],
+      "startMs": 8802,
+      "endMs": 9827,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 10,
+      "text": "trong tay một vài",
+      "lines": [
+        "trong tay một vài"
+      ],
+      "startMs": 9827,
+      "endMs": 10671,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 11,
+      "text": "tập đoàn khổng lồ,",
+      "lines": [
+        "tập đoàn khổng lồ,"
+      ],
+      "startMs": 10671,
+      "endMs": 11575,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 12,
+      "text": "việc ai kiểm soát nó",
+      "lines": [
+        "việc ai kiểm soát nó"
+      ],
+      "startMs": 11575,
+      "endMs": 12540,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 13,
+      "text": "và với mục đích",
+      "lines": [
+        "và với mục đích"
+      ],
+      "startMs": 12540,
+      "endMs": 13263,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 14,
+      "text": "gì trở thành câu",
+      "lines": [
+        "gì trở thành câu"
+      ],
+      "startMs": 13263,
+      "endMs": 14047,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 15,
+      "text": "hỏi mang tính thời đại.",
+      "lines": [
+        "hỏi mang tính thời đại."
+      ],
+      "startMs": 14047,
+      "endMs": 15192,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

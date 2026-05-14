@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "articleTitle": "How enterprises are scaling AI",
+  "sourceArticleUrl": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Có người dùng chatbot trả lời khách hàng, có người cho AI viết email marketing, có người bắt đầu tự động hóa một vài bước trong quy trình nội bộ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 107,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Có người dùng chatbot trả lời khách hàng, có người cho AI viết email marketing, có người bắt đầu tự động hóa một vài bước trong quy trình nội bộ"
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Họ không dừng lại ở những bước đi rời rạc ấy, mà từ đó xây dựng được một hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 122,
+      "tags": [
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Họ không dừng lại ở những bước đi rời rạc ấy, mà từ đó xây dựng được một hệ thống AI quy mô lớn, tạo ra giá trị ngày càng lớn theo thời gian"
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch: nhân viên cần biết AI hoạt động ra sao, AI đưa ra quyết định dựa trên cơ sở nào, và quan trọng nhất, AI có thể sai và sai ở đâu",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 151,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup"
+      ],
+      "relationType": "statement",
+      "sourceText": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch: nhân viên cần biết AI hoạt động ra sao, AI đưa ra quyết định dựa trên cơ sở nào, và quan trọng nhất, AI có thể sai và sai ở đâu"
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 96,
+      "tags": [
+        "general"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Đây là bộ quy tắc xác định ai được phép dùng AI, dùng cho mục đích gì, và ai chịu trách nhiệm khi có sự cố"
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Các doanh nghiệp hiệu quả không cố gắng thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp với nhau để tạo ra giá trị gấp bội",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 119,
+      "tags": [
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Các doanh nghiệp hiệu quả không cố gắng thay thế con người bằng AI, mà tổ chức lại cách con người và AI kết hợp với nhau để tạo ra giá trị gấp bội"
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để hai bên phối hợp nhịp nhàng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 116,
+      "tags": [
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để hai bên phối hợp nhịp nhàng"
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, con số 90% ấy có thể tạo ra hàng trăm sai sót nghiêm trọng",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        7
+      ],
+      "confidence": 0.98,
+      "score": 115,
+      "tags": [
+        "contrast",
+        "specificity"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "evidence",
+        "contradiction"
+      ],
+      "relationType": "contrast",
+      "sourceText": "Nhưng khi mở rộng lên hàng nghìn, hàng triệu tác vụ mỗi ngày, con số 90% ấy có thể tạo ra hàng trăm sai sót nghiêm trọng"
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Niềm tin tạo điều kiện cho AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi ấy không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự, và kiểm soát chất lượng giữ cho mọi thứ không đổ vỡ khi quy mô tăng lên",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        8
+      ],
+      "confidence": 0.98,
+      "score": 156,
+      "tags": [
+        "legal",
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Niềm tin tạo điều kiện cho AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi ấy không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự, và kiểm soát chất lượng giữ cho mọi thứ không đổ vỡ khi quy mô tăng lên"
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Đó chính là cách mà hiệu ứng kép hình thành, và cũng là lý do tại sao khoảng cách giữa các doanh nghiệp dẫn đầu và những đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        9
+      ],
+      "confidence": 0.98,
+      "score": 126,
+      "tags": [
+        "research"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Đó chính là cách mà hiệu ứng kép hình thành, và cũng là lý do tại sao khoảng cách giữa các doanh nghiệp dẫn đầu và những đơn vị chỉ thử nghiệm AI ngày càng tách biệt rõ rệt"
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        10
+      ],
+      "confidence": 0.98,
+      "score": 112,
+      "tags": [
+        "safety"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên"
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        11
+      ],
+      "confidence": 0.98,
+      "score": 110,
+      "tags": [
+        "research"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence",
+        "implication"
+      ],
+      "relationType": "cause",
+      "sourceText": "Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn"
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Chuyện kể rằng, trong mỗi công ty lớn hiện nay, đều có một giai đoạn mà người ta gọi là \"thử nghiệm AI\"",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 101,
+      "tags": [
+        "research"
+      ],
+      "unitType": "sentence",
+      "standalone": true,
+      "narrativeRoleHints": [
+        "setup",
+        "evidence"
+      ],
+      "relationType": "statement",
+      "sourceText": "Chuyện kể rằng, trong mỗi công ty lớn hiện nay, đều có một giai đoạn mà người ta gọi là \"thử nghiệm AI\""
+    }
+  ]
+}

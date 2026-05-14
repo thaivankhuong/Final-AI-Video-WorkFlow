@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đây không còn là ví dụ chung chung. Savitt nêu thẳng đạo luật chống phân biệt thuật toán ở Colorado.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đây không còn là",
+      "lines": [
+        "Đây không còn là"
+      ],
+      "startMs": 0,
+      "endMs": 994,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "ví dụ chung chung.",
+      "lines": [
+        "ví dụ chung chung."
+      ],
+      "startMs": 994,
+      "endMs": 2141,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Savitt nêu thẳng đạo luật chống",
+      "lines": [
+        "Savitt nêu thẳng đạo luật chống"
+      ],
+      "startMs": 2141,
+      "endMs": 4129,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 4,
+      "text": "phân biệt thuật toán ở Colorado.",
+      "lines": [
+        "phân biệt thuật toán ở Colorado."
+      ],
+      "startMs": 4129,
+      "endMs": 6192,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 32
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

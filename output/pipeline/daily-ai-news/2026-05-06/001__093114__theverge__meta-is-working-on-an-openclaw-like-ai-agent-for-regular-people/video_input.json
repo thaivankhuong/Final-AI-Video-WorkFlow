@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-06T09:33:33.308997+07:00",
+  "run": {
+    "date": "2026-05-06",
+    "runStem": "001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+    "selectedAt": "2026-05-06T09:33:09.813606+07:00",
+    "latestRunPointer": "content/scripts/daily-ai-news/2026-05-06/latest-run.json"
+  },
+  "article": {
+    "title": "Meta is working on an OpenClaw-like AI agent for regular people.",
+    "url": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+    "source": "theverge",
+    "publishedAt": "2026-05-05T23:51:45+00:00",
+    "score": 9.8,
+    "summary": "The agent is dubbed “Hatch” internally, The Information reports. Meta is also apparently working on an agentic shopping tool for Instagram that it wants to launch before Q4. [Link: Meta Is Building an AI Agent Called ‘Hatch’ and an AI Shopping Tool in Instagram | https://www.theinformation.com/articles/meta-building-ai-agent-called-hatch-agentic-shopping-tool-instagram | The Information]"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 342,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "Nếu bạn đã từng nghe về những trợ lý AI phức tạp chỉ dành cho doanh nghiệp, thì tin này sẽ khiến bạn chú ý đấy.",
+        "startWord": 0,
+        "wordCount": 26,
+        "estimatedDurationSec": 10.4
+      },
+      {
+        "index": 2,
+        "text": "Meta, công ty mẹ của Facebook và Instagram, đang phát triển một agent AI dành riêng cho người dùng thông thường, và họ gọi nó nội bộ là \"Hatch.\"\nTheo báo cáo từ The Information mà The Verge đã đăng tải, đây không phải một chatbot thông thường, mà là một tác nhân AI thực thụ, có khả năng tự động hoá các tác vụ phức tạp thay cho người dùng.",
+        "startWord": 26,
+        "wordCount": 71,
+        "estimatedDurationSec": 28.4
+      },
+      {
+        "index": 3,
+        "text": "Điều này có nghĩa là Hatch có thể hiểu mục tiêu của bạn rồi tự mình thực hiện nhiều bước để hoàn thành công việc, thay vì bạn phải hướng dẫn từng chi tiết nhỏ nhất. Nói cách khác, đây là kiểu AI mà trước đây chỉ những công ty công nghệ lớn mới có thể tiếp cận, giờ đây Meta muốn đưa nó vào tay bất kỳ ai đang sử dụng nền tảng của họ.",
+        "startWord": 97,
+        "wordCount": 76,
+        "estimatedDurationSec": 30.4
+      },
+      {
+        "index": 4,
+        "text": "Nhưng Meta không dừng lại ở đó. Họ còn đồng thời phát triển một công cụ mua sắm dựa trên AI agent cho Instagram, với kế hoạch ra mắt trước quý four năm nay. Tính năng này sẽ giúp người dùng tìm kiếm, so sánh và thậm chí đặt mua sản phẩm ngay trong ứng dụng mà không cần rời đi nơi khác.",
+        "startWord": 173,
+        "wordCount": 63,
+        "estimatedDurationSec": 25.2
+      },
+      {
+        "index": 5,
+        "text": "Động thái này cho thấy Meta đang đặt cược lớn vào việc tích hợp AI agent vào thói quen mua sắm hằng ngày của hàng tỷ người dùng. Sự xuất hiện của Hatch cho thấy một xu hướng rõ ràng trong ngành công nghệ: AI agent không còn là công nghệ xa xỉ, mà đang dần trở thành tiêu chuẩn mới cho mọi nền tảng số.",
+        "startWord": 236,
+        "wordCount": 66,
+        "estimatedDurationSec": 26.4
+      },
+      {
+        "index": 6,
+        "text": "Khi Meta đưa loại công nghệ này đến gần hơn với người dùng phổ thông, câu hỏi không còn là \"liệu AI agent có thay đổi cuộc sống của bạn không\", mà là \"nó sẽ thay đổi theo cách nào.\"",
+        "startWord": 302,
+        "wordCount": 40,
+        "estimatedDurationSec": 16.0
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content/scripts/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people__selected-article.json",
+    "segments": "content/scripts/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people__segments.json",
+    "scriptMd": "content/scripts/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people__script.md",
+    "rawNews": "content/scripts/daily-ai-news/2026-05-06/001__093114__theverge__meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people__raw-news.json"
+  }
+}

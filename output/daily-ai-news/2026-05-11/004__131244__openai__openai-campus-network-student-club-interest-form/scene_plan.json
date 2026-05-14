@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T13:13:58.019824+07:00",
+  "planner": {
+    "type": "heuristic",
+    "model": null,
+    "stage": "legacy",
+    "implementationStatus": "stable",
+    "intermediateArtifacts": [],
+    "contractLock": {
+      "sceneFields": [
+        "sceneId",
+        "sceneIndex",
+        "sceneType",
+        "purpose",
+        "contentSummary",
+        "spokenText",
+        "screenText",
+        "duration",
+        "tts",
+        "captionPlan",
+        "visualPlan",
+        "audioPolicy"
+      ],
+      "captionPlanFields": [
+        "mode",
+        "display",
+        "maxLines",
+        "maxWordsPerLine",
+        "position",
+        "style",
+        "highlightMode"
+      ],
+      "visualPlanFields": [
+        "role",
+        "type",
+        "sourceMode",
+        "importance"
+      ],
+      "audioPolicyFields": [
+        "selectorSceneType",
+        "targetMoods",
+        "needHighlightSfx",
+        "allowAmbience"
+      ]
+    },
+    "editorialTargets": {
+      "sceneCountRules": {
+        "minScenes": 8,
+        "maxScenes": 10,
+        "preferredScenes": 9
+      },
+      "durationRules": {
+        "hookMaxMs": 5000,
+        "typicalSceneMinMs": 3000,
+        "typicalSceneMaxMs": 6000,
+        "hardSceneMaxMs": 8000
+      },
+      "contentSourceFlow": [
+        "article/content",
+        "claim_units",
+        "story_beats",
+        "scene_plan_v2",
+        "scene_plan"
+      ]
+    }
+  },
+  "videoInputRef": "video_input.json",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneIndex": 1,
+      "sceneType": "hook",
+      "purpose": "hook scene for AI news short video",
+      "contentSummary": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó.",
+      "spokenText": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó.",
+      "screenText": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược...",
+      "duration": {
+        "estimatedDurationMs": 25600,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 600
+      },
+      "tts": {
+        "voiceStyle": "curious_high_energy",
+        "speed": 1.05,
+        "emotion": "curious",
+        "energy": "high",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "headline_hook",
+        "type": "text_plus_background",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneIndex": 2,
+      "sceneType": "news",
+      "purpose": "news scene for AI news short video",
+      "contentSummary": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và biến cộng đồng trường học của mình thành một không gian sáng tạo với trí tuệ nhân tạo. Vậy điều gì khiến chương trình này đáng chú ý?",
+      "spokenText": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và biến cộng đồng trường học của mình thành một không gian sáng tạo với trí tuệ nhân tạo. Vậy điều gì khiến chương trình này đáng chú ý?",
+      "screenText": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự,...",
+      "duration": {
+        "estimatedDurationMs": 21200,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 500
+      },
+      "tts": {
+        "voiceStyle": "neutral_professional",
+        "speed": 0.98,
+        "emotion": "neutral_professional",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "news_context",
+        "type": "headline_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneIndex": 3,
+      "sceneType": "explain",
+      "purpose": "explain scene for AI news short video",
+      "contentSummary": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàng đồng hành xây dựng hệ sinh thái AI ngay từ trong khuôn viên trường. Đó là lý do vì sao họ phát hành biểu mẫu đăng ký quan tâm – để sàng lọc và hỗ trợ những nhóm thực sự nghiêm túc.",
+      "spokenText": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàng đồng hành xây dựng hệ sinh thái AI ngay từ trong khuôn viên trường. Đó là lý do vì sao họ phát hành biểu mẫu đăng ký quan tâm – để sàng lọc và hỗ trợ những nhóm thực sự nghiêm túc.",
+      "screenText": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có...",
+      "duration": {
+        "estimatedDurationMs": 27200,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 600
+      },
+      "tts": {
+        "voiceStyle": "calm_explain",
+        "speed": 0.94,
+        "emotion": "calm_explain",
+        "energy": "low",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneIndex": 4,
+      "sceneType": "explain",
+      "purpose": "explain scene for AI news short video",
+      "contentSummary": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học.",
+      "spokenText": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học.",
+      "screenText": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng...",
+      "duration": {
+        "estimatedDurationMs": 19600,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 600
+      },
+      "tts": {
+        "voiceStyle": "calm_explain",
+        "speed": 0.94,
+        "emotion": "calm_explain",
+        "energy": "low",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "explainer_card",
+        "type": "text_panel",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneIndex": 5,
+      "sceneType": "important",
+      "purpose": "important scene for AI news short video",
+      "contentSummary": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đường, từng phòng lab, từng cuộc thi sinh viên – mà không cần tốn chi phí quảng cáo truyền thống. Đây là chiến lược xây dựng tản mạn đầy tham vọng, và nếu thành công, nó sẽ định hình cách mà thế hệ tiếp theo tiếp xúc với AI từ rất sớm.",
+      "spokenText": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đường, từng phòng lab, từng cuộc thi sinh viên – mà không cần tốn chi phí quảng cáo truyền thống. Đây là chiến lược xây dựng tản mạn đầy tham vọng, và nếu thành công, nó sẽ định hình cách mà thế hệ tiếp theo tiếp xúc với AI từ rất sớm.",
+      "screenText": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của Ope...",
+      "duration": {
+        "estimatedDurationMs": 30000,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 750
+      },
+      "tts": {
+        "voiceStyle": "serious_focus",
+        "speed": 0.92,
+        "emotion": "serious",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "key_takeaway",
+        "type": "highlight_card",
+        "sourceMode": "graphic_background",
+        "importance": "high"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": true,
+        "allowAmbience": false
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneIndex": 6,
+      "sceneType": "summary",
+      "purpose": "summary scene for AI news short video",
+      "contentSummary": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để vừa học hỏi, vừa đóng góp vào hành trình phát triển của trí tuệ nhân tạo.",
+      "spokenText": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để vừa học hỏi, vừa đóng góp vào hành trình phát triển của trí tuệ nhân tạo.",
+      "screenText": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu,...",
+      "duration": {
+        "estimatedDurationMs": 16400,
+        "actualVoiceDurationMs": null,
+        "pauseAfterMs": 700
+      },
+      "tts": {
+        "voiceStyle": "warm_confident",
+        "speed": 0.96,
+        "emotion": "warm_confident",
+        "energy": "medium",
+        "voice": "Vietnamese_kindhearted_girl",
+        "languageBoost": "vi",
+        "voiceFile": null
+      },
+      "captionPlan": {
+        "mode": "phrase_highlight",
+        "display": "phrase",
+        "maxLines": 2,
+        "maxWordsPerLine": 6,
+        "position": "bottom_center",
+        "style": "bold_white_with_shadow",
+        "highlightMode": "current_phrase"
+      },
+      "visualPlan": {
+        "role": "summary_wrapup",
+        "type": "summary_card",
+        "sourceMode": "graphic_background",
+        "importance": "medium"
+      },
+      "audioPolicy": {
+        "selectorSceneType": "daily_ai_news",
+        "targetMoods": [
+          "modern",
+          "clean"
+        ],
+        "needHighlightSfx": false,
+        "allowAmbience": false
+      }
+    }
+  ]
+}

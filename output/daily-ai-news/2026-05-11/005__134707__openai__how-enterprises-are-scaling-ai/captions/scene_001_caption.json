@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Không phải niềm tin theo kiểu cảm tính, mà là niềm tin được xây dựng trên nền tảng minh bạch. Nhân viên cần biết AI hoạt động ra sao, và quan trọng hơn, AI có thể sai ở đâu.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Không phải niềm tin",
+      "lines": [
+        "Không phải niềm tin"
+      ],
+      "startMs": 0,
+      "endMs": 1053,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "theo kiểu cảm tính,",
+      "lines": [
+        "theo kiểu cảm tính,"
+      ],
+      "startMs": 1053,
+      "endMs": 2106,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "mà là niềm tin được xây",
+      "lines": [
+        "mà là niềm tin được xây"
+      ],
+      "startMs": 2106,
+      "endMs": 3290,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "dựng trên nền tảng minh bạch.",
+      "lines": [
+        "dựng trên nền tảng minh bạch."
+      ],
+      "startMs": 3290,
+      "endMs": 4869,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Nhân viên cần biết",
+      "lines": [
+        "Nhân viên cần biết"
+      ],
+      "startMs": 4869,
+      "endMs": 5856,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "AI hoạt động ra sao,",
+      "lines": [
+        "AI hoạt động ra sao,"
+      ],
+      "startMs": 5856,
+      "endMs": 6909,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "và quan trọng hơn,",
+      "lines": [
+        "và quan trọng hơn,"
+      ],
+      "startMs": 6909,
+      "endMs": 7896,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 8,
+      "text": "AI có thể sai ở đâu.",
+      "lines": [
+        "AI có thể sai ở đâu."
+      ],
+      "startMs": 7896,
+      "endMs": 8882,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

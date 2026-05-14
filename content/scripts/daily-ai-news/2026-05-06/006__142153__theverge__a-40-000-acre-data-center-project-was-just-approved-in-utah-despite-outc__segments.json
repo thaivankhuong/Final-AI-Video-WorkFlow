@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-06",
+  "article_title": "A 40,000-acre data center project was just approved in Utah, despite outcry from the community.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/924745/a-40000-acre-data-center-project-was-just-approved-in-utah-despite-outcry-from-the-community",
+  "source": "theverge",
+  "script_word_count": 312,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Có một dự án vừa được phê duyệt tại Mỹ đang gây ra làn sóng tranh cãi lớn, và nó liên quan trực tiếp đến cuộc đua AI đang diễn ra khắp thế giới. Cụ thể, bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder, với quy mô lên tới 40 nghìn mẫu đất.",
+      "start_word": 0,
+      "word_count": 67,
+      "estimated_duration_sec": 26.8
+    },
+    {
+      "index": 2,
+      "text": "Điều đáng nói là khi hoàn thành toàn bộ, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện, trong khi toàn bộ bang Utah hiện tại chỉ sử dụng khoảng 4 gigawatt mà thôi. Tức là chỉ riêng dự án này đã cần gấp đôi lượng điện năng của cả một bang.",
+      "start_word": 67,
+      "word_count": 53,
+      "estimated_duration_sec": 21.2
+    },
+    {
+      "index": 3,
+      "text": "Dự án được đầu tư bởi một nhóm các nhà đầu tư, trong đó có cái tên khá quen thuộc với khán giả Việt Nam, đó là Kevin O'Leary từ chương trình Shark Tank. Điều này cho thấy ai đang đặt cược vào nhu cầu khổng lồ về hạ tầng AI trong tương lai. Tuy nhiên, cộng đồng địa phương tại Utah đã phản đối kịch liệt dự án này.",
+      "start_word": 120,
+      "word_count": 70,
+      "estimated_duration_sec": 28.0
+    },
+    {
+      "index": 4,
+      "text": "Họ lo ngại không phải về việc có một trung tâm dữ liệu lớn, mà về tác động thực sự khi một cơ sở duy nhất tiêu thụ nhiều điện hơn cả bang. Đó là câu hỏi về nguồn năng lượng từ đâu, hệ thống điện có đáp ứng nổi không, và quan trọng hơn, điều gì sẽ xảy ra với hóa đơn tiền điện của người dân khi nhu cầu tăng vọt.",
+      "start_word": 190,
+      "word_count": 73,
+      "estimated_duration_sec": 29.2
+    },
+    {
+      "index": 5,
+      "text": "Câu chuyện này phản ánh một nghịch lý lớn của thời đại AI: chính công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ, và bất kỳ ai sống gần những dự án như thế này đều phải trả giá.",
+      "start_word": 263,
+      "word_count": 49,
+      "estimated_duration_sec": 19.6
+    }
+  ]
+}

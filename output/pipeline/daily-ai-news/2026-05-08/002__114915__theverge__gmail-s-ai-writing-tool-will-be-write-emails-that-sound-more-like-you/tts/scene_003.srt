@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:11,765
+Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn,thay vì bạn phải tự mò lại thông tin rời rạc.
+
+2
+00:00:11,916 --> 00:00:16,007
+Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.

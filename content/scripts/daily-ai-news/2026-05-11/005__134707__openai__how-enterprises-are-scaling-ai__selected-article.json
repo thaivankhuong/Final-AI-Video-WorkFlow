@@ -1,0 +1,67 @@
+{
+  "title": "How enterprises are scaling AI",
+  "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+  "source": "openai",
+  "publishedAt": "2026-05-11T10:00:00+00:00",
+  "summary": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale",
+  "content": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale",
+  "raw": {
+    "title": "How enterprises are scaling AI",
+    "title_detail": {
+      "type": "text/plain",
+      "language": null,
+      "base": "https://openai.com/news/rss.xml",
+      "value": "How enterprises are scaling AI"
+    },
+    "summary": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale.",
+    "summary_detail": {
+      "type": "text/html",
+      "language": null,
+      "base": "https://openai.com/news/rss.xml",
+      "value": "How enterprises scale AI: from early experiments to compounding impact through trust, governance, workflow design, and quality at scale."
+    },
+    "links": [
+      {
+        "rel": "alternate",
+        "type": "text/html",
+        "href": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai"
+      }
+    ],
+    "link": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+    "id": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+    "guidislink": false,
+    "tags": [
+      {
+        "term": "Guides",
+        "scheme": null,
+        "label": null
+      }
+    ],
+    "published": "Mon, 11 May 2026 10:00:00 GMT",
+    "published_parsed": [
+      2026,
+      5,
+      11,
+      10,
+      0,
+      0,
+      0,
+      131,
+      0
+    ]
+  },
+  "score": 7.0,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.0,
+    "ai_relevance": 0.6,
+    "source_priority": 1.4,
+    "video_potential": 2.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.0,
+    "same_story": false,
+    "matched_title": null
+  }
+}

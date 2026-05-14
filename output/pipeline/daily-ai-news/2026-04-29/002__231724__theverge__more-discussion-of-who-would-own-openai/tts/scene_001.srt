@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:15,945
+Chào mọi người, hôm nay chúng ta cùng quay lại với vụ tranh chấp đang gây xôn xao giới công nghệ: cuộc chiến pháp lý giữa Elon Musk và Sam Altman xung quanh quyền sở hữu OpenAI.Trong phiên điều trần mới nhất, Musk tiếp tục khai về kế hoạch ban đầu của mình với OpenAI.

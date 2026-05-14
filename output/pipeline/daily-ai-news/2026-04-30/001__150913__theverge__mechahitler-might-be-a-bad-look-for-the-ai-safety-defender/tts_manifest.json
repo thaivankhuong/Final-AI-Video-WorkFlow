@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-30T23:32:56.794622+07:00",
+  "voice": "Vietnamese_kindhearted_girl",
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.srt",
+      "durationMs": 4536,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Nếu dữ liệu huấn luyện dính nội dung phân biệt, xAI có chịu hậu quả không?"
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.srt",
+      "durationMs": 5508,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Savitt không đánh thẳng vào pháp lý. Ông đánh vào uy tín an toàn AI của Musk."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.srt",
+      "durationMs": 6624,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Rồi câu hỏi được đẩy cao hơn: nếu lợi nhuận làm AI kém an toàn, vậy xAI có ngoại lệ không?"
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.srt",
+      "durationMs": 8208,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Savitt khóa lập luận ở đây: Musk xây hình ảnh bảo vệ an toàn AI, nhưng chính xAI lại bị hỏi là có đi ngược lời đó không?"
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.srt",
+      "durationMs": 6876,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Mâu thuẫn lộ ra rất rõ: hình ảnh người bảo vệ an toàn AI đang va thẳng vào cách xAI vận hành."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.srt",
+      "durationMs": 6192,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Đây không còn là ví dụ chung chung. Savitt nêu thẳng đạo luật chống phân biệt thuật toán ở Colorado."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.srt",
+      "durationMs": 4464,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Twist là Musk không gạt hẳn đi. Ông thừa nhận đây là vấn đề chung."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.srt",
+      "durationMs": 7200,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Vì vậy câu chuyện này không còn là một vụ kiện đơn lẻ. Nó kéo cả uy tín và vai trò của Musk vào tâm điểm."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.srt",
+      "durationMs": 6948,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Điểm chốt là thế này: Musk xây thương hiệu an toàn AI, nhưng câu hỏi lớn nhất lại quay về chính xAI."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.mp3",
+      "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.srt",
+      "durationMs": 6120,
+      "sampleRate": 32000,
+      "status": "generated",
+      "text": "Sau cùng, thứ bị xét lại không chỉ là vụ kiện, mà là vai trò của Musk trong cuộc đua AI."
+    }
+  ]
+}

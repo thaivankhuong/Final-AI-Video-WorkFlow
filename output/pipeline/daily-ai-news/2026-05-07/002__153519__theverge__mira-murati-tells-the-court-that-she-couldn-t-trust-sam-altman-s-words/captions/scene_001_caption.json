@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Có một bản ghi nhớ 52 trang được gửi thẳng đến hội đồng quản trị OpenAI. Tác giả? Cựu đồng sáng lập Ilya Sutskever. Nội dung? Những cáo buộc rất nặng về Sam Altman?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Có một bản ghi nhớ 52",
+      "lines": [
+        "Có một bản ghi nhớ 52"
+      ],
+      "startMs": 0,
+      "endMs": 1112,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "trang được gửi thẳng đến hội",
+      "lines": [
+        "trang được gửi thẳng đến hội"
+      ],
+      "startMs": 1112,
+      "endMs": 2710,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đồng quản trị OpenAI. Tác giả?",
+      "lines": [
+        "đồng quản trị OpenAI. Tác giả?"
+      ],
+      "startMs": 2710,
+      "endMs": 4447,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Cựu đồng sáng lập Ilya Sutskever.",
+      "lines": [
+        "Cựu đồng sáng lập Ilya Sutskever."
+      ],
+      "startMs": 4447,
+      "endMs": 6392,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 33
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Nội dung? Những cáo buộc",
+      "lines": [
+        "Nội dung? Những cáo buộc"
+      ],
+      "startMs": 6392,
+      "endMs": 7782,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "rất nặng về Sam Altman?",
+      "lines": [
+        "rất nặng về Sam Altman?"
+      ],
+      "startMs": 7782,
+      "endMs": 9102,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-05-12",
+  "article_title": "BuzzFeed CEO Jonah Peretti is getting a new job: President of BuzzFeed AI.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/928345/buzzfeed-ceo-jonah-peretti-is-getting-a-new-job-president-of-buzzfeed-ai",
+  "source": "theverge",
+  "script_word_count": 295,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Thế là Jonah Peretti, người từng gắn bó với BuzzFeed từ những ngày đầu tiên, sẽ chuyển sang một vai trò hoàn toàn khác. Ông không còn là CEO nữa. Thay vào đó, ông sẽ đảm nhận vị trí mới mang tên President of BuzzFeed AI — Tổng thống phụ trách Trí tuệ nhân tạo. Sự thay đổi này xảy ra trong bối cảnh BuzzFeed đang trải qua một cuộc chuyển giao lớn về quyền sở hữu.",
+      "start_word": 0,
+      "word_count": 77,
+      "estimated_duration_sec": 30.8
+    },
+    {
+      "index": 2,
+      "text": "Byron Allen, thông qua công ty đầu tư gia đình của mình, đã chính thức mua lại phần lớn cổ phần của BuzzFeed. Byron Allen từ đây sẽ giữ vai trò Chủ tịch và CEO của tập đoàn truyền thông này. Còn Jonah Peretti sẽ chuyển hướng sang lĩnh vực mà ông cho rằng sẽ định hình lại tương lai của truyền thông.",
+      "start_word": 77,
+      "word_count": 63,
+      "estimated_duration_sec": 25.2
+    },
+    {
+      "index": 3,
+      "text": "Theo thông báo chính thức, Peretti sẽ tập trung vào ba mảng trọng tâm: nghiên cứu ứng dụng trí tuệ nhân tạo, đổi mới sản phẩm, và phát triển những định dạng truyền thông hoàn toàn mới dựa trên công nghệ. Điều này cho thấy BuzzFeed đang đặt cược rất lớn vào trí tuệ nhân tạo như động lực phát triển chiến lược.",
+      "start_word": 140,
+      "word_count": 63,
+      "estimated_duration_sec": 25.2
+    },
+    {
+      "index": 4,
+      "text": "Thay vì rời đi sau khi nhường ghế CEO, Peretti vẫn ở lại nhưng với một vai trò hoàn toàn khác. Đây vừa là một quyết định thực dụng, vừa là một thông điệp rõ ràng rằng trí tuệ nhân tạo không còn là xu hướng phụ mà đã trở thành trụ cột chiến lược của truyền thông hiện đại.",
+      "start_word": 203,
+      "word_count": 60,
+      "estimated_duration_sec": 24.0
+    },
+    {
+      "index": 5,
+      "text": "Với Byron Allen ở ghế điều hành và Peretti dẫn dắt mảng AI, BuzzFeed đang cho thấy họ muốn đi một bước đi táo bạo hơn trong cuộc đua truyền thông số.",
+      "start_word": 263,
+      "word_count": 32,
+      "estimated_duration_sec": 12.8
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T10:02:22.534794+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+      "durationMs": 16776,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "tuần thứ hai của vụ kiện giữa elon musk và openai đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết. tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_002.srt",
+      "durationMs": 7605,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, và nó đã được đẩy lên mức cao hơn khi đội ngũ pháp lý của musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_003.srt",
+      "durationMs": 10484,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "phía openai dĩ nhiên không chịu khuất phục, với sam altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức này vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_004.srt",
+      "durationMs": 15192,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo nói chung. khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+      "durationMs": 10054,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "vụ kiện này vì thế không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng silicon, mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+      "durationMs": 9242,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "dù phán quyết cuối cùng thế nào, tuần thứ hai này đã để lại dấu chắc chắn trong hồ sơ pháp lý và trong cuộc thảo luận rộng hơn về tương lai của openai nói riêng và của ngành trí tuệ nhân tạo nói chung."
+    }
+  ]
+}

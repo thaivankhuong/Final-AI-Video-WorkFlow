@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đáng chú ý là Rất",
+      "lines": [
+        "Đáng chú ý là Rất"
+      ],
+      "startMs": 0,
+      "endMs": 1006,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "ít thương hiệu giữ",
+      "lines": [
+        "ít thương hiệu giữ"
+      ],
+      "startMs": 1006,
+      "endMs": 2167,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "được bản sắc riêng biệt,",
+      "lines": [
+        "được bản sắc riêng biệt,"
+      ],
+      "startMs": 2167,
+      "endMs": 3715,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "và người tiêu dùng ngày",
+      "lines": [
+        "và người tiêu dùng ngày"
+      ],
+      "startMs": 3715,
+      "endMs": 5186,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 5,
+      "text": "càng khó phân biệt đâu,",
+      "lines": [
+        "càng khó phân biệt đâu,"
+      ],
+      "startMs": 5186,
+      "endMs": 6657,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "đồng thời và đây.",
+      "lines": [
+        "đồng thời và đây."
+      ],
+      "startMs": 6657,
+      "endMs": 7740,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "sceneId": "scene_003",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_003.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_003.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Theo lời khai của ông, có hai lý do chính. Thứ nhất, ông muốn đảm bảo OpenAI phát triển đúng hướng, đi đúng tầm nhìn ban đầu. Thứ hai, ông chính là người cung cấp phần lớn nguồn vốn cho dự án trong giai đoạn đầu. Còn phản ứng của Sam Altman thì sao? Musk cho biết Altman ban đầu tỏ ra ủng hộ ý tưởng này.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Theo lời khai của ông,",
+      "lines": [
+        "Theo lời khai của ông,"
+      ],
+      "startMs": 0,
+      "endMs": 1590,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "có hai lý do chính.",
+      "lines": [
+        "có hai lý do chính."
+      ],
+      "startMs": 1590,
+      "endMs": 2915,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Thứ nhất, ông muốn đảm",
+      "lines": [
+        "Thứ nhất, ông muốn đảm"
+      ],
+      "startMs": 2915,
+      "endMs": 4505,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "bảo OpenAI phát triển đúng hướng,",
+      "lines": [
+        "bảo OpenAI phát triển đúng hướng,"
+      ],
+      "startMs": 4505,
+      "endMs": 6978,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 33
+    },
+    {
+      "phraseIndex": 5,
+      "text": "đi đúng tầm nhìn ban đầu.",
+      "lines": [
+        "đi đúng tầm nhìn ban đầu."
+      ],
+      "startMs": 6978,
+      "endMs": 8745,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Thứ hai, ông chính",
+      "lines": [
+        "Thứ hai, ông chính"
+      ],
+      "startMs": 8745,
+      "endMs": 10070,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 7,
+      "text": "là người cung cấp phần",
+      "lines": [
+        "là người cung cấp phần"
+      ],
+      "startMs": 10070,
+      "endMs": 11660,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "lớn nguồn vốn cho dự án",
+      "lines": [
+        "lớn nguồn vốn cho dự án"
+      ],
+      "startMs": 11660,
+      "endMs": 13250,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 9,
+      "text": "trong giai đoạn đầu.",
+      "lines": [
+        "trong giai đoạn đầu."
+      ],
+      "startMs": 13250,
+      "endMs": 14752,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 10,
+      "text": "Còn phản ứng của",
+      "lines": [
+        "Còn phản ứng của"
+      ],
+      "startMs": 14752,
+      "endMs": 15900,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 11,
+      "text": "Sam Altman thì sao?",
+      "lines": [
+        "Sam Altman thì sao?"
+      ],
+      "startMs": 15900,
+      "endMs": 17313,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 12,
+      "text": "Musk cho biết Altman",
+      "lines": [
+        "Musk cho biết Altman"
+      ],
+      "startMs": 17313,
+      "endMs": 18815,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 13,
+      "text": "ban đầu tỏ ra",
+      "lines": [
+        "ban đầu tỏ ra"
+      ],
+      "startMs": 18815,
+      "endMs": 19698,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 14,
+      "text": "ủng hộ ý tưởng này.",
+      "lines": [
+        "ủng hộ ý tưởng này."
+      ],
+      "startMs": 19698,
+      "endMs": 21024,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_002.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-29/002__231724__theverge__more-discussion-of-who-would-own-openai/tts/scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cụ thể, ông cho biết mình từng muốn nắm quyền kiểm soát đa số tại công ty, với điều kiện tỷ lệ sở hữu này sẽ dần bị pha loãng theo thời gian. Để chứng minh cho lập luận của mình, Musk đã công khai một email trao đổi với hai nhà đồng sáng lập quan trọng là Ilya Sutskever và Greg Brockman. Vậy tại sao Musk lại đặt ra điều kiện này?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cụ thể, ông cho biết",
+      "lines": [
+        "Cụ thể, ông cho biết"
+      ],
+      "startMs": 0,
+      "endMs": 1343,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "mình từng muốn nắm quyền kiểm",
+      "lines": [
+        "mình từng muốn nắm quyền kiểm"
+      ],
+      "startMs": 1343,
+      "endMs": 3358,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 3,
+      "text": "soát đa số tại công ty,",
+      "lines": [
+        "soát đa số tại công ty,"
+      ],
+      "startMs": 3358,
+      "endMs": 4869,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 4,
+      "text": "với điều kiện tỷ lệ",
+      "lines": [
+        "với điều kiện tỷ lệ"
+      ],
+      "startMs": 4869,
+      "endMs": 6128,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 5,
+      "text": "sở hữu này sẽ dần",
+      "lines": [
+        "sở hữu này sẽ dần"
+      ],
+      "startMs": 6128,
+      "endMs": 7219,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 6,
+      "text": "bị pha loãng theo thời gian.",
+      "lines": [
+        "bị pha loãng theo thời gian."
+      ],
+      "startMs": 7219,
+      "endMs": 9150,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 7,
+      "text": "Để chứng minh cho",
+      "lines": [
+        "Để chứng minh cho"
+      ],
+      "startMs": 9150,
+      "endMs": 10325,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 8,
+      "text": "lập luận của mình,",
+      "lines": [
+        "lập luận của mình,"
+      ],
+      "startMs": 10325,
+      "endMs": 11584,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "Musk đã công khai một",
+      "lines": [
+        "Musk đã công khai một"
+      ],
+      "startMs": 11584,
+      "endMs": 13011,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 10,
+      "text": "email trao đổi với hai",
+      "lines": [
+        "email trao đổi với hai"
+      ],
+      "startMs": 13011,
+      "endMs": 14522,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 11,
+      "text": "nhà đồng sáng lập quan trọng",
+      "lines": [
+        "nhà đồng sáng lập quan trọng"
+      ],
+      "startMs": 14522,
+      "endMs": 16453,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 12,
+      "text": "là Ilya Sutskever và Greg Brockman.",
+      "lines": [
+        "là Ilya Sutskever và Greg Brockman."
+      ],
+      "startMs": 16453,
+      "endMs": 18972,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 35
+    },
+    {
+      "phraseIndex": 13,
+      "text": "Vậy tại sao Musk lại",
+      "lines": [
+        "Vậy tại sao Musk lại"
+      ],
+      "startMs": 18972,
+      "endMs": 20315,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 14,
+      "text": "đặt ra điều kiện này?",
+      "lines": [
+        "đặt ra điều kiện này?"
+      ],
+      "startMs": 20315,
+      "endMs": 21744,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

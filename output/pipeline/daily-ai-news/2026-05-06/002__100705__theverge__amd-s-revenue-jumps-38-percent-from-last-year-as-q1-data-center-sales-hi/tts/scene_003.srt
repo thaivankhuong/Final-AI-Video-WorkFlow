@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:09,676
+Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su.
+
+2
+00:00:09,828 --> 00:00:17,124
+AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....

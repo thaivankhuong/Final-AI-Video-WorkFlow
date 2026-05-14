@@ -1,0 +1,16 @@
+{
+  "runStem": "002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words",
+  "selectedAt": "2026-05-07T15:36:56.565158+07:00",
+  "article": {
+    "title": "Mira Murati tells the court that she couldn’t trust Sam Altman’s words",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/925338/openai-musk-v-altman-mira-murati",
+    "source": "theverge",
+    "score": 8.2
+  },
+  "files": {
+    "rawNews": "002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words__raw-news.json",
+    "selectedArticle": "002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words__selected-article.json",
+    "script": "002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words__script.md",
+    "segments": "002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words__segments.json"
+  }
+}

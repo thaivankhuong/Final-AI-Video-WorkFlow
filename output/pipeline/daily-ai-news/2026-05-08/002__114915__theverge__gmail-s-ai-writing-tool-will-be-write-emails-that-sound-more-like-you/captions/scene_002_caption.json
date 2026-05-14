@@ -1,0 +1,172 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất. Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cụ thể, khi bạn nhập",
+      "lines": [
+        "Cụ thể, khi bạn nhập"
+      ],
+      "startMs": 0,
+      "endMs": 1050,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "yêu cầu vào Help me write,",
+      "lines": [
+        "yêu cầu vào Help me write,"
+      ],
+      "startMs": 1050,
+      "endMs": 2428,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "hệ thống sẽ phân",
+      "lines": [
+        "hệ thống sẽ phân"
+      ],
+      "startMs": 2428,
+      "endMs": 3281,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "tích cách bạn thường viết,",
+      "lines": [
+        "tích cách bạn thường viết,"
+      ],
+      "startMs": 3281,
+      "endMs": 4725,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "từ cách dùng từ ngữ,",
+      "lines": [
+        "từ cách dùng từ ngữ,"
+      ],
+      "startMs": 4725,
+      "endMs": 5775,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "giọng văn cho đến cấu trúc câu,",
+      "lines": [
+        "giọng văn cho",
+        "đến cấu trúc câu,"
+      ],
+      "startMs": 5775,
+      "endMs": 7416,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 7,
+      "text": "rồi từ đó tạo ra",
+      "lines": [
+        "rồi từ đó tạo ra"
+      ],
+      "startMs": 7416,
+      "endMs": 8204,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "nội dung sát với phong",
+      "lines": [
+        "nội dung sát với phong"
+      ],
+      "startMs": 8204,
+      "endMs": 9385,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 9,
+      "text": "cách cá nhân nhất.",
+      "lines": [
+        "cách cá nhân nhất."
+      ],
+      "startMs": 9385,
+      "endMs": 10370,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 10,
+      "text": "Điểm đáng chú ý hơn",
+      "lines": [
+        "Điểm đáng chú ý hơn"
+      ],
+      "startMs": 10370,
+      "endMs": 11355,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 11,
+      "text": "nữa là công cụ này",
+      "lines": [
+        "nữa là công cụ này"
+      ],
+      "startMs": 11355,
+      "endMs": 12274,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 12,
+      "text": "có khả năng truy xuất ngữ",
+      "lines": [
+        "có khả năng truy xuất ngữ"
+      ],
+      "startMs": 12274,
+      "endMs": 13587,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 13,
+      "text": "cảnh từ Google Drive và Gmail.",
+      "lines": [
+        "cảnh từ Google Drive và Gmail."
+      ],
+      "startMs": 13587,
+      "endMs": 15228,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

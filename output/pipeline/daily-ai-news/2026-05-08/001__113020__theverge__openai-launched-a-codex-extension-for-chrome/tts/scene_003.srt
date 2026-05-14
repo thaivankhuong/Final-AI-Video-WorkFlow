@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:12,694
+Nhưng giờ đây mọi thứ đã khác. Codex có thể trực tiếp truy cập và thao tác ngay bên trong các trang web và ứng dụng bạn đã đăng nhập sẵn.Nó hoạt động trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải bản sao giả lập bên ngoài.

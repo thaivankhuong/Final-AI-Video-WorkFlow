@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-08",
+  "article_title": "OpenAI launched a Codex extension for Chrome.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+  "source": "theverge",
+  "script_word_count": 399,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "OpenAI vừa khiến giới công nghệ một lần nữa phải ngước nhìn. Họ vừa ra mắt một tiện ích mở rộng Codex dành riêng cho trình duyệt Chrome, và điều này nghe thì có vẻ bình thường, nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta.",
+      "start_word": 0,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    },
+    {
+      "index": 2,
+      "text": "Trước đây, khi bạn muốn dùng AI để hỗ trợ một tác vụ trên trình duyệt, bạn thường phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang một công cụ bên ngoài rồi lại dán kết quả trở lại. Quy trình đó vừa tốn thời gian, vừa gián đoạn dòng suy nghĩ. Nhưng với tiện ích Codex trên Chrome, mọi thứ đã khác hẳn.",
+      "start_word": 64,
+      "word_count": 69,
+      "estimated_duration_sec": 27.6
+    },
+    {
+      "index": 3,
+      "text": "Theo mô tả trên Chrome Web Store, Codex giờ đây có thể trực tiếp truy cập và thao tác bên trong các trang web và ứng dụng mà bạn đã đăng nhập sẵn. Nghĩa là nó hoạt động ngay trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải một bản sao giả lập bên ngoài. Điểm đặc biệt là tính năng nhóm tab theo từng tác vụ cụ thể.",
+      "start_word": 133,
+      "word_count": 80,
+      "estimated_duration_sec": 32.0
+    },
+    {
+      "index": 4,
+      "text": "Codex sẽ hoạt động trong một nhóm tab riêng biệt, giúp bạn vẫn giữ được các tab đang sử dụng mà không bị gián đoạn. Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần bạn rời bất kỳ tab nào.",
+      "start_word": 213,
+      "word_count": 68,
+      "estimated_duration_sec": 27.2
+    },
+    {
+      "index": 5,
+      "text": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome. Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người.",
+      "start_word": 281,
+      "word_count": 50,
+      "estimated_duration_sec": 20.0
+    },
+    {
+      "index": 6,
+      "text": "Nó cũng đặt ra câu hỏi lớn về quyền riêng tư khi một công cụ AI có thể đi sâu vào tài khoản cá nhân và công việc của bạn đến mức nào. Nhưng chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần.",
+      "start_word": 331,
+      "word_count": 68,
+      "estimated_duration_sec": 27.2
+    }
+  ]
+}

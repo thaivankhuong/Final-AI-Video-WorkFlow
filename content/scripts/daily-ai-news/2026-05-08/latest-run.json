@@ -1,0 +1,16 @@
+{
+  "runStem": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+  "selectedAt": "2026-05-08T11:50:15.832298+07:00",
+  "article": {
+    "title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+    "url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+    "source": "theverge",
+    "score": 8.6
+  },
+  "files": {
+    "rawNews": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__raw-news.json",
+    "selectedArticle": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__selected-article.json",
+    "script": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__script.md",
+    "segments": "002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you__segments.json"
+  }
+}

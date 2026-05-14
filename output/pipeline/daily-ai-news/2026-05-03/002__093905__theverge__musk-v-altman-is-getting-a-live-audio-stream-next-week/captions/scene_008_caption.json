@@ -1,0 +1,51 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Vì vậy, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Vì vậy, liệu AI nên được",
+      "lines": [
+        "Vì vậy, liệu AI nên được"
+      ],
+      "startMs": 0,
+      "endMs": 1507,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 2,
+      "text": "điều hành như một tổ chức",
+      "lines": [
+        "điều hành như một tổ chức"
+      ],
+      "startMs": 1507,
+      "endMs": 3093,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 3,
+      "text": "phi lợi nhuận vì sự phục.",
+      "lines": [
+        "phi lợi nhuận vì sự phục."
+      ],
+      "startMs": 3093,
+      "endMs": 4680,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

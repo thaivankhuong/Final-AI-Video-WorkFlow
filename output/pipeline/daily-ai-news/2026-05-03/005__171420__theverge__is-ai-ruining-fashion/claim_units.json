@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "articleTitle": "Is AI ruining… fashion?",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các thương hiệu khác nhau ngày càng trông giống nhau?",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 95,
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch là nội dung rác – không còn bị giới hạn trên không gian mạng nữa",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 88,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ nhân tạo để tạo ra hàng loạt mẫu thiết kế chỉ trong vài phút",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 89,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Khi tất cả đều dựa trên cùng một nguồn dữ liệu, cùng một thuật toán, thì kết quả tất yếu là sự đồng nhất đáng lo ngại",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 84,
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính mình",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 93,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu là phong cách, đâu chỉ là sản phẩm của thuật toán",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        6
+      ],
+      "confidence": 0.98,
+      "score": 88,
+      "tags": [
+        "product",
+        "safety"
+      ]
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "những đôi giày hay túi xách từ các thương hiệu khác nhau ngày càng trông giống nhau?",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 69,
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Khi tất cả đều dựa trên cùng một nguồn dữ liệu",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.91,
+      "score": 46,
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm chí giữa các cá nhân, đang dần bị xóa nhòa",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 91,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.94,
+      "score": 49,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về những gì đang diễn ra trong tủ quần áo của chính bạn",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 86,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "Kết hợp với công nghệ \"trend scraping\" – tức thu thập và phân tích xu hướng từ khắp mạng xã hội – các thuật toán sẽ cho ra những gì được dự đoán là \"hot nhất\"",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 89,
+      "tags": [
+        "general"
+      ]
+    }
+  ]
+}

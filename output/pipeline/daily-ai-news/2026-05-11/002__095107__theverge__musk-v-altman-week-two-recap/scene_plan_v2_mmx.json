@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "Vụ kiện này không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon.",
+      "spokenText": "Không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon.",
+      "screenText": "vụ kiện\nthế chỉ?",
+      "altHeadlineOptions": [
+        "Vụ kiện\nthế chỉ?",
+        "Câu hỏi lớn",
+        "Điểm nóng nhất"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, phía Musk viện dẫn OpenAI đã từ bỏ sứ mệnh phi lợi nhuận ban đầu.",
+      "spokenText": "Tuần thứ hai bắt đầu căng thẳng hơn, khi tòa tiếp tục xét xử các lập luận pháp lý quan trọng. Phía Musk viện dẫn rằng OpenAI đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển sang phục vụ lợi ích thương mại khổng lồ của Microsoft và các nhà đầu tư khác.",
+      "screenText": "tòa án\ntiếp tục",
+      "altHeadlineOptions": [
+        "Tòa án\ntiếp tục",
+        "Bối cảnh chính",
+        "Chuyện đang\nxoay quanh"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "Sam Altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm OpenAI vẫn hành động vì lợi ích nhân loại.",
+      "spokenText": "Nhưng áp lực bắt đầu tăng, phía OpenAI không chịu khuất phục. Sam Altman trực tiếp có mặt tại một số phiên điều trần, bảo vệ quan điểm rằng tổ chức vẫn đang hành động vì lợi ích nhân loại, dù cấu trúc tài chính đã thay đổi lớn.",
+      "screenText": "áp lực\ntăng cao",
+      "altHeadlineOptions": [
+        "Áp lực\ntăng cao",
+        "Altman\nra mặt",
+        "Câu hỏi\ndồn lên"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện, được đẩy lên mức cao hơn khi đội ngũ pháp lý của Musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ.",
+      "spokenText": "Đây là cáo buộc cốt lõi xuyên suốt vụ kiện. Và nó được đẩy lên mức cao hơn khi đội ngũ pháp lý của Musk công bố thêm bằng chứng về các cuộc trao đổi nội bộ.",
+      "screenText": "cáo buộc\ncốt lõi",
+      "altHeadlineOptions": [
+        "Cáo buộc\ncốt lõi",
+        "Bằng chứng\nmới",
+        "Điểm nặng\nnhất"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Vấn đề sâu xa hơn là cuộc tranh luận về bản chất trí tuệ nhân tạo khi công nghệ định hình xã hội lại nằm trong tay một vài tập đoàn khổng lồ.",
+      "spokenText": "Nhưng vấn đề nằm ở chỗ, khi một công nghệ có khả năng định hình lại toàn bộ xã hội lại nằm trong tay một vài tập đoàn khổng lồ, thì việc ai kiểm soát nó và với mục đích gì trở thành câu hỏi mang tính thời đại.",
+      "screenText": "ai kiểm soát\ncông nghệ?",
+      "altHeadlineOptions": [
+        "Ai kiểm soát\ncông nghệ?",
+        "Mâu thuẫn\nlộ ra",
+        "Lý lẽ\nđang lệch"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo.",
+      "spokenText": "Nói cách khác, vấn đề ở đây không chỉ là ai đúng ai sai trong một vụ kiện thông thường, mà là cuộc tranh luận sâu xa về bản chất của trí tuệ nhân tạo nói chung.",
+      "screenText": "cuộc tranh\nluận sâu xa",
+      "altHeadlineOptions": [
+        "Cuộc tranh\nluận sâu xa",
+        "Chi tiết\ncụ thể",
+        "Vấn đề\nthực sự"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Tuần thứ hai của vụ kiện đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết.",
+      "spokenText": "Tuần thứ hai của vụ kiện giữa Musk và OpenAI đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết, với tòa án tiếp tục xét xử các lập luận pháp lý quan trọng.",
+      "screenText": "tuần thứ\nhai căng thẳng",
+      "altHeadlineOptions": [
+        "Tuần thứ\nhai căng thẳng",
+        "Cú xoay\nxuất hiện",
+        "Diễn biến\nmới nhất"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Vụ kiện này không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon, mà còn là phép thử cho thấy liệu ngành AI có thể tồn tại vừa đổi mới vừa giữ trách nhiệm với cộng đồng.",
+      "spokenText": "Vụ kiện này vì thế không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng Silicon, mà còn là phép thử cho thấy liệu ngành AI có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng.",
+      "screenText": "phép thử\ncho ngành AI",
+      "altHeadlineOptions": [
+        "Phép thử\ncho ngành AI",
+        "Vì sao chuyện\nnày lớn",
+        "Hệ quả\nbắt đầu lộ"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Sam Altman trực tiếp bảo vệ quan điểm OpenAI vẫn hành động vì lợi ích nhân loại trong khi tòa tiếp tục xét xử lập luận của phía Musk.",
+      "spokenText": "Từ đó mới thấy, phía OpenAI dĩ nhiên không chịu khuất phục. Sam Altman trực tiếp có mặt tại một số phiên điều trần để bảo vệ quan điểm rằng tổ chức vẫn đang hành động vì lợi ích nhân loại, trong khi tòa tiếp tục xét xử các lập luận pháp lý quan trọng từ phía Musk.",
+      "screenText": "altman ra\nmặt bảo vệ",
+      "altHeadlineOptions": [
+        "Altman ra\nmặt bảo vệ",
+        "Điểm chốt\nnằm đây",
+        "Điều cần\nnhớ"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Tuần thứ hai đã để lại dấu chắc chắn trong hồ sơ pháp lý và trong cuộc thảo luận rộng hơn về tương lai của OpenAI và ngành trí tuệ nhân tạo.",
+      "spokenText": "Dù phán quyết cuối cùng thế nào, tuần thứ hai này đã để lại dấu chắc chắn trong hồ sơ pháp lý, và trong cuộc thảo luận rộng hơn về tương lai của OpenAI nói riêng và của ngành trí tuệ nhân tạo nói chung.",
+      "screenText": "dấu chắc\nchắn trong hồ sơ",
+      "altHeadlineOptions": [
+        "Dấu chắc\nchắn trong hồ sơ",
+        "Điều còn\nđọng lại",
+        "Câu chuyện\nchưa dừng"
+      ]
+    }
+  ]
+}

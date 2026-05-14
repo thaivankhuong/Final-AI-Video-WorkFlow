@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:11,347
+Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp.Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?

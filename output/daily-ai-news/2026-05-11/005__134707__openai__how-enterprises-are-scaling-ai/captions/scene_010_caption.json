@@ -1,0 +1,208 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_010.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhìn lại, bài học ở đây không nằm ở công nghệ. AI đã có sẵn, đã mạnh mẽ, và ngày càng rẻ. Bài học thực sự nằm ở cách tổ chức con người, quy trình và hệ thống xung quanh AI sao cho giá trị sinh ra không chỉ cộng lại, mà nhân lên. Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhìn lại, bài học ở",
+      "lines": [
+        "Nhìn lại, bài học ở"
+      ],
+      "startMs": 0,
+      "endMs": 1040,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đây không nằm ở công nghệ.",
+      "lines": [
+        "đây không nằm ở công nghệ."
+      ],
+      "startMs": 1040,
+      "endMs": 2495,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "AI đã có sẵn, đã mạnh mẽ,",
+      "lines": [
+        "AI đã có sẵn,",
+        "đã mạnh mẽ,"
+      ],
+      "startMs": 2495,
+      "endMs": 3812,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 4,
+      "text": "và ngày càng rẻ.",
+      "lines": [
+        "và ngày càng rẻ."
+      ],
+      "startMs": 3812,
+      "endMs": 4713,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Bài học thực sự nằm",
+      "lines": [
+        "Bài học thực sự nằm"
+      ],
+      "startMs": 4713,
+      "endMs": 5753,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "ở cách tổ chức con người,",
+      "lines": [
+        "ở cách tổ chức con người,"
+      ],
+      "startMs": 5753,
+      "endMs": 7139,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 7,
+      "text": "quy trình và hệ thống",
+      "lines": [
+        "quy trình và hệ thống"
+      ],
+      "startMs": 7139,
+      "endMs": 8317,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 8,
+      "text": "xung quanh AI sao cho giá",
+      "lines": [
+        "xung quanh AI sao cho giá"
+      ],
+      "startMs": 8317,
+      "endMs": 9703,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "trị sinh ra không chỉ",
+      "lines": [
+        "trị sinh ra không chỉ"
+      ],
+      "startMs": 9703,
+      "endMs": 10881,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 10,
+      "text": "cộng lại, mà nhân lên.",
+      "lines": [
+        "cộng lại, mà nhân lên."
+      ],
+      "startMs": 10881,
+      "endMs": 12128,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 11,
+      "text": "Đó mới là thứ",
+      "lines": [
+        "Đó mới là thứ"
+      ],
+      "startMs": 12128,
+      "endMs": 12821,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 12,
+      "text": "quyết định xem doanh nghiệp",
+      "lines": [
+        "quyết định xem doanh nghiệp"
+      ],
+      "startMs": 12821,
+      "endMs": 14415,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 13,
+      "text": "của bạn sẽ mãi dậm",
+      "lines": [
+        "của bạn sẽ mãi dậm"
+      ],
+      "startMs": 14415,
+      "endMs": 15385,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 14,
+      "text": "chân ở giai đoạn thử nghiệm,",
+      "lines": [
+        "chân ở giai đoạn thử nghiệm,"
+      ],
+      "startMs": 15385,
+      "endMs": 16979,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 15,
+      "text": "hay thực sự bước vào",
+      "lines": [
+        "hay thực sự bước vào"
+      ],
+      "startMs": 16979,
+      "endMs": 18088,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 16,
+      "text": "kỷ nguyên AI quy mô lớn.",
+      "lines": [
+        "kỷ nguyên AI quy mô lớn."
+      ],
+      "startMs": 18088,
+      "endMs": 19404,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

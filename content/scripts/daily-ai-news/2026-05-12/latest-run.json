@@ -1,0 +1,16 @@
+{
+  "runStem": "003__163908__openai__manual-openai-article",
+  "selectedAt": "2026-05-12T16:39:08.045825+07:00",
+  "article": {
+    "title": "Manual OpenAI article",
+    "url": "https://example.com/manual-openai",
+    "source": "openai",
+    "score": 100
+  },
+  "files": {
+    "rawNews": "003__163908__openai__manual-openai-article__raw-news.json",
+    "selectedArticle": "003__163908__openai__manual-openai-article__selected-article.json",
+    "script": "003__163908__openai__manual-openai-article__script.md",
+    "segments": "003__163908__openai__manual-openai-article__segments.json"
+  }
+}

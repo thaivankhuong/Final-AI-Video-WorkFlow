@@ -1,0 +1,1081 @@
+{
+  "version": 1,
+  "video": {
+    "videoId": "daily-ai-news-2026-04-30-001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "runStem": "001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "title": "Mechahitler might be a bad look for the AI safety defender.",
+    "format": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "language": "vi-VN",
+    "totalDurationMs": 67156
+  },
+  "article": {
+    "title": "Mechahitler might be a bad look for the AI safety defender.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/920925/mechahitler-might-be-a-bad-look-for-the-ai-safety-defender",
+    "source": "theverge",
+    "publishedAt": "2026-04-29T20:39:23+00:00",
+    "score": 9.3,
+    "summary": "Savitt hasn’t significantly raised the issue yet, but he’s started hinting at the idea that Musk’s safety-last approach at xAI might undercut his credibility. He asks Musk if it’s important to instill good values in AI systems, and after Musk agrees, asks if racist or sexist training materials could have a negative impact. Musk says systems wouldn’t necessarily absorb those values, and Savitt follows up to mention AI discrimination — and more specifically, an anti-algorithmic discrimination law "
+  },
+  "globalAudio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 6156,
+      "spokenText": "Nếu dữ liệu huấn luyện dính nội dung phân biệt, xAI có chịu hậu quả không?",
+      "screenText": "Dữ liệu\nđộc hại?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.srt",
+        "durationMs": 4536
+      },
+      "pauseAfterMs": 120,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_001_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Dữ liệu\nđộc hại?",
+        "bodyText": "Nếu dữ liệu huấn luyện dính nội dung phân biệt, xAI có chịu hậu quả không?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 6156,
+      "endMs": 11844,
+      "spokenText": "Savitt không đánh thẳng vào pháp lý. Ông đánh vào uy tín an toàn AI của Musk.",
+      "screenText": "Uy tín an\ntoàn AI",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.srt",
+        "durationMs": 5508
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_002_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín an\ntoàn AI",
+        "bodyText": "Savitt không đánh thẳng vào pháp lý. Ông đánh vào uy tín an toàn AI của Musk.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 11844,
+      "endMs": 18648,
+      "spokenText": "Rồi câu hỏi được đẩy cao hơn: nếu lợi nhuận làm AI kém an toàn, vậy xAI có ngoại lệ không?",
+      "screenText": "xAI có\nngoại lệ?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.srt",
+        "durationMs": 6624
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_003_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI có\nngoại lệ?",
+        "bodyText": "Rồi câu hỏi được đẩy cao hơn: nếu lợi nhuận làm AI kém an toàn, vậy xAI có ngoại lệ không?",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "explain",
+      "startMs": 18648,
+      "endMs": 27036,
+      "spokenText": "Savitt khóa lập luận ở đây: Musk xây hình ảnh bảo vệ an toàn AI, nhưng chính xAI lại bị hỏi là có đi ngược lời đó không?",
+      "screenText": "xAI ngược\nlời hứa?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.srt",
+        "durationMs": 8208
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_004_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Savitt khóa lập luận ở đây: Musk xây hình ảnh bảo vệ an toàn AI, nhưng chính xAI lại bị hỏi là có đi ngược lời đó không?",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "important",
+      "startMs": 27036,
+      "endMs": 34112,
+      "spokenText": "Mâu thuẫn lộ ra rất rõ: hình ảnh người bảo vệ an toàn AI đang va thẳng vào cách xAI vận hành.",
+      "screenText": "xAI ngược\nlời hứa?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.srt",
+        "durationMs": 6876
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_005_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Mâu thuẫn lộ ra rất rõ: hình ảnh người bảo vệ an toàn AI đang va thẳng vào cách xAI vận hành.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 27286,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneType": "explain",
+      "startMs": 34112,
+      "endMs": 40484,
+      "spokenText": "Đây không còn là ví dụ chung chung. Savitt nêu thẳng đạo luật chống phân biệt thuật toán ở Colorado.",
+      "screenText": "Luật Colorado\nvào cuộc",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.srt",
+        "durationMs": 6192
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_006_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_006.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Luật Colorado\nvào cuộc",
+        "bodyText": "Đây không còn là ví dụ chung chung. Savitt nêu thẳng đạo luật chống phân biệt thuật toán ở Colorado.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneType": "important",
+      "startMs": 40484,
+      "endMs": 45168,
+      "spokenText": "Twist là Musk không gạt hẳn đi. Ông thừa nhận đây là vấn đề chung.",
+      "screenText": "Musk tự\nmở nút",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.srt",
+        "durationMs": 4464
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_007_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Musk tự\nmở nút",
+        "bodyText": "Twist là Musk không gạt hẳn đi. Ông thừa nhận đây là vấn đề chung.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 40734,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneType": "explain",
+      "startMs": 45168,
+      "endMs": 52568,
+      "spokenText": "Vì vậy câu chuyện này không còn là một vụ kiện đơn lẻ. Nó kéo cả uy tín và vai trò của Musk vào tâm điểm.",
+      "screenText": "Uy tín Musk\nbị xét lại",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.srt",
+        "durationMs": 7200
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_008_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_008.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 5
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín Musk\nbị xét lại",
+        "bodyText": "Vì vậy câu chuyện này không còn là một vụ kiện đơn lẻ. Nó kéo cả uy tín và vai trò của Musk vào tâm điểm.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneType": "important",
+      "startMs": 52568,
+      "endMs": 59816,
+      "spokenText": "Điểm chốt là thế này: Musk xây thương hiệu an toàn AI, nhưng câu hỏi lớn nhất lại quay về chính xAI.",
+      "screenText": "xAI ngược\nlời hứa?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.srt",
+        "durationMs": 6948
+      },
+      "pauseAfterMs": 300,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_009_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_009.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "xAI ngược\nlời hứa?",
+        "bodyText": "Điểm chốt là thế này: Musk xây thương hiệu an toàn AI, nhưng câu hỏi lớn nhất lại quay về chính xAI.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 52818,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneType": "summary",
+      "startMs": 59816,
+      "endMs": 66156,
+      "spokenText": "Sau cùng, thứ bị xét lại không chỉ là vụ kiện, mà là vai trò của Musk trong cuộc đua AI.",
+      "screenText": "Uy tín Musk\nbị xét lại",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.srt",
+        "durationMs": 6120
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/captions/scene_010_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_010.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Uy tín Musk\nbị xét lại",
+        "bodyText": "Sau cùng, thứ bị xét lại không chỉ là vụ kiện, mà là vai trò của Musk trong cuộc đua AI.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output/videos/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/final.mp4",
+    "metadataPath": "output/videos/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/metadata.json"
+  }
+}

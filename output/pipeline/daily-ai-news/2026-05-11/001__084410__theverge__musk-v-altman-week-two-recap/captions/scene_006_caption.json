@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng cuộc chiến này không chỉ dừng lại ở tranh chấp cá nhân. Nó đặt ra một câu hỏi lớn hơn rất nhiều: tương lai của cả ngành trí tuệ nhân tạo sẽ ra sao.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng cuộc chiến này",
+      "lines": [
+        "Nhưng cuộc chiến này"
+      ],
+      "startMs": 0,
+      "endMs": 1040,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "không chỉ dừng lại",
+      "lines": [
+        "không chỉ dừng lại"
+      ],
+      "startMs": 1040,
+      "endMs": 1958,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "ở tranh chấp cá nhân.",
+      "lines": [
+        "ở tranh chấp cá nhân."
+      ],
+      "startMs": 1958,
+      "endMs": 2998,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Nó đặt ra một câu",
+      "lines": [
+        "Nó đặt ra một câu"
+      ],
+      "startMs": 2998,
+      "endMs": 3793,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "hỏi lớn hơn rất nhiều:",
+      "lines": [
+        "hỏi lớn hơn rất nhiều:"
+      ],
+      "startMs": 3793,
+      "endMs": 4894,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "tương lai của cả ngành trí",
+      "lines": [
+        "tương lai của cả ngành trí"
+      ],
+      "startMs": 4894,
+      "endMs": 6179,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tuệ nhân tạo sẽ ra sao.",
+      "lines": [
+        "tuệ nhân tạo sẽ ra sao."
+      ],
+      "startMs": 6179,
+      "endMs": 7279,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

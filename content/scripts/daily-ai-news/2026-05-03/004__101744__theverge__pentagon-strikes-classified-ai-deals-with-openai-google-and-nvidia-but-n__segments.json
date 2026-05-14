@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-03",
+  "article_title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/922113/pentagon-ai-classified-openai-google-nvidia",
+  "source": "theverge",
+  "script_word_count": 367,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Lần đầu tiên trong lịch sử, Lầu Năm Góc chính thức ký hợp đồng với bảy công ty AI hàng đầu để sử dụng công nghệ trí tuệ nhân tạo trong các môi trường tuyệt mật. Nhưng điều gây chú ý nhất không phải là những cái tên được ký, mà là một cái tên bị loại khỏi danh sách.",
+      "start_word": 0,
+      "word_count": 60,
+      "estimated_duration_sec": 24.0
+    },
+    {
+      "index": 2,
+      "text": "Theo thông báo hôm thứ Sáu, Bộ Quốc phòng Hoa Kỳ đã đạt được thỏa thuận với OpenAI, Google, Microsoft, Amazon, Nvidia, xAI của Elon Musk và startup Reflection. Tất cả đều được phép triển khai hệ thống AI trong các môi trường phân loại, phục vụ mục tiêu quân sự.",
+      "start_word": 60,
+      "word_count": 51,
+      "estimated_duration_sec": 20.4
+    },
+    {
+      "index": 3,
+      "text": "Đây là động thái lớn, được Pentagon mô tả là bước chuyển đổi quân đội Mỹ trở thành \"lực lượng chiến đấu lấy AI làm nền tảng đầu tiên.\"\nNhưng Anthropic, công ty từng có hợp đồng 200 triệu đô để xử lý tài liệu tuyệt mật cho Bộ Quốc phòng, lại bị đánh giá là \"rủi ro chuỗi cung ứng.\" Nguyên nhân?",
+      "start_word": 111,
+      "word_count": 63,
+      "estimated_duration_sec": 25.2
+    },
+    {
+      "index": 4,
+      "text": "Anthropic từ chối nhượng bộ trước các yêu cầu liên quan đến giám sát trong nước quy mô lớn và vũ khí tự động hoàn toàn. Công ty này thậm chí đã kiện chính phủ liên bang và giành được lệnh cấm tạm thời. Điểm thú vị là ông Emil Michael, Giám đốc công nghệ của Bộ Quốc phòng, lại dành lời khen cho mô hình bảo mật Mythos của Anthropic.",
+      "start_word": 174,
+      "word_count": 71,
+      "estimated_duration_sec": 28.4
+    },
+    {
+      "index": 5,
+      "text": "Ông gọi đó là \"một cơ hội an ninh quốc gia riêng biệt\" và nhấn mạnh rằng mô hình này có khả năng đặc biệt trong việc tìm ra lỗ hổng mạng và vá lỗ hổng đó. Nói cách khác, dù Anthropic bị loại khỏi cuộc chơi, công nghệ của họ vẫn được đánh giá cao đến mức ai đó vẫn muốn tận dụng nó.",
+      "start_word": 245,
+      "word_count": 65,
+      "estimated_duration_sec": 26.0
+    },
+    {
+      "index": 6,
+      "text": "Cuối cùng, đây là minh chứng rõ ràng rằng AI không còn là câu chuyện của tương lai trong quân sự, mà đang trở thành yếu tố chiến lược ngay lúc này. Và cuộc đua giành quyền tiếp cận thị trường quốc phòng trị giá hàng tỷ đô đang diễn ra sôi nổi hơn bao giờ hết.",
+      "start_word": 310,
+      "word_count": 57,
+      "estimated_duration_sec": 22.8
+    }
+  ]
+}

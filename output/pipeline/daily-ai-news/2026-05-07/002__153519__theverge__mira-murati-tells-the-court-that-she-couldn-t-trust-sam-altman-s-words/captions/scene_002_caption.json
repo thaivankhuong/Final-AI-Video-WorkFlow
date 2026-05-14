@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_002",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_002.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_002.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Altman từng nói rằng bộ phận pháp lý đã kết luận một mô hình AI mới không nhất thiết phải qua hội đồng an toàn trước khi ra mắt.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Altman từng nói rằng bộ",
+      "lines": [
+        "Altman từng nói rằng bộ"
+      ],
+      "startMs": 0,
+      "endMs": 1160,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 2,
+      "text": "phận pháp lý đã kết",
+      "lines": [
+        "phận pháp lý đã kết"
+      ],
+      "startMs": 1160,
+      "endMs": 2076,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "luận một mô hình AI",
+      "lines": [
+        "luận một mô hình AI"
+      ],
+      "startMs": 2076,
+      "endMs": 2992,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mới không nhất thiết phải",
+      "lines": [
+        "mới không nhất thiết phải"
+      ],
+      "startMs": 2992,
+      "endMs": 4274,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "qua hội đồng an toàn",
+      "lines": [
+        "qua hội đồng an toàn"
+      ],
+      "startMs": 4274,
+      "endMs": 5251,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trước khi ra mắt.",
+      "lines": [
+        "trước khi ra mắt."
+      ],
+      "startMs": 5251,
+      "endMs": 6107,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Tuần hai\nbắt đầu",
+        "bodyText": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI tiếp tục diễn ra căng thẳng, đặt ra câu hỏi lớn về tương lai ng…",
+        "visualRole": [
+          "headline_hook"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Tuần hai\nbắt đầu",
+          "Vụ kiện\ntiếp diễn",
+          "Căng thẳng\nle thang"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Musk giữ\nnguyên",
+        "bodyText": "Phía Musk khẳng định OpenAI đã từ bỏ sứ mệnh phi lợi nhuận ban đầu, đi ngược lại mục đích được thành lập để p…",
+        "visualRole": [
+          "news_context"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Musk giữ\nnguyên",
+          "Cáo buộc\nrõ ràng",
+          "Sứ mệnh\nbị bỏ quên"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "OpenAI\nphản bác",
+        "bodyText": "OpenAI và Sam Altman một lần nữa khẳng định mọi quyết định đều nằm trong khuôn khổ pháp luật.",
+        "visualRole": [
+          "explainer_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "OpenAI\nphản bác",
+          "Hợp pháp\nkhẳng định",
+          "Lập trường\ntrái ngược"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Email nội bộ\nđược công",
+        "bodyText": "Phía nguyên đơn đã công bố các email nội bộ được cho là cho thấy OpenAI chuyển hướng sang lợi nhuận thương mạ…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Email nội bộ\nđược công",
+          "Bằng chứng\nmới xuất",
+          "Cú sốc\ntuần này"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Cần thiết\ncho cạnh",
+        "bodyText": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình nhưng nhấn mạnh điều đó là cần thiết để duy trì sức cạnh t…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Cần thiết\ncho cạnh",
+          "Lý do\nthuyết phục",
+          "Bị đơn\nthừa nhận"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Không chỉ\ntranh chấp",
+        "bodyText": "Cuộc chiến pháp lý này không chỉ đơn thuần là tranh chấp giữa hai cá nhân, mà đặt ra câu hỏi lớn hơn nhiều về…",
+        "visualRole": [
+          "evidence_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Không chỉ\ntranh chấp",
+          "Câu hỏi\nlớn hơn",
+          "Ai sẽ định"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "match_cut"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Phi lợi nhuận\nhay vốn",
+        "bodyText": "Liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiê…",
+        "visualRole": [
+          "key_takeaway"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Phi lợi nhuận\nhay vốn",
+          "Cốt lõi\ntranh luận",
+          "Hai con đường"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "timeline_flow",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TimelineFlowPage",
+        "backgroundStyle": "gradient_timeline_blue",
+        "animationPreset": "timeline_sweep",
+        "headlineText": "Định hình\nngành",
+        "bodyText": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho câu hỏi này có thể sẽ định hình cách ngành công nghệ vận h…",
+        "visualRole": [
+          "implication_card"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Định hình\nngành",
+          "Hệ quả\nsâu rộng",
+          "Quyết định\nlớn lao"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "timeline_sweep"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "impact_matrix",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ImpactMatrixPage",
+        "backgroundStyle": "gradient_impact_alert",
+        "animationPreset": "impact_flash",
+        "headlineText": "Nghiêm túc\ntrước tòa",
+        "bodyText": "Tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa.",
+        "visualRole": [
+          "payoff_card"
+        ],
+        "importance": "high",
+        "supportingPoints": [
+          "Nghiêm túc\ntrước tòa",
+          "Mỗi bên\ngiữ vững",
+          "Cuộc chiến\nchưa ngã"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "takeaway_punch",
+      "durationMs": 6000,
+      "visual": {
+        "component": "TakeawayPunchPage",
+        "backgroundStyle": "gradient_summary_gold",
+        "animationPreset": "resolve_glow",
+        "headlineText": "Chưa có\nkết luận",
+        "bodyText": "Hiện tại vụ kiện vẫn đang tiếp tục và chưa có phán quyết cuối cùng, nhưng nó đã để lại những câu hỏi quan trọ…",
+        "visualRole": [
+          "summary_wrapup"
+        ],
+        "importance": "medium",
+        "supportingPoints": [
+          "Chưa có\nkết luận",
+          "Câu chuyện\ncòn dài",
+          "Theo dõi\ntiếp"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "hold_then_punch"
+      }
+    }
+  ]
+}

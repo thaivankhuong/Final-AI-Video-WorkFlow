@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "OpenAI vừa khiến giới công nghệ phải ngước nhìn. Họ ra mắt tiện ích Codex cho Chrome, nghe có vẻ bình thường, nhưng thực ra đây là bước tiến lớn trong cách AI hỗ trợ công việc hằng ngày của chúng ta.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "OpenAI vừa khiến giới",
+      "lines": [
+        "OpenAI vừa khiến giới"
+      ],
+      "startMs": 0,
+      "endMs": 1171,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 2,
+      "text": "công nghệ phải ngước nhìn.",
+      "lines": [
+        "công nghệ phải ngước nhìn."
+      ],
+      "startMs": 1171,
+      "endMs": 2602,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Họ ra mắt tiện",
+      "lines": [
+        "Họ ra mắt tiện"
+      ],
+      "startMs": 2602,
+      "endMs": 3317,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 4,
+      "text": "ích Codex cho Chrome,",
+      "lines": [
+        "ích Codex cho Chrome,"
+      ],
+      "startMs": 3317,
+      "endMs": 4488,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "nghe có vẻ bình thường,",
+      "lines": [
+        "nghe có vẻ bình thường,"
+      ],
+      "startMs": 4488,
+      "endMs": 5724,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 6,
+      "text": "nhưng thực ra đây",
+      "lines": [
+        "nhưng thực ra đây"
+      ],
+      "startMs": 5724,
+      "endMs": 6634,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 7,
+      "text": "là bước tiến lớn",
+      "lines": [
+        "là bước tiến lớn"
+      ],
+      "startMs": 6634,
+      "endMs": 7479,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trong cách AI hỗ trợ công",
+      "lines": [
+        "trong cách AI hỗ trợ công"
+      ],
+      "startMs": 7479,
+      "endMs": 8780,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "việc hằng ngày của chúng ta.",
+      "lines": [
+        "việc hằng ngày của chúng ta."
+      ],
+      "startMs": 8780,
+      "endMs": 10275,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

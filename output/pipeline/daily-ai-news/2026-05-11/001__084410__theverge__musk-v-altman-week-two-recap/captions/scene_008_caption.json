@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\001__084410__theverge__musk-v-altman-week-two-recap\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho vấn đề này có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Khi cả hai bên",
+      "lines": [
+        "Khi cả hai bên"
+      ],
+      "startMs": 0,
+      "endMs": 662,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đều có lý lẽ riêng,",
+      "lines": [
+        "đều có lý lẽ riêng,"
+      ],
+      "startMs": 662,
+      "endMs": 1565,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "câu trả lời cho vấn",
+      "lines": [
+        "câu trả lời cho vấn"
+      ],
+      "startMs": 1565,
+      "endMs": 2468,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "đề này có thể sẽ",
+      "lines": [
+        "đề này có thể sẽ"
+      ],
+      "startMs": 2468,
+      "endMs": 3190,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 5,
+      "text": "định hình cách mà toàn",
+      "lines": [
+        "định hình cách mà toàn"
+      ],
+      "startMs": 3190,
+      "endMs": 4274,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "ngành công nghệ vận hành",
+      "lines": [
+        "ngành công nghệ vận hành"
+      ],
+      "startMs": 4274,
+      "endMs": 5478,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 7,
+      "text": "trong nhiều năm tới.",
+      "lines": [
+        "trong nhiều năm tới."
+      ],
+      "startMs": 5478,
+      "endMs": 6502,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

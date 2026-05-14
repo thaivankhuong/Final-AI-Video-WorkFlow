@@ -1,0 +1,1081 @@
+{
+  "version": 1,
+  "video": {
+    "videoId": "daily-ai-news-2026-05-03-005__171420__theverge__is-ai-ruining-fashion",
+    "runStem": "005__171420__theverge__is-ai-ruining-fashion",
+    "title": "Is AI ruining… fashion?",
+    "format": "9:16",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "language": "vi-VN",
+    "totalDurationMs": 71980
+  },
+  "article": {
+    "title": "Is AI ruining… fashion?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/922280/is-ai-ruining-fashion",
+    "source": "theverge",
+    "publishedAt": "2026-05-01T17:14:18+00:00",
+    "score": 6.6,
+    "summary": "There are compelling reasons to believe that slop is no longer just limited to the internet. From AI design tools to trend scraping and fast fashion… This video makes a compelling argument that AI plays a role in why so few fashion brands have unique identities anymore"
+  },
+  "globalAudio": {
+    "backgroundMusic": {
+      "id": "bgm_news_curiosity_clean_100s_001",
+      "group": "bgm",
+      "category": "news",
+      "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+      "title": "Curiosity",
+      "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+      "best_for": [
+        "daily_ai_news",
+        "tech_explainer",
+        "news_segment"
+      ],
+      "avoid_for": [
+        "meditation_reflection",
+        "sad_story"
+      ],
+      "mood": [
+        "clean",
+        "curious",
+        "modern"
+      ],
+      "energy": "medium",
+      "duration_ms": 100180,
+      "loopable": true,
+      "recommended_volume_db": -22,
+      "source_name": "Mixkit",
+      "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+      "license": "Mixkit Stock Music Free License",
+      "attribution_required": false,
+      "downloaded_at": "2026-04-30",
+      "verified_at": "2026-04-30",
+      "tags": [
+        "news",
+        "tech",
+        "clean"
+      ],
+      "compatible_scene_types": [
+        "daily_ai_news",
+        "tech_explainer"
+      ],
+      "status": "approved",
+      "duck_under_voice_db": -24
+    }
+  },
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "sceneType": "hook",
+      "startMs": 1500,
+      "endMs": 8712,
+      "spokenText": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+      "screenText": "Bạn bao\ngiờ nhận?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.srt",
+        "durationMs": 7092
+      },
+      "pauseAfterMs": 120,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_001_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_001.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Bạn bao\ngiờ nhận?",
+        "bodyText": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+        "visualRole": "headline_hook",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 1750,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_002",
+      "sceneType": "news",
+      "startMs": 8712,
+      "endMs": 14544,
+      "spokenText": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch.",
+      "screenText": "lý do\nthuyết phục",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.srt",
+        "durationMs": 5652
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_002_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_002.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "HeadlineCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "lý do\nthuyết phục",
+        "bodyText": "Cụ thể, Có những lý do thuyết phục để tin rằng thứ mà giới công nghệ gọi là \"slop\" – tạm dịch.",
+        "visualRole": "news_context",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_003",
+      "sceneType": "explain",
+      "startMs": 14544,
+      "endMs": 17388,
+      "spokenText": "Nhưng cùng một thuật toán, thì kết quả.",
+      "screenText": "tất cả\nđều dựa?",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.srt",
+        "durationMs": 2664
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_003_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_003.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 2
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "tất cả\nđều dựa?",
+        "bodyText": "Nhưng cùng một thuật toán, thì kết quả.",
+        "visualRole": "explainer_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_004",
+      "sceneType": "explain",
+      "startMs": 17388,
+      "endMs": 25308,
+      "spokenText": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây.",
+      "screenText": "Rất ít\nthương hiệu",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.srt",
+        "durationMs": 7740
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_004_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_004.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Rất ít\nthương hiệu",
+        "bodyText": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_005",
+      "sceneType": "important",
+      "startMs": 25308,
+      "endMs": 32708,
+      "spokenText": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm.",
+      "screenText": "máy móc\nquyết định",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.srt",
+        "durationMs": 7200
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_005_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 5
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "máy móc\nquyết định",
+        "bodyText": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 25558,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_006",
+      "sceneType": "explain",
+      "startMs": 32708,
+      "endMs": 40772,
+      "spokenText": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp.",
+      "screenText": "Thay đội\nngũ nhà",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.srt",
+        "durationMs": 7884
+      },
+      "pauseAfterMs": 180,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_006_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_006.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Thay đội\nngũ nhà",
+        "bodyText": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp.",
+        "visualRole": "evidence_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_007",
+      "sceneType": "important",
+      "startMs": 40772,
+      "endMs": 45924,
+      "spokenText": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc.",
+      "screenText": "máy móc\nquyết định",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.srt",
+        "durationMs": 4932
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_007_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_007.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 3
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "máy móc\nquyết định",
+        "bodyText": "Quan trọng hơn, Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc.",
+        "visualRole": "key_takeaway",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_whoosh_arrow_fast_swipe_1s_001",
+              "group": "sfx",
+              "category": "whoosh",
+              "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+              "title": "Arrow whoosh",
+              "description_vi": "Âm quét nhanh rất ngắn, hợp cho swipe chữ hoặc nhấn nhịp reveal.",
+              "best_for": [
+                "text_animation",
+                "fast_reveal",
+                "scene_transition"
+              ],
+              "avoid_for": [
+                "slow_storytelling"
+              ],
+              "mood": [
+                "fast",
+                "sharp",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 1099,
+              "loopable": false,
+              "recommended_volume_db": -14,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/1491/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "whoosh",
+                "swipe",
+                "reveal"
+              ],
+              "compatible_scene_types": [
+                "fast_reveal",
+                "text_animation"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_whoosh_arrow_fast_swipe_1s_001",
+            "file": "assets/audio/sfx/whoosh/sfx_whoosh_arrow_fast_swipe_1s_001.wav",
+            "atMs": 41022,
+            "volumeDb": -14,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_008",
+      "sceneType": "explain",
+      "startMs": 45924,
+      "endMs": 52604,
+      "spokenText": "Vì vậy, Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về.",
+      "screenText": "Nó len\nlỏi vào",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_008.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_008.srt",
+        "durationMs": 6480
+      },
+      "pauseAfterMs": 200,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_008_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_008.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 4
+      },
+      "visual": {
+        "component": "TextPanel",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "Nó len\nlỏi vào",
+        "bodyText": "Vì vậy, Nó đã len lỏi vào ngành thời trang, và cách nó xâm nhập sẽ khiến bạn suy nghĩ lại về.",
+        "visualRole": "implication_card",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_009",
+      "sceneType": "important",
+      "startMs": 52604,
+      "endMs": 62264,
+      "spokenText": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy.",
+      "screenText": "chính mâu\nthuẫn lớn",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.srt",
+        "durationMs": 9360
+      },
+      "pauseAfterMs": 300,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_009_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_009.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "HighlightCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "chính mâu\nthuẫn lớn",
+        "bodyText": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy.",
+        "visualRole": "payoff_card",
+        "importance": "high"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_raising_higher_modern_98s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_raising_higher_modern_98s_001.mp3",
+            "title": "Raising Me Higher",
+            "description_vi": "Nhạc nền sáng, hiện đại, có nhịp vừa, phù hợp cho đoạn mở đầu tin AI hoặc phần tóm tắt công nghệ.",
+            "best_for": [
+              "daily_ai_news",
+              "headline_intro",
+              "tech_explainer"
+            ],
+            "avoid_for": [
+              "buddhist_story",
+              "deep_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "modern",
+              "uplifting",
+              "focused"
+            ],
+            "energy": "medium",
+            "duration_ms": 97672,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "tech",
+              "news",
+              "background"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "headline_intro",
+              "news_segment"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [
+            {
+              "id": "sfx_highlight_happy_bells_bright_3s_001",
+              "group": "sfx",
+              "category": "highlight",
+              "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+              "title": "Happy bells notification",
+              "description_vi": "Âm bell sáng và vui, hợp điểm nhấn nhẹ, thành tựu nhỏ hoặc positive pop-up.",
+              "best_for": [
+                "key_fact",
+                "success_popup",
+                "light_highlight"
+              ],
+              "avoid_for": [
+                "sad_story",
+                "spiritual_scene"
+              ],
+              "mood": [
+                "bright",
+                "happy",
+                "clean"
+              ],
+              "energy": "medium",
+              "duration_ms": 3025,
+              "loopable": false,
+              "recommended_volume_db": -12,
+              "source_name": "Mixkit",
+              "source_url": "https://mixkit.co/free-sound-effects/download/937/?context=item+grid",
+              "license": "Mixkit Sound Effects Free License",
+              "attribution_required": false,
+              "downloaded_at": "2026-04-30",
+              "verified_at": "2026-04-30",
+              "tags": [
+                "highlight",
+                "bells",
+                "success"
+              ],
+              "compatible_scene_types": [
+                "key_fact",
+                "success_popup"
+              ],
+              "status": "approved"
+            }
+          ],
+          "ambience": []
+        },
+        "highlightSfx": [
+          {
+            "assetId": "sfx_highlight_happy_bells_bright_3s_001",
+            "file": "assets/audio/sfx/highlight/sfx_highlight_happy_bells_bright_3s_001.wav",
+            "atMs": 52854,
+            "volumeDb": -12,
+            "reason": "scene emphasis"
+          }
+        ],
+        "ambience": []
+      }
+    },
+    {
+      "sceneId": "scene_010",
+      "sceneType": "summary",
+      "startMs": 62264,
+      "endMs": 70980,
+      "spokenText": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính.",
+      "screenText": "chính mâu\nthuẫn lớn",
+      "voice": {
+        "file": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.mp3",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.srt",
+        "durationMs": 8496
+      },
+      "pauseAfterMs": 220,
+      "captions": {
+        "captionFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/captions/scene_010_caption.json",
+        "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_010.srt",
+        "mode": "phrase_v1",
+        "phraseCount": 6
+      },
+      "visual": {
+        "component": "SummaryCard",
+        "backgroundStyle": "gradient_blue_purple",
+        "animationPreset": "fade_up",
+        "headlineText": "chính mâu\nthuẫn lớn",
+        "bodyText": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium"
+      },
+      "audio": {
+        "sceneSelection": {
+          "backgroundMusic": {
+            "id": "bgm_news_curiosity_clean_100s_001",
+            "group": "bgm",
+            "category": "news",
+            "file": "assets/audio/bgm/news/bgm_news_curiosity_clean_100s_001.mp3",
+            "title": "Curiosity",
+            "description_vi": "Nhạc nền clean và sáng cho tech recap, facts, hoặc narration tin AI nhịp vừa.",
+            "best_for": [
+              "daily_ai_news",
+              "tech_explainer",
+              "news_segment"
+            ],
+            "avoid_for": [
+              "meditation_reflection",
+              "sad_story"
+            ],
+            "mood": [
+              "clean",
+              "curious",
+              "modern"
+            ],
+            "energy": "medium",
+            "duration_ms": 100180,
+            "loopable": true,
+            "recommended_volume_db": -22,
+            "source_name": "Mixkit",
+            "source_url": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+            "license": "Mixkit Stock Music Free License",
+            "attribution_required": false,
+            "downloaded_at": "2026-04-30",
+            "verified_at": "2026-04-30",
+            "tags": [
+              "news",
+              "tech",
+              "clean"
+            ],
+            "compatible_scene_types": [
+              "daily_ai_news",
+              "tech_explainer"
+            ],
+            "status": "approved",
+            "duck_under_voice_db": -24
+          },
+          "highlightSfx": [],
+          "ambience": []
+        },
+        "highlightSfx": [],
+        "ambience": []
+      }
+    }
+  ],
+  "output": {
+    "videoPath": "output/videos/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/final.mp4",
+    "metadataPath": "output/videos/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/metadata.json"
+  }
+}

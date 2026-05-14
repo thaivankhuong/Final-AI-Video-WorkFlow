@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-11T13:13:58.087916+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_001.srt",
+      "durationMs": 14580,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Có một thế hệ sinh viên đang tiếp quản cuộc chơi AI, và OpenAI đang đặt cược lớn vào họ. OpenAI vừa ra mắt chương trình mang tên Campus Network – một mạng lưới kết nối các câu lạc bộ sinh viên trên toàn thế giới, nơi mà các bạn không chỉ là người học công nghệ mà còn là người xây dựng nó."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_002.srt",
+      "durationMs": 11796,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nói cách khác, đây là cánh cổng để sinh viên tiếp cận các công cụ AI thực sự, tổ chức sự kiện chuyên sâu, và biến cộng đồng trường học của mình thành một không gian sáng tạo với trí tuệ nhân tạo. Vậy điều gì khiến chương trình này đáng chú ý?"
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_003.srt",
+      "durationMs": 15120,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "OpenAI không chỉ mở cửa cho ai muốn, mà họ đang tìm kiếm những câu lạc bộ có tổ chức, có tầm nhìn, và sẵn sàng đồng hành xây dựng hệ sinh thái AI ngay từ trong khuôn viên trường. Đó là lý do vì sao họ phát hành biểu mẫu đăng ký quan tâm – để sàng lọc và hỗ trợ những nhóm thực sự nghiêm túc."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_004.srt",
+      "durationMs": 10879,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_005.srt",
+      "durationMs": 16416,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Khi hàng trăm câu lạc bộ trên nhiều quốc gia cùng tham gia, ảnh hưởng của OpenAI sẽ len lỏi vào từng giảng đường, từng phòng lab, từng cuộc thi sinh viên – mà không cần tốn chi phí quảng cáo truyền thống. Đây là chiến lược xây dựng tản mạn đầy tham vọng, và nếu thành công, nó sẽ định hình cách mà thế hệ tiếp theo tiếp xúc với AI từ rất sớm."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_006.srt",
+      "durationMs": 8313,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Đối với sinh viên Việt Nam đang muốn đứng trong dòng chảy công nghệ toàn cầu, đây có thể là cơ hội hiếm có để vừa học hỏi, vừa đóng góp vào hành trình phát triển của trí tuệ nhân tạo."
+    }
+  ]
+}

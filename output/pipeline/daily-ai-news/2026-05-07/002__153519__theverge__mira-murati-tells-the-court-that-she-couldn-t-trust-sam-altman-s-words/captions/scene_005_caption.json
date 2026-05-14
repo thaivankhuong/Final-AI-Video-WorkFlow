@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Murati không giấu: công việc của cô rất khó khăn trong một tổ chức phức tạp. Cô kỳ vọng Altman dẫn dắt rõ ràng hơn, chứ không phải khiến mọi thứ thêm rối.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Murati không giấu: công việc",
+      "lines": [
+        "Murati không giấu: công việc"
+      ],
+      "startMs": 0,
+      "endMs": 1663,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 2,
+      "text": "của cô rất khó khăn",
+      "lines": [
+        "của cô rất khó khăn"
+      ],
+      "startMs": 1663,
+      "endMs": 2702,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trong một tổ chức phức tạp.",
+      "lines": [
+        "trong một tổ chức phức tạp."
+      ],
+      "startMs": 2702,
+      "endMs": 4226,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Cô kỳ vọng Altman",
+      "lines": [
+        "Cô kỳ vọng Altman"
+      ],
+      "startMs": 4226,
+      "endMs": 5196,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "dẫn dắt rõ ràng hơn,",
+      "lines": [
+        "dẫn dắt rõ ràng hơn,"
+      ],
+      "startMs": 5196,
+      "endMs": 6304,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "chứ không phải khiến",
+      "lines": [
+        "chứ không phải khiến"
+      ],
+      "startMs": 6304,
+      "endMs": 7482,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "mọi thứ thêm rối.",
+      "lines": [
+        "mọi thứ thêm rối."
+      ],
+      "startMs": 7482,
+      "endMs": 8452,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

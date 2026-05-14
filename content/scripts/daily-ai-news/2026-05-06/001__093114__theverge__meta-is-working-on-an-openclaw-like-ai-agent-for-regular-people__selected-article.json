@@ -1,0 +1,33 @@
+{
+  "title": "Meta is working on an OpenClaw-like AI agent for regular people.",
+  "url": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+  "source": "theverge",
+  "publishedAt": "2026-05-05T23:51:45+00:00",
+  "summary": "The agent is dubbed “Hatch” internally, The Information reports. Meta is also apparently working on an agentic shopping tool for Instagram that it wants to launch before Q4. [Link: Meta Is Building an AI Agent Called ‘Hatch’ and an AI Shopping Tool in Instagram | https://www.theinformation.com/articles/meta-building-ai-agent-called-hatch-agentic-shopping-tool-instagram | The Information]",
+  "content": "The agent is dubbed “Hatch” internally, The Information reports . Meta is also apparently working on an agentic shopping tool for Instagram that it wants to launch before Q4. [ The Information ]",
+  "raw": {
+    "title": "Meta is working on an OpenClaw-like AI agent for regular people.",
+    "link": "https://www.theverge.com/tech/924891/meta-is-working-on-an-openclaw-like-ai-agent-for-regular-people",
+    "published": "2026-05-05T23:51:45+00:00",
+    "summary": "The agent is dubbed “Hatch” internally, The Information reports. Meta is also apparently working on an agentic shopping tool for Instagram that it wants to launch before Q4. [Link: Meta Is Building an AI Agent Called ‘Hatch’ and an AI Shopping Tool in Instagram | https://www.theinformation.com/articles/meta-building-ai-agent-called-hatch-agentic-shopping-tool-instagram | The Information]",
+    "content": [
+      {
+        "value": "The agent is dubbed “Hatch” internally, The Information reports . Meta is also apparently working on an agentic shopping tool for Instagram that it wants to launch before Q4.\n\n[ The Information ]\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 9.8,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.5,
+    "ai_relevance": 1.3,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic"
+  }
+}

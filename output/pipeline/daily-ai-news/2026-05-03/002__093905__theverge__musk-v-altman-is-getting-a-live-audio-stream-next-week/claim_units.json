@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "articleTitle": "Musk v. Altman is getting a live audio stream next week.",
+  "sourceArticleUrl": "https://www.theverge.com/ai-artificial-intelligence/922826/musk-v-altman-youtube-audio",
+  "claims": [
+    {
+      "claimId": "claim_001",
+      "claimText": "Từ tuần sau, phiên tòa xét xử vụ kiện giữa hai tỷ phú công nghệ này sẽ được phát sóng trực tiếp trên YouTube, cho phép công chúng nghe toàn bộ diễn biến từ phòng xử án",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 105,
+      "tags": [
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_002",
+      "claimText": "Phiên tòa sẽ diễn ra trong khung giờ từ 11 giờ sáng đến 5 giờ chiều theo giờ miền Đông nước Mỹ, tức khoảng nửa đêm đến 6 giờ sáng giờ Việt Nam",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 104,
+      "tags": [
+        "legal",
+        "specificity"
+      ]
+    },
+    {
+      "claimId": "claim_003",
+      "claimText": "Ngoài việc nghe trực tiếp, đội ngũ phóng viên của The Verge vẫn tiếp tục đưa tin từ bên trong phòng xử án, đồng thời đào sâu vào các bằng chứng mới được công bố",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 91,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_004",
+      "claimText": "Phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ nhân tạo, liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại, hay có thể chuyển hướng sang lợi nhuận thương mại",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 132,
+      "tags": [
+        "business",
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_005",
+      "claimText": "Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm AI lớn được quản lý và vận hành trong tương lai",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 81,
+      "tags": [
+        "consequence",
+        "legal"
+      ]
+    },
+    {
+      "claimId": "claim_006",
+      "claimText": "Nếu bạn đang theo dõi cuộc chiến pháp lý giữa Elon Musk và Sam Altman, thì tin này chắc chắn sẽ khiến bạn phấn khích",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        1
+      ],
+      "confidence": 0.98,
+      "score": 91,
+      "tags": [
+        "legal",
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_007",
+      "claimText": "Cuộc tranh chấp này xoay quanh tương lai của OpenAI, công ty mà chính Musk đã đồng sáng lập nhưng sau đó rời bỏ",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 82,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_008",
+      "claimText": "Tuy nhiên, khán giả sẽ không được phép ghi lại hay phát lại nội dung stream sau khi kết thúc",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        2
+      ],
+      "confidence": 0.98,
+      "score": 74,
+      "tags": [
+        "contrast"
+      ]
+    },
+    {
+      "claimId": "claim_009",
+      "claimText": "liệu AI nên được điều hành như một tổ chức phi lợi nhuận vì sự phục vụ nhân loại",
+      "sourceKind": "segment_clause",
+      "sourceSegmentIndexes": [
+        4
+      ],
+      "confidence": 0.98,
+      "score": 70,
+      "tags": [
+        "business",
+        "question"
+      ]
+    },
+    {
+      "claimId": "claim_010",
+      "claimText": "Phóng viên Hayden Field sẽ tổng hợp toàn bộ các bằng chứng đã được hé lộ để khán giả nắm bắt đầy đủ bối cảnh",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        3
+      ],
+      "confidence": 0.98,
+      "score": 71,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_011",
+      "claimText": "Nói một cách đơn giản, tuần tới sẽ là tuần mà thế giới công nghệ nên dành thời gian theo dõi sát sao",
+      "sourceKind": "segment",
+      "sourceSegmentIndexes": [
+        5
+      ],
+      "confidence": 0.98,
+      "score": 65,
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "claimId": "claim_012",
+      "claimText": "While recording to rebroadcasting the stream is prohibited, we can expect it to be live generally between 11AM and 5PM ET while court is in session",
+      "sourceKind": "summary",
+      "sourceSegmentIndexes": [],
+      "confidence": 0.98,
+      "score": 68,
+      "tags": [
+        "specificity"
+      ]
+    }
+  ]
+}

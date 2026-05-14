@@ -1,0 +1,87 @@
+{
+  "sceneId": "scene_011",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_011.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_011.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đó mới là thứ quyết định xem doanh nghiệp của bạn sẽ mãi dậm chân ở giai đoạn thử nghiệm, hay thực sự bước vào kỷ nguyên AI quy mô lớn.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đó mới là thứ",
+      "lines": [
+        "Đó mới là thứ"
+      ],
+      "startMs": 0,
+      "endMs": 632,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 2,
+      "text": "quyết định xem doanh nghiệp",
+      "lines": [
+        "quyết định xem doanh nghiệp"
+      ],
+      "startMs": 632,
+      "endMs": 2087,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 3,
+      "text": "của bạn sẽ mãi dậm",
+      "lines": [
+        "của bạn sẽ mãi dậm"
+      ],
+      "startMs": 2087,
+      "endMs": 2972,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "chân ở giai đoạn thử nghiệm,",
+      "lines": [
+        "chân ở giai đoạn thử nghiệm,"
+      ],
+      "startMs": 2972,
+      "endMs": 4427,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 5,
+      "text": "hay thực sự bước vào",
+      "lines": [
+        "hay thực sự bước vào"
+      ],
+      "startMs": 4427,
+      "endMs": 5439,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "kỷ nguyên AI quy mô lớn.",
+      "lines": [
+        "kỷ nguyên AI quy mô lớn."
+      ],
+      "startMs": 5439,
+      "endMs": 6641,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

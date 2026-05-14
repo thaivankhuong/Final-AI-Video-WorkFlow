@@ -1,0 +1,235 @@
+{
+  "version": 2,
+  "pages": [
+    {
+      "pageId": "page_001",
+      "sourceSceneId": "scene_001",
+      "pageType": "hook_blast",
+      "durationMs": 5000,
+      "visual": {
+        "component": "HookBlastPage",
+        "backgroundStyle": "gradient_hook_fire",
+        "animationPreset": "shock_zoom",
+        "headlineText": "Utah vừa\nthông qua",
+        "bodyText": "Bang Utah vừa chính thức thông qua dự án xây dựng một trung tâm dữ liệu khổng lồ tại hạt Box Elder.",
+        "visualRole": "headline_hook",
+        "importance": "high",
+        "supportingPoints": [
+          "Quy mô 40 nghìn mẫu đất",
+          "Cú sốc từ Utah"
+        ],
+        "keyStat": "40K mẫu",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_002",
+      "sourceSceneId": "scene_002",
+      "pageType": "stat_spotlight",
+      "durationMs": 6000,
+      "visual": {
+        "component": "StatSpotlightPage",
+        "backgroundStyle": "gradient_stat_signal",
+        "animationPreset": "count_focus",
+        "headlineText": "Dùng gấp\nđôi cả bang",
+        "bodyText": "Khi hoàn thành, trung tâm này sẽ tiêu thụ tới 9 gigawatt điện — gấp đôi lượng điện toàn bang Utah hiện tại.",
+        "visualRole": "news_context",
+        "importance": "medium",
+        "supportingPoints": [
+          "9 gigawatt điện",
+          "Utah chỉ dùng 4 gigawatt"
+        ],
+        "keyStat": "9 GW",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_003",
+      "sourceSceneId": "scene_003",
+      "pageType": "comparison_split",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ComparisonSplitPage",
+        "backgroundStyle": "gradient_conflict_split",
+        "animationPreset": "split_reveal",
+        "headlineText": "Cộng đồng\nphản đối",
+        "bodyText": "Cộng đồng địa phương tại Utah phản đối kịch liệt — không phải vì có trung tâm dữ liệu lớn, mà vì sợ một cơ sở tiêu thụ nhiều điện hơn cả một bang.",
+        "visualRole": "explainer_card",
+        "importance": "medium",
+        "supportingPoints": [
+          "Tiếng nói từ Utah",
+          "Ai đồng ý?"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_004",
+      "sourceSceneId": "scene_004",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Nghịch lý\nthời đại AI",
+        "bodyText": "The Salt Lake Tribune đưa tin về dự án này, phản ánh một nghịch lý lớn của thời đại AI.",
+        "visualRole": "evidence_card",
+        "importance": "medium",
+        "supportingPoints": [
+          "Nghịch lý thời đại AI",
+          "Thực tế phũ phàng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_005",
+      "sourceSceneId": "scene_005",
+      "pageType": "impact_card",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Phản đối\nkịch liệt",
+        "bodyText": "Cộng đồng Utah đã lên tiếng phản đối kịch liệt dự án này.",
+        "visualRole": "key_takeaway",
+        "importance": "high",
+        "supportingPoints": [
+          "Tiếng nói của dân",
+          "Làng nhà không vui"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_006",
+      "sourceSceneId": "scene_006",
+      "pageType": "explainer_stack",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Kevin\nO'Leary",
+        "bodyText": "Dự án có sự tham gia của Kevin O'Leary từ Shark Tank — ông ấy đang đặt cược lớn vào nhu cầu hạ tầng AI trong tương lai.",
+        "visualRole": "evidence_card",
+        "importance": "medium",
+        "supportingPoints": [
+          "Shark Tank nhập cuộc",
+          "Tiền đổ vào đâu"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_007",
+      "sourceSceneId": "scene_007",
+      "pageType": "impact_card",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Dù phản\nđối vẫn OK",
+        "bodyText": "Dù cộng đồng phản đối, dự án trung tâm dữ liệu 40 nghìn mẫu đất này vẫn được chính thức phê duyệt.",
+        "visualRole": "key_takeaway",
+        "importance": "high",
+        "supportingPoints": [
+          "Thông qua rồi",
+          "Quyết định đã có"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_008",
+      "sourceSceneId": "scene_008",
+      "pageType": "stat_spotlight",
+      "durationMs": 6000,
+      "visual": {
+        "component": "StatSpotlightPage",
+        "backgroundStyle": "gradient_stat_signal",
+        "animationPreset": "count_focus",
+        "headlineText": "Cần gấp\nđôi điện",
+        "bodyText": "Chỉ riêng dự án này thôi đã cần gấp đôi lượng điện năng của cả một bang.",
+        "visualRole": "implication_card",
+        "importance": "medium",
+        "supportingPoints": [
+          "Ai trả tiền điện",
+          "Điện từ đâu ra"
+        ],
+        "keyStat": "2x điện",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    },
+    {
+      "pageId": "page_009",
+      "sourceSceneId": "scene_009",
+      "pageType": "impact_card",
+      "durationMs": 6000,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Ai trả giá",
+        "bodyText": "Người dân lo ngại hệ thống điện có đáp ứng nổi không, nguồn năng lượng từ đâu, và quan trọng nhất là hóa đơn tiền điện của họ sẽ ra sao khi nhu cầu tăng vọt.",
+        "visualRole": "payoff_card",
+        "importance": "high",
+        "supportingPoints": [
+          "Hóa đơn tăng cao",
+          "Nỗi lo thật sự"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "high",
+        "transitionHint": "signal_cut"
+      }
+    },
+    {
+      "pageId": "page_010",
+      "sourceSceneId": "scene_010",
+      "pageType": "summary_punch",
+      "durationMs": 5802,
+      "visual": {
+        "component": "ExplainerStackPage",
+        "backgroundStyle": "gradient_explainer_grid",
+        "animationPreset": "stack_reveal",
+        "headlineText": "Ai cũng\nphải trả giá",
+        "bodyText": "Công nghệ được quảng cáo là sạch và hiện đại lại đang tiêu tốn nguồn năng lượng khổng lồ. Và những ai sống gần những dự án như thế này, đều phải trả giá.",
+        "visualRole": "summary_wrapup",
+        "importance": "medium",
+        "supportingPoints": [
+          "Nghịch lý AI",
+          "Lời nhắc cuối cùng"
+        ],
+        "keyStat": "",
+        "quoteText": "",
+        "motionEnergy": "medium",
+        "transitionHint": "signal_wipe"
+      }
+    }
+  ]
+}

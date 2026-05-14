@@ -1,0 +1,52 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-04-30/001__150913__theverge__mechahitler-might-be-a-bad-look-for-the-ai-safety-defender/tts/scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Twist là Musk không gạt hẳn đi. Ông thừa nhận đây là vấn đề chung.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Twist là Musk không gạt hẳn đi.",
+      "lines": [
+        "Twist là Musk",
+        "không gạt hẳn đi."
+      ],
+      "startMs": 0,
+      "endMs": 2146,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Ông thừa nhận đây",
+      "lines": [
+        "Ông thừa nhận đây"
+      ],
+      "startMs": 2146,
+      "endMs": 3348,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "là vấn đề chung.",
+      "lines": [
+        "là vấn đề chung."
+      ],
+      "startMs": 3348,
+      "endMs": 4464,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

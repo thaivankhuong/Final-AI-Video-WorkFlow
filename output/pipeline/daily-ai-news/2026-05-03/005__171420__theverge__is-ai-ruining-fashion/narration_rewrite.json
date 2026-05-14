@@ -1,0 +1,244 @@
+{
+  "applied": true,
+  "changedScenes": [
+    {
+      "sceneId": "scene_001",
+      "before": "Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?",
+      "after": "Điều gì đang thực sự diễn ra quanh chuyện này: Bạn có bao giờ nhận ra rằng những chiếc áo, những đôi giày hay túi xách từ các?"
+    },
+    {
+      "sceneId": "scene_003",
+      "before": "Khi tất cả đều dựa trên cùng một nguồn dữ liệu, cùng một thuật toán, thì kết quả?",
+      "after": "Nhưng cùng một thuật toán, thì kết quả."
+    },
+    {
+      "sceneId": "scene_004",
+      "before": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu.",
+      "after": "Đáng chú ý là Rất ít thương hiệu giữ được bản sắc riêng biệt, và người tiêu dùng ngày càng khó phân biệt đâu, đồng thời và đây."
+    },
+    {
+      "sceneId": "scene_006",
+      "before": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp với công nghệ \"trend scraping\" – tức thu thập và phân tích xu hướng.",
+      "after": "Đáng chú ý là Thay vì đội ngũ nhà thiết kế ngồi brainstorm ý tưởng, nhiều thương hiệu giờ đây sử dụng trí tuệ, đồng thời kết hợp."
+    },
+    {
+      "sceneId": "scene_009",
+      "before": "Điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa.",
+      "after": "Nhìn rộng hơn, điểm chốt là Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là, đồng thời nhưng khi máy."
+    },
+    {
+      "sceneId": "scene_010",
+      "before": "Cuối cùng, Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là.",
+      "after": "Cuối cùng, và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là cách con người kể câu chuyện về chính."
+    }
+  ],
+  "before": {
+    "ok": false,
+    "score": 65,
+    "errors": [
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_010",
+        "details": {
+          "spokenText": "Cuối cùng, Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là."
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_004",
+        "details": {
+          "wordCount": 42
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_006",
+        "details": {
+          "wordCount": 41
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_009",
+        "details": {
+          "wordCount": 41
+        }
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_002",
+        "nextSceneId": "scene_003"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      }
+    ],
+    "sceneChecks": [
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_004",
+        "details": {
+          "wordCount": 42
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_006",
+        "details": {
+          "wordCount": 41
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_009",
+        "details": {
+          "wordCount": 41
+        }
+      },
+      {
+        "ruleId": "sentence.trailing-fragment",
+        "severity": "error",
+        "scope": "scene",
+        "message": "spokenText appears to end in a hanging fragment.",
+        "sceneId": "scene_010",
+        "details": {
+          "spokenText": "Cuối cùng, Và đây chính là mâu thuẫn lớn hơn: thời trang vốn là một hình thức biểu đạt cá nhân, là."
+        }
+      }
+    ],
+    "adjacencyChecks": [
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_002",
+        "nextSceneId": "scene_003"
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      }
+    ],
+    "globalChecks": [],
+    "summary": {
+      "sceneCount": 10,
+      "errorCount": 1,
+      "warningCount": 5
+    }
+  },
+  "after": {
+    "ok": true,
+    "score": 88,
+    "errors": [],
+    "warnings": [
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_009",
+        "details": {
+          "wordCount": 31
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_010",
+        "details": {
+          "wordCount": 30
+        }
+      },
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      }
+    ],
+    "sceneChecks": [
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_009",
+        "details": {
+          "wordCount": 31
+        }
+      },
+      {
+        "ruleId": "duration.readability-mismatch",
+        "severity": "warning",
+        "scope": "scene",
+        "message": "spokenText may be too dense for natural TTS delivery in one beat.",
+        "sceneId": "scene_010",
+        "details": {
+          "wordCount": 30
+        }
+      }
+    ],
+    "adjacencyChecks": [
+      {
+        "ruleId": "continuity.bridge-weak",
+        "severity": "warning",
+        "scope": "adjacent",
+        "message": "Scene transition may be too abrupt in audio-only listening.",
+        "sceneId": "scene_008",
+        "nextSceneId": "scene_009"
+      }
+    ],
+    "globalChecks": [],
+    "summary": {
+      "sceneCount": 10,
+      "errorCount": 0,
+      "warningCount": 3
+    }
+  },
+  "summary": {
+    "changedSceneCount": 6,
+    "errorDelta": -1,
+    "warningDelta": -2,
+    "scoreDelta": 23
+  }
+}

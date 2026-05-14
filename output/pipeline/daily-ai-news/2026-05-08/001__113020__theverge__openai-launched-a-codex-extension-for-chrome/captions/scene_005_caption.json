@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng điều này cũng đặt ra câu hỏi lớn về quyền riêng tư. Một công cụ AI có thể đi sâu vào tài khoản cá nhân và công việc của bạn đến mức nào.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng điều này cũng",
+      "lines": [
+        "Nhưng điều này cũng"
+      ],
+      "startMs": 0,
+      "endMs": 1063,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đặt ra câu hỏi",
+      "lines": [
+        "đặt ra câu hỏi"
+      ],
+      "startMs": 1063,
+      "endMs": 1794,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 3,
+      "text": "lớn về quyền riêng tư.",
+      "lines": [
+        "lớn về quyền riêng tư."
+      ],
+      "startMs": 1794,
+      "endMs": 2990,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Một công cụ AI có",
+      "lines": [
+        "Một công cụ AI có"
+      ],
+      "startMs": 2990,
+      "endMs": 3854,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 5,
+      "text": "thể đi sâu vào tài",
+      "lines": [
+        "thể đi sâu vào tài"
+      ],
+      "startMs": 3854,
+      "endMs": 4785,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "khoản cá nhân và công",
+      "lines": [
+        "khoản cá nhân và công"
+      ],
+      "startMs": 4785,
+      "endMs": 5915,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "việc của bạn đến mức nào.",
+      "lines": [
+        "việc của bạn đến mức nào."
+      ],
+      "startMs": 5915,
+      "endMs": 7245,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

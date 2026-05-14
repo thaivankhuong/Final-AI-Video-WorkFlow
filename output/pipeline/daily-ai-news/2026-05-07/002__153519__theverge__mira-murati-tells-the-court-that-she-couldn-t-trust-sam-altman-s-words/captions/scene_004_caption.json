@@ -1,0 +1,111 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Đây không chỉ là một sai sót đơn lẻ. Đây là bức tranh rộng hơn về sự thiếu minh bạch trong lãnh đạo. Và Ilya Sutskever đã ghi lại điều đó rất chi tiết trong bản ghi nhớ 52 trang.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Đây không chỉ là một",
+      "lines": [
+        "Đây không chỉ là một"
+      ],
+      "startMs": 0,
+      "endMs": 1052,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 2,
+      "text": "sai sót đơn lẻ.",
+      "lines": [
+        "sai sót đơn lẻ."
+      ],
+      "startMs": 1052,
+      "endMs": 1841,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 3,
+      "text": "Đây là bức tranh",
+      "lines": [
+        "Đây là bức tranh"
+      ],
+      "startMs": 1841,
+      "endMs": 2696,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 4,
+      "text": "rộng hơn về sự thiếu",
+      "lines": [
+        "rộng hơn về sự thiếu"
+      ],
+      "startMs": 2696,
+      "endMs": 3748,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "minh bạch trong lãnh đạo.",
+      "lines": [
+        "minh bạch trong lãnh đạo."
+      ],
+      "startMs": 3748,
+      "endMs": 5128,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Và Ilya Sutskever đã ghi",
+      "lines": [
+        "Và Ilya Sutskever đã ghi"
+      ],
+      "startMs": 5128,
+      "endMs": 6443,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 7,
+      "text": "lại điều đó rất chi tiết",
+      "lines": [
+        "lại điều đó rất chi tiết"
+      ],
+      "startMs": 6443,
+      "endMs": 7692,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "trong bản ghi nhớ 52 trang.",
+      "lines": [
+        "trong bản ghi nhớ 52 trang."
+      ],
+      "startMs": 7692,
+      "endMs": 9137,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

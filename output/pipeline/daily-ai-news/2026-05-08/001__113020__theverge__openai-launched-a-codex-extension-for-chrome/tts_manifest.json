@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-08T11:35:31.972107+07:00",
+  "voice": "Vietnamese_polished_Announcer_v3",
+  "speed": 1.2,
+  "provider": "mmx",
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_001.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_001.srt",
+      "durationMs": 10275,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "OpenAI vừa khiến giới công nghệ phải ngước nhìn. Họ ra mắt tiện ích Codex cho Chrome, nghe có vẻ bình thường, nhưng thực ra đây là bước tiến lớn trong cách AI hỗ trợ công việc hằng ngày của chúng ta."
+    },
+    {
+      "sceneId": "scene_002",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_002.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_002.srt",
+      "durationMs": 11726,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Trước đây, muốn dùng AI để hỗ trợ tác vụ trên trình duyệt, bạn phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang công cụ bên ngoài rồi dán kết quả trở lại. Quy trình đó vừa tốn thời gian, vừa gián đoạn dòng suy nghĩ."
+    },
+    {
+      "sceneId": "scene_003",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_003.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_003.srt",
+      "durationMs": 12794,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhưng giờ đây mọi thứ đã khác. Codex có thể trực tiếp truy cập và thao tác ngay bên trong các trang web và ứng dụng bạn đã đăng nhập sẵn. Nó hoạt động trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải bản sao giả lập bên ngoài."
+    },
+    {
+      "sceneId": "scene_004",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_004.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_004.srt",
+      "durationMs": 12190,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Điểm đặc biệt là Codex sẽ hoạt động trong một nhóm tab riêng biệt. Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần rời bất kỳ tab nào."
+    },
+    {
+      "sceneId": "scene_005",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_005.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_005.srt",
+      "durationMs": 7245,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhưng điều này cũng đặt ra câu hỏi lớn về quyền riêng tư. Một công cụ AI có thể đi sâu vào tài khoản cá nhân và công việc của bạn đến mức nào."
+    },
+    {
+      "sceneId": "scene_006",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_006.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_006.srt",
+      "durationMs": 8708,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome. Đây là bước cần thiết để Codex có thể tương tác trực tiếp với trình duyệt của bạn."
+    },
+    {
+      "sceneId": "scene_007",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_007.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_007.srt",
+      "durationMs": 11378,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người. Một bước tiến đáng kể cho thấy AI đang dần trở thành một phần không thể thiếu trong công việc hằng ngày."
+    },
+    {
+      "sceneId": "scene_008",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_008.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_008.srt",
+      "durationMs": 10275,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Nhờ thiết kế nhóm tab theo từng tác vụ cụ thể, Codex giúp bạn giữ được các tab đang sử dụng mà không bị gián đoạn. Bạn có thể xử lý nhiều công việc khác nhau trong cùng một phiên làm việc mà không cần chuyển đổi liên tục."
+    },
+    {
+      "sceneId": "scene_009",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_009.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_009.srt",
+      "durationMs": 9845,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần. Codex đang thay đổi cách chúng ta làm việc với AI."
+    },
+    {
+      "sceneId": "scene_010",
+      "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_010.mp3",
+      "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_010.srt",
+      "durationMs": 9915,
+      "sampleRate": 32000,
+      "status": "generated",
+      "voice": "Vietnamese_polished_Announcer_v3",
+      "speed": 1.2,
+      "text": "Vậy là OpenAI đã chính thức đưa Codex lên Chrome. Đây không chỉ là một tiện ích mở rộng thông thường, mà là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trong không gian làm việc số của chúng ta."
+    }
+  ]
+}

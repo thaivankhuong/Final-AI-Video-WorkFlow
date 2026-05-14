@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_009.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\001__105918__theverge__xai-is-becoming-spacexai\\tts\\scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nói chung, thương vụ này cho thấy thị trường AI đang chứng kiến những động thái chiến lược ngày càng lớn từ các tay chơi khổng lồ. Ai cũng đang đặt cược mạnh vào lĩnh vực này.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nói chung, thương vụ này",
+      "lines": [
+        "Nói chung, thương vụ này"
+      ],
+      "startMs": 0,
+      "endMs": 1201,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 2,
+      "text": "cho thấy thị trường AI",
+      "lines": [
+        "cho thấy thị trường AI"
+      ],
+      "startMs": 1201,
+      "endMs": 2282,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đang chứng kiến những động",
+      "lines": [
+        "đang chứng kiến những động"
+      ],
+      "startMs": 2282,
+      "endMs": 3603,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 4,
+      "text": "thái chiến lược ngày càng lớn",
+      "lines": [
+        "thái chiến lược ngày càng lớn"
+      ],
+      "startMs": 3603,
+      "endMs": 5044,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 5,
+      "text": "từ các tay chơi khổng lồ.",
+      "lines": [
+        "từ các tay chơi khổng lồ."
+      ],
+      "startMs": 5044,
+      "endMs": 6245,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 6,
+      "text": "Ai cũng đang đặt cược",
+      "lines": [
+        "Ai cũng đang đặt cược"
+      ],
+      "startMs": 6245,
+      "endMs": 7266,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 7,
+      "text": "mạnh vào lĩnh vực này.",
+      "lines": [
+        "mạnh vào lĩnh vực này."
+      ],
+      "startMs": 7266,
+      "endMs": 8348,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

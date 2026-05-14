@@ -1,0 +1,207 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "tuần thứ hai của vụ kiện giữa elon musk và openai đã chứng kiến những diễn biến căng thẳng hơn bao giờ hết. tòa án tiếp tục xét xử các lập luận pháp lý quan trọng, trong đó phía musk viện dẫn rằng openai đã từ bỏ hoàn toàn sứ mệnh phi lợi nhuận ban đầu, chuyển hướng sang phục vụ lợi ích thương mại khổng lồ của microsoft và các nhà đầu tư khác.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "tuần thứ hai của vụ",
+      "lines": [
+        "tuần thứ hai của vụ"
+      ],
+      "startMs": 0,
+      "endMs": 929,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "kiện giữa elon musk",
+      "lines": [
+        "kiện giữa elon musk"
+      ],
+      "startMs": 929,
+      "endMs": 1919,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "và openai đã chứng",
+      "lines": [
+        "và openai đã chứng"
+      ],
+      "startMs": 1919,
+      "endMs": 2848,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 4,
+      "text": "kiến những diễn biến căng",
+      "lines": [
+        "kiến những diễn biến căng"
+      ],
+      "startMs": 2848,
+      "endMs": 4148,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "thẳng hơn bao giờ hết.",
+      "lines": [
+        "thẳng hơn bao giờ hết."
+      ],
+      "startMs": 4148,
+      "endMs": 5262,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "tòa án tiếp tục",
+      "lines": [
+        "tòa án tiếp tục"
+      ],
+      "startMs": 5262,
+      "endMs": 6005,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 7,
+      "text": "xét xử các lập",
+      "lines": [
+        "xét xử các lập"
+      ],
+      "startMs": 6005,
+      "endMs": 6686,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 14
+    },
+    {
+      "phraseIndex": 8,
+      "text": "luận pháp lý quan trọng,",
+      "lines": [
+        "luận pháp lý quan trọng,"
+      ],
+      "startMs": 6686,
+      "endMs": 7924,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 9,
+      "text": "trong đó phía musk",
+      "lines": [
+        "trong đó phía musk"
+      ],
+      "startMs": 7924,
+      "endMs": 8853,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 10,
+      "text": "viện dẫn rằng openai đã",
+      "lines": [
+        "viện dẫn rằng openai đã"
+      ],
+      "startMs": 8853,
+      "endMs": 10029,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 11,
+      "text": "từ bỏ hoàn toàn sứ",
+      "lines": [
+        "từ bỏ hoàn toàn sứ"
+      ],
+      "startMs": 10029,
+      "endMs": 10896,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 12,
+      "text": "mệnh phi lợi nhuận ban đầu,",
+      "lines": [
+        "mệnh phi lợi nhuận ban đầu,"
+      ],
+      "startMs": 10896,
+      "endMs": 12258,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 13,
+      "text": "chuyển hướng sang phục",
+      "lines": [
+        "chuyển hướng sang phục"
+      ],
+      "startMs": 12258,
+      "endMs": 13434,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 14,
+      "text": "vụ lợi ích thương",
+      "lines": [
+        "vụ lợi ích thương"
+      ],
+      "startMs": 13434,
+      "endMs": 14301,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 15,
+      "text": "mại khổng lồ của microsoft",
+      "lines": [
+        "mại khổng lồ của microsoft"
+      ],
+      "startMs": 14301,
+      "endMs": 15663,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 16,
+      "text": "và các nhà đầu tư khác.",
+      "lines": [
+        "và các nhà đầu tư khác."
+      ],
+      "startMs": 15663,
+      "endMs": 16776,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

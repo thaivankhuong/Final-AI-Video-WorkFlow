@@ -1,0 +1,135 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Bốn trụ cột này bổ trợ lẫn nhau, tạo ra cái gọi là hiệu ứng kép. Niềm tin giúp AI được dùng rộng rãi, quản trị đảm bảo việc dùng rộng rãi không gây rủi ro, quy trình thiết kế tốt giúp AI phát huy sức mạnh thực sự.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Bốn trụ cột này bổ",
+      "lines": [
+        "Bốn trụ cột này bổ"
+      ],
+      "startMs": 0,
+      "endMs": 961,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "trợ lẫn nhau, tạo ra",
+      "lines": [
+        "trợ lẫn nhau, tạo ra"
+      ],
+      "startMs": 961,
+      "endMs": 2060,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "cái gọi là hiệu ứng kép.",
+      "lines": [
+        "cái gọi là hiệu ứng kép."
+      ],
+      "startMs": 2060,
+      "endMs": 3365,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Niềm tin giúp AI",
+      "lines": [
+        "Niềm tin giúp AI"
+      ],
+      "startMs": 3365,
+      "endMs": 4258,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 5,
+      "text": "được dùng rộng rãi,",
+      "lines": [
+        "được dùng rộng rãi,"
+      ],
+      "startMs": 4258,
+      "endMs": 5357,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "quản trị đảm bảo việc dùng",
+      "lines": [
+        "quản trị đảm bảo việc dùng"
+      ],
+      "startMs": 5357,
+      "endMs": 6799,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "rộng rãi không gây rủi ro,",
+      "lines": [
+        "rộng rãi không gây rủi ro,"
+      ],
+      "startMs": 6799,
+      "endMs": 8241,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 8,
+      "text": "quy trình thiết kế",
+      "lines": [
+        "quy trình thiết kế"
+      ],
+      "startMs": 8241,
+      "endMs": 9271,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "tốt giúp AI phát",
+      "lines": [
+        "tốt giúp AI phát"
+      ],
+      "startMs": 9271,
+      "endMs": 10164,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 10,
+      "text": "huy sức mạnh thực sự.",
+      "lines": [
+        "huy sức mạnh thực sự."
+      ],
+      "startMs": 10164,
+      "endMs": 11331,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "sceneId": "scene_008",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_008.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\005__134707__openai__how-enterprises-are-scaling-ai\\tts\\scene_008.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Họ phân tích từng khâu trong chuỗi giá trị, tìm ra điểm mà AI thực sự tăng tốc hoặc giảm lỗi, rồi thiết kế quy trình để con người và AI phối hợp nhịp nhàng với nhau.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Họ phân tích từng khâu",
+      "lines": [
+        "Họ phân tích từng khâu"
+      ],
+      "startMs": 0,
+      "endMs": 1145,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "trong chuỗi giá trị,",
+      "lines": [
+        "trong chuỗi giá trị,"
+      ],
+      "startMs": 1145,
+      "endMs": 2227,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "tìm ra điểm mà AI thực",
+      "lines": [
+        "tìm ra điểm mà AI thực"
+      ],
+      "startMs": 2227,
+      "endMs": 3309,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "sự tăng tốc hoặc giảm lỗi,",
+      "lines": [
+        "sự tăng tốc hoặc giảm lỗi,"
+      ],
+      "startMs": 3309,
+      "endMs": 4645,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "rồi thiết kế quy trình",
+      "lines": [
+        "rồi thiết kế quy trình"
+      ],
+      "startMs": 4645,
+      "endMs": 5790,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "để con người và AI",
+      "lines": [
+        "để con người và AI"
+      ],
+      "startMs": 5790,
+      "endMs": 6681,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 7,
+      "text": "phối hợp nhịp nhàng với nhau.",
+      "lines": [
+        "phối hợp nhịp nhàng với nhau."
+      ],
+      "startMs": 6681,
+      "endMs": 8209,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

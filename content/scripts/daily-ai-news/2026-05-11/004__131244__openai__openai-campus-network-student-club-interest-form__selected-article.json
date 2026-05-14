@@ -1,0 +1,67 @@
+{
+  "title": "OpenAI Campus Network: Student club interest form",
+  "url": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+  "source": "openai",
+  "publishedAt": "2026-05-11T10:00:00+00:00",
+  "summary": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community",
+  "content": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community",
+  "raw": {
+    "title": "OpenAI Campus Network: Student club interest form",
+    "title_detail": {
+      "type": "text/plain",
+      "language": null,
+      "base": "https://openai.com/news/rss.xml",
+      "value": "OpenAI Campus Network: Student club interest form"
+    },
+    "summary": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community.",
+    "summary_detail": {
+      "type": "text/html",
+      "language": null,
+      "base": "https://openai.com/news/rss.xml",
+      "value": "Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events, and build an AI-powered campus community."
+    },
+    "links": [
+      {
+        "rel": "alternate",
+        "type": "text/html",
+        "href": "https://openai.com/index/openai-campus-network-student-club-interest-form"
+      }
+    ],
+    "link": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+    "id": "https://openai.com/index/openai-campus-network-student-club-interest-form",
+    "guidislink": false,
+    "tags": [
+      {
+        "term": "Company",
+        "scheme": null,
+        "label": null
+      }
+    ],
+    "published": "Mon, 11 May 2026 10:00:00 GMT",
+    "published_parsed": [
+      2026,
+      5,
+      11,
+      10,
+      0,
+      0,
+      0,
+      131,
+      0
+    ]
+  },
+  "score": 7.3,
+  "score_breakdown": {
+    "recency": 3.0,
+    "importance": 0.0,
+    "ai_relevance": 0.9,
+    "source_priority": 1.4,
+    "video_potential": 2.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Musk v. Altman week two recap."
+  }
+}

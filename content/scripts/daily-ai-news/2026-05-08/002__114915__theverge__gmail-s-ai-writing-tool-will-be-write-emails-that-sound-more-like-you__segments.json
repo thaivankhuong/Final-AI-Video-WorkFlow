@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-08",
+  "article_title": "Gmail’s AI writing tool will be write emails that sound more like you.",
+  "article_url": "https://www.theverge.com/tech/926568/gmails-ai-writing-tool-will-be-write-emails-that-sound-more-like-you",
+  "source": "theverge",
+  "script_word_count": 359,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.",
+      "start_word": 0,
+      "word_count": 60,
+      "estimated_duration_sec": 24.0
+    },
+    {
+      "index": 2,
+      "text": "Cụ thể, khi bạn nhập yêu cầu vào Help me write, hệ thống sẽ phân tích cách bạn thường viết, từ cách dùng từ ngữ, giọng văn cho đến cấu trúc câu, rồi từ đó tạo ra nội dung sát với phong cách cá nhân nhất. Điểm đáng chú ý hơn nữa là công cụ này có khả năng truy xuất ngữ cảnh từ Google Drive và Gmail.",
+      "start_word": 60,
+      "word_count": 68,
+      "estimated_duration_sec": 27.2
+    },
+    {
+      "index": 3,
+      "text": "Ví dụ, nếu bạn đang muốn email về một dự án cụ thể, AI sẽ tự động kéo dữ liệu liên quan từ tài liệu trên Drive hoặc email trước đó của bạn để nội dung được chính xác và phù hợp hơn, thay vì bạn phải tự mò lại thông tin rời rạc. Điều này cho thấy Google đang đẩy mạnh hướng đi cá nhân hóa hoàn toàn cho các công cụ AI.",
+      "start_word": 128,
+      "word_count": 74,
+      "estimated_duration_sec": 29.6
+    },
+    {
+      "index": 4,
+      "text": "Trước đây, các trợ lý viết email chỉ đơn thuần gợi ý nội dung theo khuôn mẫu. Nhưng với khả năng học phong cách người dùng và kết hợp ngữ cảnh thực tế, Help me write không còn là một công cụ hỗ trợ đơn thuần nữa, mà thực sự trở thành một bản sao kỹ thuật số giúp bạn duy trì giọng văn nhất quán trong mọi email gửi đi.",
+      "start_word": 202,
+      "word_count": 71,
+      "estimated_duration_sec": 28.4
+    },
+    {
+      "index": 5,
+      "text": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?",
+      "start_word": 273,
+      "word_count": 52,
+      "estimated_duration_sec": 20.8
+    },
+    {
+      "index": 6,
+      "text": "Đây là ranh giới mà cả người dùng lẫn các công ty công nghệ sẽ phải cân nhắc khi AI ngày càng len lỏi sâu hơn vào cách chúng ta giao tiếp hằng ngày.",
+      "start_word": 325,
+      "word_count": 34,
+      "estimated_duration_sec": 13.6
+    }
+  ]
+}

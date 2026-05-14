@@ -1,0 +1,147 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Tuy nhiên, điều này cũng đặt ra câu hỏi lớn về bản sắc trong giao tiếp. Nếu AI ngày càng giỏi trong việc bắt chước giọng văn của bạn, liệu người nhận có còn nhận ra đâu là suy nghĩ thật của bạn và đâu là văn bản được máy tạo ra?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Tuy nhiên, điều này cũng",
+      "lines": [
+        "Tuy nhiên, điều này cũng"
+      ],
+      "startMs": 0,
+      "endMs": 1293,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 2,
+      "text": "đặt ra câu hỏi lớn",
+      "lines": [
+        "đặt ra câu hỏi lớn"
+      ],
+      "startMs": 1293,
+      "endMs": 2198,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 3,
+      "text": "về bản sắc trong giao tiếp.",
+      "lines": [
+        "về bản sắc trong giao tiếp."
+      ],
+      "startMs": 2198,
+      "endMs": 3621,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Nếu AI ngày càng giỏi",
+      "lines": [
+        "Nếu AI ngày càng giỏi"
+      ],
+      "startMs": 3621,
+      "endMs": 4720,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "trong việc bắt chước",
+      "lines": [
+        "trong việc bắt chước"
+      ],
+      "startMs": 4720,
+      "endMs": 5819,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 6,
+      "text": "giọng văn của bạn,",
+      "lines": [
+        "giọng văn của bạn,"
+      ],
+      "startMs": 5819,
+      "endMs": 6789,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 7,
+      "text": "liệu người nhận có",
+      "lines": [
+        "liệu người nhận có"
+      ],
+      "startMs": 6789,
+      "endMs": 7759,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 8,
+      "text": "còn nhận ra đâu",
+      "lines": [
+        "còn nhận ra đâu"
+      ],
+      "startMs": 7759,
+      "endMs": 8535,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 15
+    },
+    {
+      "phraseIndex": 9,
+      "text": "là suy nghĩ thật của bạn",
+      "lines": [
+        "là suy nghĩ thật của bạn"
+      ],
+      "startMs": 8535,
+      "endMs": 9764,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 10,
+      "text": "và đâu là văn",
+      "lines": [
+        "và đâu là văn"
+      ],
+      "startMs": 9764,
+      "endMs": 10411,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 13
+    },
+    {
+      "phraseIndex": 11,
+      "text": "bản được máy tạo ra?",
+      "lines": [
+        "bản được máy tạo ra?"
+      ],
+      "startMs": 10411,
+      "endMs": 11447,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

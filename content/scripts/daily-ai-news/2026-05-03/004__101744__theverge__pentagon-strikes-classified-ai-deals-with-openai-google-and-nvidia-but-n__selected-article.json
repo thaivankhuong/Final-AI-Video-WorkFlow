@@ -1,0 +1,33 @@
+{
+  "title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/922113/pentagon-ai-classified-openai-google-nvidia",
+  "source": "theverge",
+  "publishedAt": "2026-05-01T14:09:56+00:00",
+  "summary": "Anthropic is still a “supply chain risk,” according to the Pentagon.",
+  "content": "The flurry of deals leaves out Anthropic, which the department previously used for handling classified information. The flurry of deals leaves out Anthropic, which the department previously used for handling classified information. The Pentagon has struck deals with OpenAI, Google, Microsoft, Amazon, Nvidia, Elon Musk’s xAI, and the startup Reflection, allowing the agency to use their AI tools in classified settings, according to an announcement on Friday . At the same time, the Defense Department has left out Anthropic — which it previously used for classified information — after declaring it a supply-chain risk. This builds upon deals with OpenAI and xAI , which have already reached agreements with the Pentagon for the “lawful” use of their AI systems. A report from The Information suggests Google has struck a similar agreement . As noted by The Wall Street Journal , Microsoft and Amazon already have “deep relationships with the Pentagon,” while contracts with Nvidia and Reflection are new. And while Anthropic had a $200 million deal to handle classified materials for the Pentagon, it refused to loosen “red lines” around mass domestic surveillance and fully autonomous weapons for the agency, leading to a dispute that banned the AI startup’s products from the federal government. Anthropic sued the federal government in response and won a temporary injunction. Emil Michael, the Defense Department’s chief technology officer, told CNBC on Friday that Anthropic is still a supply chain risk, but called its powerful security model, Mythos , a “separate national security moment,” adding that “we have to make sure that our networks are hardened up, because that model has capabilities that are particular to finding cyber vulnerabilities and patching them.” In its announcement, the Pentagon says the agreements with the seven AI companies will allow for the “lawful operational use” of their systems, “establishing the United States military as an AI-first fighting force.” A free daily digest of the news that matters most.",
+  "raw": {
+    "title": "Pentagon strikes classified AI deals with OpenAI, Google, and Nvidia — but not Anthropic",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/922113/pentagon-ai-classified-openai-google-nvidia",
+    "published": "2026-05-01T14:09:56+00:00",
+    "summary": "Anthropic is still a “supply chain risk,” according to the Pentagon.",
+    "content": [
+      {
+        "value": "The flurry of deals leaves out Anthropic, which the department previously used for handling classified information.\n\nThe flurry of deals leaves out Anthropic, which the department previously used for handling classified information.\n\nThe Pentagon has struck deals with OpenAI, Google, Microsoft, Amazon, Nvidia, Elon Musk’s xAI, and the startup Reflection, allowing the agency to use their AI tools in classified settings, according to an announcement on Friday . At the same time, the Defense Department has left out Anthropic — which it previously used for classified information — after declaring it a supply-chain risk.\n\nThis builds upon deals with OpenAI and xAI , which have already reached agreements with the Pentagon for the “lawful” use of their AI systems. A report from The Information suggests Google has struck a similar agreement . As noted by The Wall Street Journal , Microsoft and Amazon already have “deep relationships with the Pentagon,” while contracts with Nvidia and Reflection are new.\n\nAnd while Anthropic had a $200 million deal to handle classified materials for the Pentagon, it refused to loosen “red lines” around mass domestic surveillance and fully autonomous weapons for the agency, leading to a dispute that banned the AI startup’s products from the federal government. Anthropic sued the federal government in response and won a temporary injunction.\n\nEmil Michael, the Defense Department’s chief technology officer, told CNBC on Friday that Anthropic is still a supply chain risk, but called its powerful security model, Mythos , a “separate national security moment,” adding that “we have to make sure that our networks are hardened up, because that model has capabilities that are particular to finding cyber vulnerabilities and patching them.”\n\nIn its announcement, the Pentagon says the agreements with the seven AI companies will allow for the “lawful operational use” of their systems, “establishing the United States military as an AI-first fighting force.”\n\nA free daily digest of the news that matters most."
+      }
+    ]
+  },
+  "score": 8.2,
+  "score_breakdown": {
+    "recency": 1.0,
+    "importance": 1.0,
+    "ai_relevance": 1.2,
+    "source_priority": 2.0,
+    "video_potential": 3.0,
+    "novelty": 0.0
+  },
+  "novelty_meta": {
+    "max_similarity": 0.037,
+    "same_story": false,
+    "matched_title": "Claude for Creative Work"
+  }
+}

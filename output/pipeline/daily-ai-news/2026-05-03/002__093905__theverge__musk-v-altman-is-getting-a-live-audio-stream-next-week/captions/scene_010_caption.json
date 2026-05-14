@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_010",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_010.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Cuối cùng, hệ quả đáng chú ý nhất là Kết quả của vụ kiện này có thể định hình lại cách các phòng thí nghiệm.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Cuối cùng, hệ quả đáng",
+      "lines": [
+        "Cuối cùng, hệ quả đáng"
+      ],
+      "startMs": 0,
+      "endMs": 1697,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "chú ý nhất là Kết",
+      "lines": [
+        "chú ý nhất là Kết"
+      ],
+      "startMs": 1697,
+      "endMs": 2923,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 3,
+      "text": "quả của vụ kiện này",
+      "lines": [
+        "quả của vụ kiện này"
+      ],
+      "startMs": 2923,
+      "endMs": 4337,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 4,
+      "text": "có thể định hình lại",
+      "lines": [
+        "có thể định hình lại"
+      ],
+      "startMs": 4337,
+      "endMs": 5846,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 5,
+      "text": "cách các phòng thí nghiệm.",
+      "lines": [
+        "cách các phòng thí nghiệm."
+      ],
+      "startMs": 5846,
+      "endMs": 7920,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

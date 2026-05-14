@@ -1,0 +1,76 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Và đây là câu hỏi lớn nhất: Liệu OpenAI có đang từ bỏ sứ mệnh phi lợi nhuận ban đầu để chạy theo lợi ích thương mại?",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Và đây là câu hỏi lớn nhất:",
+      "lines": [
+        "Và đây là câu",
+        "hỏi lớn nhất:"
+      ],
+      "startMs": 0,
+      "endMs": 1344,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Liệu OpenAI có đang",
+      "lines": [
+        "Liệu OpenAI có đang"
+      ],
+      "startMs": 1344,
+      "endMs": 2368,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 3,
+      "text": "từ bỏ sứ mệnh phi",
+      "lines": [
+        "từ bỏ sứ mệnh phi"
+      ],
+      "startMs": 2368,
+      "endMs": 3200,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 4,
+      "text": "lợi nhuận ban đầu để chạy",
+      "lines": [
+        "lợi nhuận ban đầu để chạy"
+      ],
+      "startMs": 3200,
+      "endMs": 4480,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 5,
+      "text": "theo lợi ích thương mại?",
+      "lines": [
+        "theo lợi ích thương mại?"
+      ],
+      "startMs": 4480,
+      "endMs": 5759,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

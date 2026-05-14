@@ -1,0 +1,59 @@
+{
+  "date": "2026-05-04",
+  "article_title": "It’s not just music, AI is threatening to overtake human podcasters, too.",
+  "article_url": "https://www.theverge.com/ai-artificial-intelligence/922854/its-not-just-music-ai-is-threating-to-overtake-human-podcasters-too",
+  "source": "theverge",
+  "script_word_count": 381,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Bạn có bao giờ tự hỏi rằng podcast mình đang nghe có thật sự do con người tạo ra không? Câu trả lời có thể khiến bạn bất ngờ.",
+      "start_word": 0,
+      "word_count": 29,
+      "estimated_duration_sec": 11.6
+    },
+    {
+      "index": 2,
+      "text": "Theo dữ liệu từ nền tảng Podcast Index được Bloomberg công bố, trong vòng chín ngày vừa qua, đã có tới 39% podcast mới được tạo ra có khả năng cao là sản phẩm của trí tuệ nhân tạo, tức là gần một nửa số nội dung âm thanh mà bạn có thể bắt gặp trên các ứng dụng podcast hôm nay thực ra đến từ máy móc chứ không phải con người.",
+      "start_word": 29,
+      "word_count": 73,
+      "estimated_duration_sec": 29.2
+    },
+    {
+      "index": 3,
+      "text": "Cơ chế hoạt động ở đây rất đơn giản nhưng cực kỳ hiệu quả. Công ty Inception Point AI đang đứng đầu cuộc đua này với việc tự động sản xuất khoảng 3.000 tập podcast mỗi tuần, tương đương hơn 400 tập mỗi ngày, và phát tán chúng khắp các nền tảng nghe podcast trên toàn thế giới.",
+      "start_word": 102,
+      "word_count": 58,
+      "estimated_duration_sec": 23.2
+    },
+    {
+      "index": 4,
+      "text": "Tổng cộng, trong chín ngày đã có 10.871 nguồn cấp podcast mới được tạo, trong đó khoảng 4.243 có dấu hiệu do AI sản xuất. Đây là một chiến lược ngập tràn thị trường bằng nội dung số lượng lớn mà hoàn toàn không cần đến bất kỳ nhà sáng tạo thật nào. Hệ quả của xu hướng này thì vô cùng nghiêm trọng.",
+      "start_word": 160,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    },
+    {
+      "index": 5,
+      "text": "Đầu tiên, người nghe sẽ ngày càng khó phân biệt đâu là nội dung giá trị thật, đâu là sản phẩm rẻ tiền được đẩy lên chỉ để kiếm lượt nghe và quảng cáo. Tiếp theo, những nhà sáng tạo podcast thật sự phải cạnh tranh trong một thị trường bị bóp méo bởi hàng triệu tập nội dung vô hồn, khiến công sức và tài năng của họ bị lu mờ.",
+      "start_word": 224,
+      "word_count": 72,
+      "estimated_duration_sec": 28.8
+    },
+    {
+      "index": 6,
+      "text": "Và quan trọng hơn cả, bản chất của podcasting vốn dựa trên sự kết nối cảm xúc và chia sẻ góc nhìn cá nhân giữa người kể và người nghe đang dần bị đe dọa.",
+      "start_word": 296,
+      "word_count": 35,
+      "estimated_duration_sec": 14.0
+    },
+    {
+      "index": 7,
+      "text": "Có lẽ đã đến lúc chúng ta cần nhìn nhận lại: đâu là giá trị thật mà con người mang lại trong thời đại AI, và liệu chúng ta có sẵn sàng để những thứ máy móc sản xuất hàng loạt thay thế hoàn toàn tiếng nói của chính mình.",
+      "start_word": 331,
+      "word_count": 50,
+      "estimated_duration_sec": 20.0
+    }
+  ]
+}

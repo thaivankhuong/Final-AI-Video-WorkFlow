@@ -1,0 +1,3 @@
+1
+00:00:00,000 --> 00:00:09,002
+Có một bản ghi nhớ 52 trang được gửi thẳng đến hội đồng quản trị OpenAI. Tác giả? Cựu đồng sáng lập Ilya Sutskever. Nội dung? Những cáo buộc rất nặng về Sam Altman?

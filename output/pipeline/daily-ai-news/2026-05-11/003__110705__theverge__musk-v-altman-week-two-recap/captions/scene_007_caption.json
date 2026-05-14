@@ -1,0 +1,88 @@
+{
+  "sceneId": "scene_007",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\003__110705__theverge__musk-v-altman-week-two-recap\\tts\\scene_007.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điều đó đặt ra câu hỏi lớn: What happened in the second week of Elon Musk's lawsuit against OpenAI? Vụ kiện này thực chất đang nói gì về định hướng phát triển của OpenAI.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điều đó đặt ra câu hỏi lớn:",
+      "lines": [
+        "Điều đó đặt ra",
+        "câu hỏi lớn:"
+      ],
+      "startMs": 0,
+      "endMs": 1427,
+      "wordCount": 7,
+      "lineCount": 2,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 2,
+      "text": "What happened in the second week",
+      "lines": [
+        "What happened in the second week"
+      ],
+      "startMs": 1427,
+      "endMs": 3262,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 32
+    },
+    {
+      "phraseIndex": 3,
+      "text": "of Elon Musk's lawsuit against OpenAI?",
+      "lines": [
+        "of Elon Musk's lawsuit against OpenAI?"
+      ],
+      "startMs": 3262,
+      "endMs": 5505,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 38
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Vụ kiện này thực chất",
+      "lines": [
+        "Vụ kiện này thực chất"
+      ],
+      "startMs": 5505,
+      "endMs": 6660,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "đang nói gì về định",
+      "lines": [
+        "đang nói gì về định"
+      ],
+      "startMs": 6660,
+      "endMs": 7679,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 6,
+      "text": "hướng phát triển của OpenAI.",
+      "lines": [
+        "hướng phát triển của OpenAI."
+      ],
+      "startMs": 7679,
+      "endMs": 9311,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 28
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

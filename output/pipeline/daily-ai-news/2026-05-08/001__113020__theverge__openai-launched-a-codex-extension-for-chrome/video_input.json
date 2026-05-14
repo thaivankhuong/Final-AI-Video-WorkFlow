@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-05-08T11:49:21.438097+07:00",
+  "run": {
+    "date": "2026-05-08",
+    "runStem": "001__113020__theverge__openai-launched-a-codex-extension-for-chrome",
+    "selectedAt": "2026-05-08T11:31:37.685388+07:00",
+    "latestRunPointer": "content\\scripts\\daily-ai-news\\2026-05-08\\latest-run.json"
+  },
+  "article": {
+    "title": "OpenAI launched a Codex extension for Chrome.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/926520/openai-launched-a-codex-extension-for-chrome",
+    "source": "theverge",
+    "publishedAt": "2026-05-07T23:06:17+00:00",
+    "score": 8.8,
+    "summary": "“Codex can now use Chrome on your computer to complete work inside the websites and apps where you’re already signed in,” according to the Chrome Web Store listing for the extension. It works in “task-specific” tab groups so you can keep using your active tabs. You’ll also need the Chrome plugin for Codex for it to work"
+  },
+  "narration": {
+    "language": "vi-VN",
+    "scriptWordCount": 399,
+    "targetDurationMin": 2.0,
+    "segments": [
+      {
+        "index": 1,
+        "text": "OpenAI vừa khiến giới công nghệ một lần nữa phải ngước nhìn. Họ vừa ra mắt một tiện ích mở rộng Codex dành riêng cho trình duyệt Chrome, và điều này nghe thì có vẻ bình thường, nhưng thực ra nó đánh dấu một bước tiến cực kỳ đáng chú ý trong cách AI tương tác với công việc hằng ngày của chúng ta.",
+        "startWord": 0,
+        "wordCount": 64,
+        "estimatedDurationSec": 25.6
+      },
+      {
+        "index": 2,
+        "text": "Trước đây, khi bạn muốn dùng AI để hỗ trợ một tác vụ trên trình duyệt, bạn thường phải chuyển qua chuyển lại giữa các cửa sổ, sao chép dữ liệu sang một công cụ bên ngoài rồi lại dán kết quả trở lại. Quy trình đó vừa tốn thời gian, vừa gián đoạn dòng suy nghĩ. Nhưng với tiện ích Codex trên Chrome, mọi thứ đã khác hẳn.",
+        "startWord": 64,
+        "wordCount": 69,
+        "estimatedDurationSec": 27.6
+      },
+      {
+        "index": 3,
+        "text": "Theo mô tả trên Chrome Web Store, Codex giờ đây có thể trực tiếp truy cập và thao tác bên trong các trang web và ứng dụng mà bạn đã đăng nhập sẵn. Nghĩa là nó hoạt động ngay trong môi trường thật của bạn, với đầy đủ quyền truy cập và dữ liệu hiện có, chứ không phải một bản sao giả lập bên ngoài. Điểm đặc biệt là tính năng nhóm tab theo từng tác vụ cụ thể.",
+        "startWord": 133,
+        "wordCount": 80,
+        "estimatedDurationSec": 32.0
+      },
+      {
+        "index": 4,
+        "text": "Codex sẽ hoạt động trong một nhóm tab riêng biệt, giúp bạn vẫn giữ được các tab đang sử dụng mà không bị gián đoạn. Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần bạn rời bất kỳ tab nào.",
+        "startWord": 213,
+        "wordCount": 68,
+        "estimatedDurationSec": 27.2
+      },
+      {
+        "index": 5,
+        "text": "Tất nhiên, để tính năng này hoạt động, bạn cần cài đặt thêm cả plugin dành cho Codex trên Chrome. Điều này mở ra một tương lai mà AI không còn đứng ngoài cuộc chơi nữa, mà thực sự nhập vai vào không gian làm việc số của con người.",
+        "startWord": 281,
+        "wordCount": 50,
+        "estimatedDurationSec": 20.0
+      },
+      {
+        "index": 6,
+        "text": "Nó cũng đặt ra câu hỏi lớn về quyền riêng tư khi một công cụ AI có thể đi sâu vào tài khoản cá nhân và công việc của bạn đến mức nào. Nhưng chắc chắn một điều, đây là tín hiệu cho thấy AI đang dần trở thành người cộng sự thực sự trên trình duyệt, thay vì chỉ là một công cụ hỏi đáp đơn thuần.",
+        "startWord": 331,
+        "wordCount": 68,
+        "estimatedDurationSec": 27.2
+      }
+    ]
+  },
+  "sourceFiles": {
+    "selectedArticle": "content\\scripts\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome__selected-article.json",
+    "segments": "content\\scripts\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome__segments.json",
+    "scriptMd": "content\\scripts\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome__script.md",
+    "rawNews": "content\\scripts\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome__raw-news.json"
+  }
+}

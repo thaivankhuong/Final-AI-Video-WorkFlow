@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\daily-ai-news\\2026-05-11\\004__131244__openai__openai-campus-network-student-club-interest-form\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng sâu xa hơn, động thái này cho thấy OpenAI đang tìm cách tạo ra một mạng lưới từ dưới lên trên. Thay vì chỉ phát hành công cụ cho cá nhân, họ muốn các tổ chức sinh viên trở thành điểm phát sóng AI trong trường đại học.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng sâu xa hơn,",
+      "lines": [
+        "Nhưng sâu xa hơn,"
+      ],
+      "startMs": 0,
+      "endMs": 870,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 17
+    },
+    {
+      "phraseIndex": 2,
+      "text": "động thái này cho thấy OpenAI",
+      "lines": [
+        "động thái này cho thấy OpenAI"
+      ],
+      "startMs": 870,
+      "endMs": 2362,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 3,
+      "text": "đang tìm cách tạo ra một",
+      "lines": [
+        "đang tìm cách tạo ra một"
+      ],
+      "startMs": 2362,
+      "endMs": 3543,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 4,
+      "text": "mạng lưới từ dưới lên trên.",
+      "lines": [
+        "mạng lưới từ dưới lên trên."
+      ],
+      "startMs": 3543,
+      "endMs": 4911,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 27
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Thay vì chỉ phát hành",
+      "lines": [
+        "Thay vì chỉ phát hành"
+      ],
+      "startMs": 4911,
+      "endMs": 5968,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "công cụ cho cá nhân,",
+      "lines": [
+        "công cụ cho cá nhân,"
+      ],
+      "startMs": 5968,
+      "endMs": 6963,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 7,
+      "text": "họ muốn các tổ chức",
+      "lines": [
+        "họ muốn các tổ chức"
+      ],
+      "startMs": 6963,
+      "endMs": 7895,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 8,
+      "text": "sinh viên trở thành điểm phát",
+      "lines": [
+        "sinh viên trở thành điểm phát"
+      ],
+      "startMs": 7895,
+      "endMs": 9387,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 9,
+      "text": "sóng AI trong trường đại học.",
+      "lines": [
+        "sóng AI trong trường đại học."
+      ],
+      "startMs": 9387,
+      "endMs": 10879,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "sceneId": "scene_001",
+      "contentSummary": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI tiếp tục diễn ra căng thẳng, đặt ra câu hỏi lớn về tương lai ngành AI.",
+      "spokenText": "Tuần thứ hai vụ kiện giữa Elon Musk và OpenAI đã khép lại, nhưng những gì diễn ra trong tuần này lại khiến cả ngành công nghệ phải nhìn lại một cách nghiêm túc.",
+      "screenText": "Tuần hai\nbắt đầu",
+      "altHeadlineOptions": [
+        "Tuần hai\nbắt đầu",
+        "Vụ kiện\ntiếp diễn",
+        "Căng thẳng\nle thang"
+      ]
+    },
+    {
+      "sceneId": "scene_002",
+      "contentSummary": "Phía Musk khẳng định OpenAI đã từ bỏ sứ mệnh phi lợi nhuận ban đầu, đi ngược lại mục đích được thành lập để phục vụ nhân loại.",
+      "spokenText": "Phía Musk vẫn giữ nguyên lập trường, cáo buộc OpenAI đã từ bỏ sứ mệnh phi lợi nhuận mà tổ chức này được xây dựng lên từ đầu.",
+      "screenText": "Musk giữ\nnguyên",
+      "altHeadlineOptions": [
+        "Musk giữ\nnguyên",
+        "Cáo buộc\nrõ ràng",
+        "Sứ mệnh\nbị bỏ quên"
+      ]
+    },
+    {
+      "sceneId": "scene_003",
+      "contentSummary": "OpenAI và Sam Altman một lần nữa khẳng định mọi quyết định đều nằm trong khuôn khổ pháp luật.",
+      "spokenText": "Trong khi đó, đội ngũ pháp lý của OpenAI và Sam Altman lại một lần nữa khẳng định rằng mọi quyết định đều hoàn toàn hợp pháp.",
+      "screenText": "OpenAI\nphản bác",
+      "altHeadlineOptions": [
+        "OpenAI\nphản bác",
+        "Hợp pháp\nkhẳng định",
+        "Lập trường\ntrái ngược"
+      ]
+    },
+    {
+      "sceneId": "scene_004",
+      "contentSummary": "Phía nguyên đơn đã công bố các email nội bộ được cho là cho thấy OpenAI chuyển hướng sang lợi nhuận thương mại.",
+      "spokenText": "Động thái đáng chú ý nhất trong tuần là việc phía nguyên đơn công bố các email nội bộ, được cho là cho thấy OpenAI đã chuyển hướng chiến lược sang tìm kiếm lợi nhuận thương mại.",
+      "screenText": "Email nội bộ\nđược công",
+      "altHeadlineOptions": [
+        "Email nội bộ\nđược công",
+        "Bằng chứng\nmới xuất",
+        "Cú sốc\ntuần này"
+      ]
+    },
+    {
+      "sceneId": "scene_005",
+      "contentSummary": "Phía bị đơn không phủ nhận việc chuyển đổi mô hình nhưng nhấn mạnh điều đó là cần thiết để duy trì sức cạnh tranh trong cuộc đua AI toàn cầu.",
+      "spokenText": "Phía bị đơn không phủ nhận sự chuyển đổi này, nhưng nhấn mạnh rằng đây là điều cần thiết để duy trì sức cạnh tranh trong cuộc đua AI trên phạm vi toàn cầu.",
+      "screenText": "Cần thiết\ncho cạnh",
+      "altHeadlineOptions": [
+        "Cần thiết\ncho cạnh",
+        "Lý do\nthuyết phục",
+        "Bị đơn\nthừa nhận"
+      ]
+    },
+    {
+      "sceneId": "scene_006",
+      "contentSummary": "Cuộc chiến pháp lý này không chỉ đơn thuần là tranh chấp giữa hai cá nhân, mà đặt ra câu hỏi lớn hơn nhiều về tương lai ngành AI.",
+      "spokenText": "Nhưng cuộc chiến này không chỉ dừng lại ở tranh chấp cá nhân. Nó đặt ra một câu hỏi lớn hơn rất nhiều: tương lai của cả ngành trí tuệ nhân tạo sẽ ra sao?",
+      "screenText": "Không chỉ\ntranh chấp",
+      "altHeadlineOptions": [
+        "Không chỉ\ntranh chấp",
+        "Câu hỏi\nlớn hơn",
+        "Ai sẽ định"
+      ]
+    },
+    {
+      "sceneId": "scene_007",
+      "contentSummary": "Liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô là điều kiện tiên quyết để phát triển công nghệ mạnh nhất?",
+      "spokenText": "Cụ thể hơn, liệu các phòng lab AI có nên giữ nguyên mục tiêu phi thương mại, hay việc huy động vốn tỷ đô lại là điều kiện tiên quyết để phát triển công nghệ tốt nhất?",
+      "screenText": "Phi lợi nhuận\nhay vốn",
+      "altHeadlineOptions": [
+        "Phi lợi nhuận\nhay vốn",
+        "Cốt lõi\ntranh luận",
+        "Hai con đường"
+      ]
+    },
+    {
+      "sceneId": "scene_008",
+      "contentSummary": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho câu hỏi này có thể sẽ định hình cách ngành công nghệ vận hành trong nhiều năm tới.",
+      "spokenText": "Khi cả hai bên đều có lý lẽ riêng, câu trả lời cho vấn đề này có thể sẽ định hình cách mà toàn ngành công nghệ vận hành trong nhiều năm tới.",
+      "screenText": "Định hình\nngành",
+      "altHeadlineOptions": [
+        "Định hình\nngành",
+        "Hệ quả\nsâu rộng",
+        "Quyết định\nlớn lao"
+      ]
+    },
+    {
+      "sceneId": "scene_009",
+      "contentSummary": "Tuần thứ hai đã cho thấy mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa.",
+      "spokenText": "Nhìn lại tuần thứ hai, có thể thấy rõ mức độ nghiêm túc của cả hai phía trong việc bảo vệ lập trường của mình trước tòa án.",
+      "screenText": "Nghiêm túc\ntrước tòa",
+      "altHeadlineOptions": [
+        "Nghiêm túc\ntrước tòa",
+        "Mỗi bên\ngiữ vững",
+        "Cuộc chiến\nchưa ngã"
+      ]
+    },
+    {
+      "sceneId": "scene_010",
+      "contentSummary": "Hiện tại vụ kiện vẫn đang tiếp tục và chưa có phán quyết cuối cùng, nhưng nó đã để lại những câu hỏi quan trọng về định hướng phát triển AI.",
+      "spokenText": "Hiện tại vụ kiện vẫn đang tiếp diễn và chưa có phán quyết cuối cùng. Nhưng những gì đã xảy ra trong tuần này chắc chắn sẽ ảnh hưởng sâu sắc đến cách mà chúng ta nhìn nhận về tương lai của trí tuệ nhân tạo.",
+      "screenText": "Chưa có\nkết luận",
+      "altHeadlineOptions": [
+        "Chưa có\nkết luận",
+        "Câu chuyện\ncòn dài",
+        "Theo dõi\ntiếp"
+      ]
+    }
+  ]
+}

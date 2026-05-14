@@ -1,0 +1,147 @@
+{
+  "sceneId": "scene_001",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\002__114915__theverge__gmail-s-ai-writing-tool-will-be-write-emails-that-sound-more-like-you\\tts\\scene_001.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Gmail sắp có một bước tiến lớn trong việc giúp bạn soạn thảo email. Google vừa công bố sẽ triển khai tính năng mới cho công cụ Help me write, cho phép AI tạo ra những email hoàn toàn mang phong cách và giọng điệu riêng của bạn, thay vì chỉ là những đoạn văn bản chung chung như trước.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Gmail sắp có một",
+      "lines": [
+        "Gmail sắp có một"
+      ],
+      "startMs": 0,
+      "endMs": 792,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 16
+    },
+    {
+      "phraseIndex": 2,
+      "text": "bước tiến lớn trong việc",
+      "lines": [
+        "bước tiến lớn trong việc"
+      ],
+      "startMs": 792,
+      "endMs": 2011,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 3,
+      "text": "giúp bạn soạn thảo email.",
+      "lines": [
+        "giúp bạn soạn thảo email."
+      ],
+      "startMs": 2011,
+      "endMs": 3291,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Google vừa công bố sẽ",
+      "lines": [
+        "Google vừa công bố sẽ"
+      ],
+      "startMs": 3291,
+      "endMs": 4327,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "triển khai tính năng mới",
+      "lines": [
+        "triển khai tính năng mới"
+      ],
+      "startMs": 4327,
+      "endMs": 5546,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 6,
+      "text": "cho công cụ Help me write,",
+      "lines": [
+        "cho công cụ Help me write,"
+      ],
+      "startMs": 5546,
+      "endMs": 6826,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "cho phép AI tạo ra những",
+      "lines": [
+        "cho phép AI tạo ra những"
+      ],
+      "startMs": 6826,
+      "endMs": 7984,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "email hoàn toàn mang phong cách",
+      "lines": [
+        "email hoàn toàn mang phong cách"
+      ],
+      "startMs": 7984,
+      "endMs": 9569,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    },
+    {
+      "phraseIndex": 9,
+      "text": "và giọng điệu riêng của bạn,",
+      "lines": [
+        "và giọng điệu riêng của bạn,"
+      ],
+      "startMs": 9569,
+      "endMs": 10971,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 28
+    },
+    {
+      "phraseIndex": 10,
+      "text": "thay vì chỉ là những đoạn",
+      "lines": [
+        "thay vì chỉ là những đoạn"
+      ],
+      "startMs": 10971,
+      "endMs": 12190,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 11,
+      "text": "văn bản chung chung như trước.",
+      "lines": [
+        "văn bản chung chung như trước."
+      ],
+      "startMs": 12190,
+      "endMs": 13716,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 30
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "sceneId": "scene_009",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/002__093905__theverge__musk-v-altman-is-getting-a-live-audio-stream-next-week/tts/scene_009.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhìn rộng hơn, phía sau nó là cuộc tranh luận sâu sắc về định hướng phát triển trí tuệ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhìn rộng hơn, phía",
+      "lines": [
+        "Nhìn rộng hơn, phía"
+      ],
+      "startMs": 0,
+      "endMs": 1169,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "sau nó là cuộc tranh",
+      "lines": [
+        "sau nó là cuộc tranh"
+      ],
+      "startMs": 1169,
+      "endMs": 2338,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 3,
+      "text": "luận sâu sắc về định",
+      "lines": [
+        "luận sâu sắc về định"
+      ],
+      "startMs": 2338,
+      "endMs": 3507,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "hướng phát triển trí tuệ.",
+      "lines": [
+        "hướng phát triển trí tuệ."
+      ],
+      "startMs": 3507,
+      "endMs": 5040,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "sceneId": "scene_004",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_004.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-08\\001__113020__theverge__openai-launched-a-codex-extension-for-chrome\\tts\\scene_004.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Điểm đặc biệt là Codex sẽ hoạt động trong một nhóm tab riêng biệt. Bạn vừa đọc email, vừa soạn thảo báo cáo trên Google Docs, vừa quản lý bảng tính trên Sheets, và Codex có thể hỗ trợ bạn xử lý tất cả trong cùng một phiên mà không cần rời bất kỳ tab nào.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Điểm đặc biệt là Codex",
+      "lines": [
+        "Điểm đặc biệt là Codex"
+      ],
+      "startMs": 0,
+      "endMs": 1103,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 2,
+      "text": "sẽ hoạt động trong một",
+      "lines": [
+        "sẽ hoạt động trong một"
+      ],
+      "startMs": 1103,
+      "endMs": 2206,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "nhóm tab riêng biệt.",
+      "lines": [
+        "nhóm tab riêng biệt."
+      ],
+      "startMs": 2206,
+      "endMs": 3247,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Bạn vừa đọc email,",
+      "lines": [
+        "Bạn vừa đọc email,"
+      ],
+      "startMs": 3247,
+      "endMs": 4166,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 5,
+      "text": "vừa soạn thảo báo cáo",
+      "lines": [
+        "vừa soạn thảo báo cáo"
+      ],
+      "startMs": 4166,
+      "endMs": 5207,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 6,
+      "text": "trên Google Docs, vừa quản",
+      "lines": [
+        "trên Google Docs, vừa quản"
+      ],
+      "startMs": 5207,
+      "endMs": 6555,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 7,
+      "text": "lý bảng tính trên Sheets,",
+      "lines": [
+        "lý bảng tính trên Sheets,"
+      ],
+      "startMs": 6555,
+      "endMs": 7841,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 8,
+      "text": "và Codex có thể hỗ",
+      "lines": [
+        "và Codex có thể hỗ"
+      ],
+      "startMs": 7841,
+      "endMs": 8699,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 9,
+      "text": "trợ bạn xử lý tất cả",
+      "lines": [
+        "trợ bạn xử lý tất cả"
+      ],
+      "startMs": 8699,
+      "endMs": 9618,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 20
+    },
+    {
+      "phraseIndex": 10,
+      "text": "trong cùng một phiên mà không",
+      "lines": [
+        "trong cùng một phiên mà không"
+      ],
+      "startMs": 9618,
+      "endMs": 11088,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 29
+    },
+    {
+      "phraseIndex": 11,
+      "text": "cần rời bất kỳ tab nào.",
+      "lines": [
+        "cần rời bất kỳ tab nào."
+      ],
+      "startMs": 11088,
+      "endMs": 12190,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 23
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

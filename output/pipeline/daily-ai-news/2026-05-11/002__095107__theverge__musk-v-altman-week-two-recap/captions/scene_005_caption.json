@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-11\\002__095107__theverge__musk-v-altman-week-two-recap\\tts\\scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "vụ kiện này vì thế không chỉ là cuộc đấu trí giữa hai nhân vật quyền lực nhất thung lũng silicon, mà còn là phép thử cho thấy liệu ngành ai có thể tồn tại theo cách vừa đổi mới vừa giữ được trách nhiệm với cộng đồng.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "vụ kiện này vì thế",
+      "lines": [
+        "vụ kiện này vì thế"
+      ],
+      "startMs": 0,
+      "endMs": 833,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 2,
+      "text": "không chỉ là cuộc đấu",
+      "lines": [
+        "không chỉ là cuộc đấu"
+      ],
+      "startMs": 833,
+      "endMs": 1844,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 3,
+      "text": "trí giữa hai nhân vật",
+      "lines": [
+        "trí giữa hai nhân vật"
+      ],
+      "startMs": 1844,
+      "endMs": 2855,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 4,
+      "text": "quyền lực nhất thung lũng silicon,",
+      "lines": [
+        "quyền lực nhất thung lũng silicon,"
+      ],
+      "startMs": 2855,
+      "endMs": 4580,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 34
+    },
+    {
+      "phraseIndex": 5,
+      "text": "mà còn là phép thử",
+      "lines": [
+        "mà còn là phép thử"
+      ],
+      "startMs": 4580,
+      "endMs": 5413,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 6,
+      "text": "cho thấy liệu ngành ai",
+      "lines": [
+        "cho thấy liệu ngành ai"
+      ],
+      "startMs": 5413,
+      "endMs": 6484,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 7,
+      "text": "có thể tồn tại theo cách",
+      "lines": [
+        "có thể tồn tại theo cách"
+      ],
+      "startMs": 6484,
+      "endMs": 7614,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 24
+    },
+    {
+      "phraseIndex": 8,
+      "text": "vừa đổi mới vừa giữ",
+      "lines": [
+        "vừa đổi mới vừa giữ"
+      ],
+      "startMs": 7614,
+      "endMs": 8506,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 9,
+      "text": "được trách nhiệm với cộng đồng.",
+      "lines": [
+        "được trách nhiệm với cộng đồng."
+      ],
+      "startMs": 8506,
+      "endMs": 10054,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 31
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

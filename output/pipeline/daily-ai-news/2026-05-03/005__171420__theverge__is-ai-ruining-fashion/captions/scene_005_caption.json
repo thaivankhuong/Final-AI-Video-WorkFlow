@@ -1,0 +1,75 @@
+{
+  "sceneId": "scene_005",
+  "voiceFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.mp3",
+  "subtitleFile": "output/pipeline/daily-ai-news/2026-05-03/005__171420__theverge__is-ai-ruining-fashion/tts/scene_005.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Nhưng mâu thuẫn nằm ở chỗ Nhưng khi máy móc quyết định điều gì là \"đúng\" để mặc, thì ranh giới giữa các thương hiệu, thậm.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Nhưng mâu thuẫn nằm ở chỗ",
+      "lines": [
+        "Nhưng mâu thuẫn nằm ở chỗ"
+      ],
+      "startMs": 0,
+      "endMs": 1485,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 2,
+      "text": "Nhưng khi máy móc quyết",
+      "lines": [
+        "Nhưng khi máy móc quyết"
+      ],
+      "startMs": 1485,
+      "endMs": 2895,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 23
+    },
+    {
+      "phraseIndex": 3,
+      "text": "định điều gì là \"đúng\"",
+      "lines": [
+        "định điều gì là \"đúng\""
+      ],
+      "startMs": 2895,
+      "endMs": 4231,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "để mặc, thì ranh giới",
+      "lines": [
+        "để mặc, thì ranh giới"
+      ],
+      "startMs": 4231,
+      "endMs": 5493,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 21
+    },
+    {
+      "phraseIndex": 5,
+      "text": "giữa các thương hiệu, thậm.",
+      "lines": [
+        "giữa các thương hiệu, thậm."
+      ],
+      "startMs": 5493,
+      "endMs": 7200,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 27
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}

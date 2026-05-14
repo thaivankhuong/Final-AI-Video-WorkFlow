@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-06",
+  "article_title": "AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion.",
+  "article_url": "https://www.theverge.com/tech/924889/amds-revenue-jumps-38-percent-from-last-year-as-q1-data-center-sales-hit-5-8-billion",
+  "source": "theverge",
+  "script_word_count": 359,
+  "target_duration_min": 2.0,
+  "segments": [
+    {
+      "index": 1,
+      "text": "Hôm nay có một tin AI nổi bật đến từ The Verge. Bài viết được chú ý nhất trong ngày mang tiêu đề AMD’s revenue jumps 38 percent from last year as Q1 data center sales hit $5.8 billion..",
+      "start_word": 0,
+      "word_count": 39,
+      "estimated_duration_sec": 15.6
+    },
+    {
+      "index": 2,
+      "text": "Điểm khiến chủ đề này đáng quan tâm là vì nó phản ánh rất rõ cách các hệ thống AI hiện nay đang được đánh giá không chỉ ở khả năng tạo ra câu trả lời hay, mà còn ở độ chính xác, độ đáng tin và mức độ an toàn khi đưa vào sử dụng thực tế.",
+      "start_word": 39,
+      "word_count": 58,
+      "estimated_duration_sec": 23.2
+    },
+    {
+      "index": 3,
+      "text": "Theo nội dung bài viết, điểm chính có thể tóm tắt ngắn gọn như sau: Data center sales are now “the primary driver of our revenue and earnings growth,” according to CEO Lisa Su. AI agents are increasing demands for CPUs, and AMD and Intel’s x86 industry group recently announced a new....",
+      "start_word": 97,
+      "word_count": 52,
+      "estimated_duration_sec": 20.8
+    },
+    {
+      "index": 4,
+      "text": "Nói cách khác, đây không đơn thuần là một cập nhật nhỏ, mà là một tín hiệu cho thấy ngành AI đang bước vào giai đoạn cạnh tranh sâu hơn về chất lượng đầu ra và trải nghiệm người dùng. Với người dùng phổ thông, điều này quan trọng vì các công cụ AI ngày càng xuất hiện nhiều trong học tập, công việc và sáng tạo nội dung.",
+      "start_word": 149,
+      "word_count": 69,
+      "estimated_duration_sec": 27.6
+    },
+    {
+      "index": 5,
+      "text": "Nếu một mô hình nghe có vẻ thân thiện hơn nhưng lại dễ sai hơn, thì đó là vấn đề rất đáng chú ý. Với doanh nghiệp và đội ngũ phát triển sản phẩm, câu chuyện này còn liên quan trực tiếp đến cách cân bằng giữa độ tự nhiên trong giao tiếp, mức độ thuyết phục và độ chính xác của hệ thống.",
+      "start_word": 218,
+      "word_count": 64,
+      "estimated_duration_sec": 25.6
+    },
+    {
+      "index": 6,
+      "text": "Từ góc độ thị trường, những phát hiện như vậy cũng có thể ảnh hưởng đến cách các hãng như OpenAI, Anthropic, Google hay nhiều công ty khác tinh chỉnh chiến lược sản phẩm của mình trong thời gian tới. Tóm lại, đây là một tin đáng theo dõi nếu bạn muốn hiểu nhanh xu hướng AI mới nhất và lý do vì sao độ tin cậy đang trở thành một tiêu chí ngày càng quan trọng.",
+      "start_word": 282,
+      "word_count": 77,
+      "estimated_duration_sec": 30.8
+    }
+  ]
+}

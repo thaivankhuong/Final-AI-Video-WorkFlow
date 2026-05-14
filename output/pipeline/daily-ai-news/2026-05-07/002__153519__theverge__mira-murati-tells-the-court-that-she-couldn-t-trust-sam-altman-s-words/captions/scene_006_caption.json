@@ -1,0 +1,123 @@
+{
+  "sceneId": "scene_006",
+  "voiceFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_006.mp3",
+  "subtitleFile": "output\\pipeline\\daily-ai-news\\2026-05-07\\002__153519__theverge__mira-murati-tells-the-court-that-she-couldn-t-trust-sam-altman-s-words\\tts\\scene_006.srt",
+  "mode": "phrase_v1",
+  "sourceText": "Chính những hành vi của Altman đã khiến cô làm việc khó khăn hơn. Murati nói thẳng điều này. Còn Ilya trong bản ghi nhớ 52 trang đã mô tả một mô hình hành vi nhất quán về việc nói dối và phá hoại nội bộ.",
+  "phrases": [
+    {
+      "phraseIndex": 1,
+      "text": "Chính những hành vi",
+      "lines": [
+        "Chính những hành vi"
+      ],
+      "startMs": 0,
+      "endMs": 1083,
+      "wordCount": 4,
+      "lineCount": 1,
+      "charCount": 19
+    },
+    {
+      "phraseIndex": 2,
+      "text": "của Altman đã khiến cô",
+      "lines": [
+        "của Altman đã khiến cô"
+      ],
+      "startMs": 1083,
+      "endMs": 2301,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 3,
+      "text": "làm việc khó khăn hơn.",
+      "lines": [
+        "làm việc khó khăn hơn."
+      ],
+      "startMs": 2301,
+      "endMs": 3519,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 4,
+      "text": "Murati nói thẳng điều này.",
+      "lines": [
+        "Murati nói thẳng điều này."
+      ],
+      "startMs": 3519,
+      "endMs": 5008,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 26
+    },
+    {
+      "phraseIndex": 5,
+      "text": "Còn Ilya trong bản ghi",
+      "lines": [
+        "Còn Ilya trong bản ghi"
+      ],
+      "startMs": 5008,
+      "endMs": 6226,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 6,
+      "text": "nhớ 52 trang đã mô",
+      "lines": [
+        "nhớ 52 trang đã mô"
+      ],
+      "startMs": 6226,
+      "endMs": 7173,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 18
+    },
+    {
+      "phraseIndex": 7,
+      "text": "tả một mô hình hành vi",
+      "lines": [
+        "tả một mô hình hành vi"
+      ],
+      "startMs": 7173,
+      "endMs": 8324,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 22
+    },
+    {
+      "phraseIndex": 8,
+      "text": "nhất quán về việc nói dối",
+      "lines": [
+        "nhất quán về việc nói dối"
+      ],
+      "startMs": 8324,
+      "endMs": 9678,
+      "wordCount": 6,
+      "lineCount": 1,
+      "charCount": 25
+    },
+    {
+      "phraseIndex": 9,
+      "text": "và phá hoại nội bộ.",
+      "lines": [
+        "và phá hoại nội bộ."
+      ],
+      "startMs": 9678,
+      "endMs": 10693,
+      "wordCount": 5,
+      "lineCount": 1,
+      "charCount": 19
+    }
+  ],
+  "layout": {
+    "maxLinesPerPhrase": 2,
+    "maxWordsPerPhrase": 10,
+    "maxWordsPerLine": 6,
+    "maxCharsPerLine": 38
+  }
+}
